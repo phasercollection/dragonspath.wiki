@@ -28,7 +28,9 @@
 ### Classes
 - [[Warrior]]
 - [[Monk]]
-
+- [[Equipment]]
+- [[Conditions]]
+- [[Advancement]]
 
  
 - [[Feats]]
