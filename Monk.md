@@ -16,7 +16,7 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 | **Level** | **Martial Bonus** | **Spellcasting Bonus** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
-| 1st       | +2      | +0      |       0       |        0         |       -        |             |
+| 1st       | +2      | +0      |       0       |        0         |       -        | Unarmored Defense, Ki Pool             |
 | 2nd       | +2      | +1      |       1       |        1         |     +10 ft     |       |
 | 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Subclass Choice                        |
 | 4th       | +3      | +1      |       1       |        2         |     +10 ft     |                  |
