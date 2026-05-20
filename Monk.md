@@ -14,7 +14,7 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 #### Class Table: Monk
 
-| **Level** | **Martial Bonus** | **Spell Bonus** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
+| **Level** | **Martial Bonus** | **Spellcasting Bonus** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
 | 1st       | +2      | +0      |       0       |        0         |       -        |             |
 | 2nd       | +2      | +1      |       1       |        1         |     +10 ft     |       |
