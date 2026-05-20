@@ -14,7 +14,6 @@
 - [[Skills]]
 - [[Combat]]
 - [[Magic]]
-- [[Equipment]]
 - [[Conditions]]
 - [[Advancement]]
 
@@ -36,6 +35,8 @@
 - [[Sage]]
 - [[Oracle]]
 - [[Druid]]
-- [[Artificer]] 
+- [[Artificer]]
+### Other Options
 - [[Feats]]
 - [[Spells]]
+- [[Equipment]]
