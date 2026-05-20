@@ -1,5 +1,5 @@
 # Feat List
-## Ability Score Feats
+## General Feats
 [[Ability Score Improvement]]
 
 ## Combat Feats
