@@ -53,6 +53,14 @@ The warrior gains a +1 bonus to melee attack rolls with weapons he is proficient
 ### **Tactical Assessment** (◆)
 Beginning at 2nd level, the warrior can measure the skills of others in comparison to their own. When activating this ability choose a creature he can see within 60 feet. He learn if it is his equal, superior, or inferior in level.
 
+### **Subclass**
+At 3rd level, the warrior chooses a martial path that reflects their combat philosophy and specialized training. This choice grants additional features at higher levels as described by the chosen subclass.
+
+Available subclasses include:
+
+- [Titan](#titan-subclass) — A devastating frontline combatant who overwhelms enemies with immense strength and oversized weapons.
+- [Tactician](#tactician-subclass) — A disciplined battlefield strategist who uses maneuvers, positioning, and leadership to control combat.
+
 ### **Adrenaline Rush** (◇)
 At 4th level, the warrior has hidden reserves of stamina that they can draw upon. When rolling initiative, the warrior gains temporary hit points equal to their warrior level.
 
@@ -95,7 +103,7 @@ At 16th level, the warrior has advantage on saving throws against being charmed,
 ### **Hardened Instincts**
 At 17th level, the warrior is exceptionally difficult to catch off guard. The first time a warrior is hit by a critical hit each combat, that hit is treated as a normal hit instead.
 
-**Fighting Spirit** (◆) 
+### **Fighting Spirit** (◆) 
 At 19th level, the warrior can engage his fighting spirit an can, until the end of his turn, gain advantage on all weapon attack rolls he makes.
 
 ### **Final Measure** (◆)
