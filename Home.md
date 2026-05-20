@@ -14,6 +14,6 @@ This game is a love letter to the systems that shaped me, and a response to the 
 - The **oversimplified customization** of _D&D 5e_ that leaves so many characters feeling the same.
 - The wide **power gap** between character that is present in both systems.
 
-_Dragonpath_ walks a middle road between crunch and creativity, structure and flexibility. It’s a system designed to empower both GMs and players to tell richer stories, build more unique characters, and run games that are fast, fun, and full of meaningful choices. So if you're a veteran GM tired of juggling contradictory rulesets, or a player looking for something more personal and powerful in your roleplaying experience—welcome. You're not alone on this journey. 
+_Dragon's Path_ walks a middle road between crunch and creativity, structure and flexibility. It’s a system designed to empower both GMs and players to tell richer stories, build more unique characters, and run games that are fast, fun, and full of meaningful choices. So if you're a veteran GM tired of juggling contradictory rulesets, or a player looking for something more personal and powerful in your roleplaying experience—welcome. You're not alone on this journey. 
 
-Grab your dice. Sharpen your blade. Let’s walk the Dragonpath together.
+Grab your dice. Sharpen your blade. Let’s walk the Dragon's Path together.
