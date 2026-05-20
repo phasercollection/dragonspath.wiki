@@ -17,20 +17,20 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | **Level** | **Martial Bonus** | **Spellcasting Bonus** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
 | 1st       | +2      | +0      |       0       |        0         |       -        | Unarmored Defense, Ki Pool             |
-| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     |       |
+| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     | Focused Movement                       |
 | 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Subclass Choice                        |
-| 4th       | +3      | +1      |       1       |        2         |     +10 ft     |                  |
+| 4th       | +3      | +1      |       1       |        2         |     +10 ft     | Parry Blows                            |
 | 5th       | +3      | +1      |       2       |        2         |     +20 ft     | Multiattack                            |
-| 6th       | +3      | +1      |       2       |        2         |     +20 ft     |           |
-| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Subclass Feature                       |
-| 8th       | +4      | +2      |       3       |        3         |     +30 ft     |                 |
-| 9th       | +5      | +2      |       4       |        3         |     +30 ft     |            |
+| 6th       | +3      | +1      |       2       |        2         |     +20 ft     | Subclass Feature                       |
+| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Perfect Health                         |
+| 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Evasion                                |
+| 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Subclass Feature                       |
 | 10th      | +5      | +2      |       4       |        3         |     +30 ft     | Multiattack (2nd)                      |
 | 11th      | +6      | +2      |       5       |        3         |     +40 ft     |                     |
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature                       |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     |                     |
 | 14th      | +7      | +3      |       6       |        4         |     +50 ft     |                          |
-| 15th      | +8      | +3      |       7       |        4         |     +50 ft     | Multiattack                 |
+| 15th      | +8      | +3      |       7       |        4         |     +50 ft     | Multiattack (3rd)                      |
 | 16th      | +8      | +3      |       7       |        5         |     +50 ft     |                    |
 | 17th      | +9      | +4      |       8       |        5         |     +60 ft     |               |
 | 18th      | +9      | +4      |       8       |        5         |     +60 ft     | Subclass Feature                       |
