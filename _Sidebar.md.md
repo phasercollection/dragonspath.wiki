@@ -26,7 +26,6 @@
 ### Classes
 - [[Warrior]]
 - [[Monk]]
-- [[Knight]]
 - [[Duelist]]
 - [[Magus]]
 - [[Templar]]
@@ -34,7 +33,6 @@
 - [[Sage]]
 - [[Oracle]]
 - [[Druid]]
-- [[Artificer]]
 ### Other Options
 - [[Feats]]
 - [[Spells]]
