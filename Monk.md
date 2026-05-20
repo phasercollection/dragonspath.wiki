@@ -56,9 +56,21 @@ At 1st level, a monk gains a pool of ki points, supernatural energy he can use t
 - **Empty Body** (◈) A monk with this ki power gains the ability to assume an ethereal state for 1 minute by spending 2 ki points. An ethereal creature is invisible, insubstantial, and capable of moving through solid objects including creatures. Force effects and abjurations affect an ethereal creature normally. Treat other ethereal creatures and ethereal objects as if they were material. This ability affects only the monk and cannot be used to make other creatures ethereal. If the monk is in a solid object when the ability ends, he is shunted off to the nearest open space and takes 1d6 points of damage per 5 feet that he travels.
 - **Wholeness of Spirit** (◆) By spending 2 ki points, the monk immediately ends one of the following conditions affecting himself: frightened, shaken, slowed, or stunned.
 - **Ki Healing** (◆) A monk with this ki power can heal his own wounds. He can heal an amount of damage equal to 1d8 + his monk level per ki point spent. 
-- **Falling Leaf** (◈) By spending 1 ki point when falling more than 20 feet, the monk reduces falling damage by 5 feet per monk level and may move up to 10 feet horizontally during the fall.
+- **Falling Leaf** (◈⮌) By spending 1 ki point when falling more than 20 feet, the monk reduces falling damage by 5 feet per monk level and may move up to 10 feet horizontally during the fall.
 - **Bull Stance** (◆) While in bull stance, if you moved toward the target of your attack on this turn you may deal extra damage. You gain a +1 bonus to damage for every 5 feet you moved in a straight line before attacking your target. (maximum bonus equal to your monk level). You may only apply this bonus once per turn. A monk can only have one stance active at a time. 
 - **Crane Stance** (◆) While in crane stance, you may use your dexterity modifier in place of your strength modifier on attack and damage rolls with unarmed strikes or monk finesse weapons. A monk can only have one stance active at a time. 
 - **Mongoose Stance** (◆) While in mongoose stance, you gain a +1 to your damage rolls for every hostile enemy in your melee range (maximum bonus equal to your Wisdom modifier). In addition, when a creature within your melee range misses you with an attack, you can redirect that attack to a new target of your choice within your melee range(other than the attacker). Use the original attack roll against the new target and if it hits the attacking creature deals damage to the new target. A monk can only have one stance active at a time. 
 - **Viper Stance** (◆) While in viper stance, your unarmed strikes have a reach of 10 feet. A monk can only have one stance active at a time. 
 - **Wolf Stance** (◆) While in wolf stance, you have advantage on attack rolls while flanking a target. In addition, whenever you make a melee attack with an unarmed strike or a monk weapon you can move 5 feet as a free action. A monk can only have one stance active at a time. 
+
+### **Focused Movement** 
+At 2nd level, a monk gains an enhancement bonus to his land speed, as shown on Table: Monk. A monk wearing armor or carrying a medium or heavy load loses this extra speed.
+
+### **Parry Blows** (◈⮌) 
+At 4th level, a monk can deflect incoming attacks. He must have at least one free hand to use this ability. Once per round when he would normally be hit with a weapon attack, he can spend a ki point to reduce the damage he takes from the attack by 1d10 + his Wisdom modifier + his monk level. If the damage from the attack is reduced to 0 it is treated as a miss and no additional effects that would occur as a result of a hit will trigger.
+
+### **Perfect Health** 
+By 7th level, the monk's mastery of their body grants them immunity to disease. 
+
+### **Evasion** 
+A monk can react quickly and dodge many harmful effects. At 8th level, if a monk makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is unarmored and not carrying a medium or heavy load. 
