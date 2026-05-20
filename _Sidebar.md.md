@@ -21,13 +21,13 @@
 ---
 
 ## Player Options
- ### Backgrounds
-  - [[Sailor]]
- ### Races
-  - [[Dwarf]]
- ### Classes
- - [[Warrior]]
- - [[Monk]]
+### Backgrounds
+- [[Sailor]]
+### Races
+- [[Dwarf]]
+### Classes
+- [[Warrior]]
+- [[Monk]]
 
 
  
