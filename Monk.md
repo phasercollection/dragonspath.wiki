@@ -16,26 +16,26 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 | **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
-| 1st       | +2      | +0      |       0       |        0         |       -        | Martial Arts, Flurry of Blows, Ki Pool |
-| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     | Focused Movement, Kata Stance          |
-| 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Perfect Health, Ki Power               |
-| 4th       | +3      | +1      |       1       |        2         |     +10 ft     | Parry Blows, Evasion                   |
+| 1st       | +2      | +0      |       0       |        0         |       -        |             |
+| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     |       |
+| 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Subclass Choice                        |
+| 4th       | +3      | +1      |       1       |        2         |     +10 ft     |                  |
 | 5th       | +3      | +1      |       2       |        2         |     +20 ft     | Multiattack                            |
-| 6th       | +3      | +1      |       2       |        2         |     +20 ft     | Momentum Mastery, Ki Power             |
-| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Forged Palm, Universal Tongue          |
-| 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Soul Form, Slow Fall                   |
-| 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Improved Evasion, Ki Power             |
-| 10th      | +5      | +2      |       4       |        3         |     +30 ft     | Multiattack (2nd), Flowing Step        |
-| 11th      | +6      | +2      |       5       |        3         |     +40 ft     | Combined Kata                          |
-| 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Improved Soul Form, Ki Power           |
-| 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Signature Ki Power                     |
-| 14th      | +7      | +3      |       6       |        4         |     +50 ft     | Empty Zone                             |
-| 15th      | +8      | +3      |       7       |        4         |     +50 ft     | Multiattack, Ki Power                  |
-| 16th      | +8      | +3      |       7       |        5         |     +50 ft     | Greater Soul Form                      |
-| 17th      | +9      | +4      |       8       |        5         |     +60 ft     | Improved Flurry of Blows               |
-| 18th      | +9      | +4      |       8       |        5         |     +60 ft     | Flawless Mind, Ki Power                |
-| 19th      | +10     | +4      |       9       |        5         |     +60 ft     | Timeless Body                          |
-| 20th      | +10     | +4      |      10       |        6         |     +70 ft     | Peak Form                              |
+| 6th       | +3      | +1      |       2       |        2         |     +20 ft     |           |
+| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Subclass Feature                       |
+| 8th       | +4      | +2      |       3       |        3         |     +30 ft     |                 |
+| 9th       | +5      | +2      |       4       |        3         |     +30 ft     |            |
+| 10th      | +5      | +2      |       4       |        3         |     +30 ft     | Multiattack (2nd)                      |
+| 11th      | +6      | +2      |       5       |        3         |     +40 ft     |                     |
+| 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature                       |
+| 13th      | +7      | +3      |       6       |        4         |     +40 ft     |                     |
+| 14th      | +7      | +3      |       6       |        4         |     +50 ft     |                          |
+| 15th      | +8      | +3      |       7       |        4         |     +50 ft     | Multiattack                 |
+| 16th      | +8      | +3      |       7       |        5         |     +50 ft     |                    |
+| 17th      | +9      | +4      |       8       |        5         |     +60 ft     |               |
+| 18th      | +9      | +4      |       8       |        5         |     +60 ft     | Subclass Feature                       |
+| 19th      | +10     | +4      |       9       |        5         |     +60 ft     |                         |
+| 20th      | +10     | +4      |      10       |        6         |     +70 ft     |                              |
  
 ## Class Features
 
