@@ -1,7 +1,7 @@
 
 
 
-## Weave Spelllist
+## Weave Spell List
 #### Cantrips (26 Total)
 [[Adhere]], [[Animate Rope]], [[Animate Skull]], [[Approximate]], [[Aran's Air Guitar]], [[Cheat]], [[Clumsiness]], [[Dancing Lights]], [[Deep Breath]], [[Detect Charm]], [[Figment]], [[Finger Guns]], [[Guidance]], [[Harmonic Flourish]], [[Ice Knife]], [[Inscribe]], [[Lullaby]], [[Mage Hand]], [[Malik's Calling Card]], [[Message]], [[Origami]], [[Pause]], [[Read Aura]], [[Stabilize]], [[Summon Pet]], [[Unwitting Friend]], [[Vicious Mockery]]
 
