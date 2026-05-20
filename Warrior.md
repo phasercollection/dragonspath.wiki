@@ -72,14 +72,12 @@ At 10th level, the second time the warrior takes the attack action in a round he
 At 15th level, the third time a warrior takes the attack action in a round he may make an additional attack against the same target.
 
 ### **Veteran's Bearing**
-At level 7, the warrior gains proficiency in one of the following skills of their choice:
+At level 7, the warrior gains proficiency in one of the following skills of their choice. If the warrior already has proficiency in the selected skill they instead gain expertise.
 
 - Athletics
 - Intimidation
 - Survival
 - Perception
-
-If the warrior already has proficiency in the selected skill they instead gain expertise.
 
 ### **Quick Bind** (◈)
 At 8th level, the warrior may change one of his attuned weapons to a different weapon in his possession. This bypasses the normal 10-minute attunement time.
