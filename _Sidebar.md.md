@@ -28,10 +28,14 @@
 ### Classes
 - [[Warrior]]
 - [[Monk]]
-- [[Equipment]]
-- [[Conditions]]
-- [[Advancement]]
-
- 
+- [[Knight]]
+- [[Duelist]]
+- [[Magus]]
+- [[Templar]]
+- [[Paragon]]
+- [[Sage]]
+- [[Oracle]]
+- [[Druid]]
+- [[Artificer]] 
 - [[Feats]]
 - [[Spells]]
