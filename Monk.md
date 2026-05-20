@@ -41,5 +41,6 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 **Equipment Proficiencies** The monk is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
 
-### **Unarmored Defense** A monk that is wearing no armor may add his Wisdom modifier, instead of his Dexterity modifier, to his Armor Class. Any condition that would cause him to lose his Dexterity modifier to his Armor Class instead causes him to lose his Wisdom modifier to his Armor Class. Armor check penalties apply to skills as normal when using this ability. 
+### **Unarmored Defense** 
+A monk that is wearing no armor may add his Wisdom modifier, instead of his Dexterity modifier, to his Armor Class. Any condition that would cause him to lose his Dexterity modifier to his Armor Class instead causes him to lose his Wisdom modifier to his Armor Class. Armor check penalties apply to skills as normal when using this ability. 
 In addition, a monk gains a +1 armor bonus to AC 1st level. This bonus increases by 1 at 5th level and every five levels thereafter, up to a maximum of +5 at 20th level. These bonuses to AC apply even against touch attacks or when the monk is flat-footed.
