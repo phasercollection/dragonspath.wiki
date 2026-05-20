@@ -6,14 +6,14 @@ As of writing this, I’ve been GMing for twelve years. I’ve logged countless 
 
 Eventually, I had to face the truth: what we were playing wasn’t _Pathfinder_ anymore. It was something else—something unique. A hybrid of mechanics and ideas, drawn from my favorite systems and sculpted by my experience and philosophy as a GM.
 
-That hybrid is _Dragonpath_.
+That hybrid is _Dragon's Path_.
 
-This game is a love letter to the systems that shaped me, and a response to the limitations I’ve encountered in them. It’s built to fix some of the biggest issues I’ve faced over the years:
+Dragon's Path is not meant to be the “perfect” RPG or a replacement for every system out there. It’s a game built primarily for me and my players—for the kind of adventures we enjoy, the pacing we prefer, and the stories we want to tell together. It reflects my personal tastes as a GM: meaningful character customization without overwhelming complexity, tactical depth without excessive bookkeeping, and a balance between structure and creative freedom.
 
 - The **number bloat** and overwhelming floating modifiers of _Pathfinder_.
 - The **oversimplified customization** of _D&D 5e_ that leaves so many characters feeling the same.
 - The wide **power gap** between character that is present in both systems.
 
-_Dragon's Path_ walks a middle road between crunch and creativity, structure and flexibility. It’s a system designed to empower both GMs and players to tell richer stories, build more unique characters, and run games that are fast, fun, and full of meaningful choices. So if you're a veteran GM tired of juggling contradictory rulesets, or a player looking for something more personal and powerful in your roleplaying experience—welcome. You're not alone on this journey. 
+This project is ultimately a passion project; an evolving system shaped by years of experience at my table and by the players who helped refine it through play. If other groups find something valuable in it too, that’s incredible. But first and foremost, Dragon's Path is a reflection of the way we love to play tabletop RPGs. 
 
-Grab your dice. Sharpen your blade. Let’s walk the Dragon's Path together.
+If you wish to join men on this journey then grab your dice, sharpen your blade and let’s walk the Dragon's Path together.
