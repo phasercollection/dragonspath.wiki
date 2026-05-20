@@ -48,8 +48,8 @@ In addition, a monk gains a +1 armor bonus to AC 1st level. This bonus increases
 
 ### **Ki Pool** 
 At 1st level, a monk gains a pool of ki points, supernatural energy he can use to accomplish amazing feats. The number of points in a monk’s ki pool is equal to 1/2 his monk level + his Wisdom modifier. Additionally the monk gains two new Ki Powers chosen from the following list. Unless otherwise noted, a monk cannot select an individual power more than once. 
--**Iron Fist** A monk with this ki power has their unarmed attacks deal 1d4 damage. This damage scales to 1d6 at level 4, 1d8 at level 8, 2d4 at level 12, 2d6 at level 16, and 2d8 at level 20.
--**Flow Awareness** A monk with this ki power has a +2 insight bonus to their initiative. 
+- **Iron Fist** A monk with this ki power has their unarmed attacks deal 1d4 damage. This damage scales to 1d6 at level 4, 1d8 at level 8, 2d4 at level 12, 2d6 at level 16, and 2d8 at level 20.
+- **Flow Awareness** A monk with this ki power has a +2 insight bonus to their initiative. 
 - **Flurry of Blows** (◇) By spending 1 point from his _ki_ pool, the monk can attack an additional time during an attack action. This stacks with the attack from the attack action. This ability can only be used once per turn. 
 - **Step of the Wind** (◆) By spending a ki point the monk can disappear in a gust of wind, teleporting up to 30 feet to an unoccupied space that they can see. 
 - **Ki Metabolism** A monk with this ability uses his ki to control his metabolism. As long as he has at least 1 point remaining in his ki pool, the monk needs to eat and drink only 1/4 as often as normal, needs only 2 hours of sleep each night (including to replenish his ki pool, and can hold his breath for up to 1 hour per point of Constitution. As a swift action, he can spend 1 ki point to enter a state of suspended animation, falling unconscious and appearing dead to all senses. At the time he enters this state, he indicates a preset period of time or a triggering condition, after which he awakens. 
