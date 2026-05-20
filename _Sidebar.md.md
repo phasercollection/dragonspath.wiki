@@ -35,5 +35,5 @@
 - [[Druid]]
 ### Other Options
 - [[Feats]]
-- [[Spells]]
+- [[Spell Lists]]
 - [[Equipment]]
