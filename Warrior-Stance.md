@@ -1,4 +1,4 @@
-**Prerequisite: Warrior Training **
+**Prerequisite: Warrior Training**
 
 _You brace your body to meet incoming blows with strength instead of agility._
 
