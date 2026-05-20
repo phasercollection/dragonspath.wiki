@@ -1,4 +1,4 @@
-**Prerequisite: Warrior Training**
+**Prerequisite: Martial Attack Bonus +4**
 
 _You practice seamless weapon transitions until changing armaments becomes second nature._
 
