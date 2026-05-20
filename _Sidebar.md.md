@@ -9,7 +9,6 @@
 ---
 
 ## Rules
-- [[Rules Hub]]
 - [[Character Creation]]
 - [[Attributes]]
 - [[Skills]]
@@ -18,3 +17,16 @@
 - [[Equipment]]
 - [[Conditions]]
 - [[Advancement]]
+
+---
+
+## Player Options
+ ### Backgrounds
+  - [[Sailor]]
+ ### Races
+  - [[Dwarf]]
+ ### Classes
+ - [[Warrior]]
+
+- [[Feats]]
+- [[Spells]]
