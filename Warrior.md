@@ -37,7 +37,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 16th      | +8      | +3      |       7       |        5         | Indomitable                         |
 | 17th      | +9      | +4      |       8       |        5         | Hardened Instincts                  |
 | 18th      | +9      | +4      |       8       |        5         | Subclass Feature                    |
-| 19th      | +10     | +4      |       9       |        5         | Improved Peerless Fighter           |
+| 19th      | +10     | +4      |       9       |        5         | Fighting Spirit                     |
 | 20th      | +10     | +4      |      10       |        6         | Final Measure                       |
  
 ## Class Features
