@@ -27,6 +27,9 @@
   - [[Dwarf]]
  ### Classes
  - [[Warrior]]
+ - [[Monk]]
 
+
+ 
 - [[Feats]]
 - [[Spells]]
