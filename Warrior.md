@@ -1,4 +1,3 @@
-# Warrior
 _They are the guardians of the frontlines, defending their comrades with unwavering loyalty and unbreakable resolve. Clad in resilient armor, they are a wall of protection, absorbing blows that would cripple others. Their weapons are extensions of their will, wielded with deadly precision and devastating impact._
 
 _But it is not brute strength alone that defines a warrior. They possess an acute understanding of battlefield strategy, anticipating their opponents' moves and seizing opportunities with lightning-fast reflexes. They excel in a variety of combat styles, from elegant swordplay to brutal axe swings, adapting their tactics to exploit weaknesses and maximize their effectiveness._
