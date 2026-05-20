@@ -2,7 +2,6 @@
 
 ## Start Here
 - [[Home]]
-- [[Playing the Game]]
 - [[Core Concepts]]
 - [[Session Zero]]
 
