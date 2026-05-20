@@ -1,4 +1,4 @@
-# YOUR GAME NAME
+# Dragon's Path
 
 ## Start Here
 - [[Home]]
