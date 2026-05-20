@@ -11,6 +11,9 @@
 ## Multiclass Feats
 ### Warrior
 [[Warrior Training]]
+
 [[Warrior Stance]]
+
 [[Warrior Adaptability]]
+
 [[Warrior Critical]]
