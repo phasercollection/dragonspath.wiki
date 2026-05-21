@@ -22,6 +22,9 @@
 ### Backgrounds
 - [[Sailor]]
 ### Races
+#### Common
+
+#### Uncommon
 - [[Fairy]]
 ### Classes
 - [[Warrior]]
