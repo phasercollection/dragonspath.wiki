@@ -22,7 +22,7 @@
 ### Backgrounds
 - [[Sailor]]
 ### Races
-- [[Dwarf]]
+- [[Fairy]]
 ### Classes
 - [[Warrior]]
 - [[Monk]]
