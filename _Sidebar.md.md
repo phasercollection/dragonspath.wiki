@@ -23,7 +23,13 @@
 - [[Sailor]]
 ### Races
 #### Common
-
+- [[Elf]]
+- [[Human]]
+- [[Dwarf]]
+- [[Gnome]]
+- [[Tiefling]]
+- [[Dragonkin]]
+- [[Goblin]]
 #### Uncommon
 - [[Fairy]]
 ### Classes
