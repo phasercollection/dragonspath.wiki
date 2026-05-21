@@ -1,8 +1,8 @@
 *Cantrip Evocation* <br>
-**Spell List** arcane, nature
-**Cast** (◆) [[Verbal]], [[Somatic]]
-**Trait** [[Acid]]
-**Range** short (60 ft.)**; Area** 5 foot [[Burst]]
+**Spell List** arcane, nature <br>
+**Cast** (◆) Verbal, Somatic <br>
+**Trait** Acid <br>
+**Range** short (60 ft.)**; Area** 5 foot Burst <br>
 **Saving Throw** reflex half
 
 You fling a large glob of acid that immediately detonates, spraying nearby creatures. Creatures in the area take 1d4 acid damage.
