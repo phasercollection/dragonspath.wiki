@@ -1,4 +1,4 @@
-*Cantrip Evocation* 
+*Cantrip Evocation*\n
 **Spell List** arcane, nature
 **Cast** (◆) [[Verbal]], [[Somatic]]
 **Trait** [[Acid]]
