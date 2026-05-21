@@ -9,7 +9,7 @@
 ## Magic Feats
 
 ## Multiclass Feats
-Multiclass feats are only available for classes other than your main class. You cannot gain a multiclass feat that belongs to your main class.
+A character may not take multiclass feats from the class chosen as their main class. A character may freely select multiclass feats from any other classes, including feats from multiple different classes. 
 ### Warrior
 [[Warrior Training]]
 
