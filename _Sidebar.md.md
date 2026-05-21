@@ -31,6 +31,7 @@
 - [[Dragonkin]]
 - [[Goblin]]
 #### Uncommon
+- [[Half Human]]
 - [[Fairy]]
 ### Classes
 - [[Warrior]]
