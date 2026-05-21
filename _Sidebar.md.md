@@ -33,6 +33,8 @@
 #### Uncommon
 - [[Half Human]]
 - [[Fairy]]
+- [[Orc]]
+- [[Kobold]]
 ### Classes
 - [[Warrior]]
 - [[Monk]]
