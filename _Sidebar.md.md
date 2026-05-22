@@ -23,8 +23,8 @@
 - [[Sailor]]
 ### Races
 #### Common
-- [[Elf]]
 - [[Human]]
+- [[Elf]]
 - [[Dwarf]]
 - [[Gnome]]
 - [[Tiefling]]
@@ -39,7 +39,11 @@
 - [[Nekomata]]
 - [[Lagopel]]
 #### Rare
+- [[Owlin]]
+- [[Ysoki]]
+- [[Manas]]
 - [[Obitu]]
+- [[Verdalith]]
 - [[Forgeborn]]
 ### Classes
 - [[Warrior]]
