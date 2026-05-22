@@ -1,0 +1,19 @@
+Gnomes are a small, adaptable people defined by curiosity, comfort, and a deep appreciation for life in all its forms. They are as much a culture of storytellers and wanderers as they are inventors and caretakers, blending a love of discovery with a strong desire for home, community, and simple joys. They are born into warmth, community, and shared life, but carry an equally strong pull toward curiosity, movement, and discovery.
+
+Gnomish communities are typically close-knit and highly social, often organized around extended families, shared homes, and communal spaces where food, stories, and company are freely exchanged. Even in larger settlements, they tend to form tight local circles that function like small villages within a greater whole. Hospitality is a cornerstone of their culture. No visitor is expected to remain a stranger for long, and no table is truly meant for only one.
+
+Yet even the most contented gnome is rarely still for long. Curiosity is woven into their nature, pushing many to travel, explore, invent, or wander into unfamiliar places. They seek out new landscapes, strange problems, forgotten knowledge, and unexpected experiences not as an escape from home, but as a way of gathering something worth bringing back.
+
+For gnomes, stories are the bridge between these two worlds. Those who leave often do so to collect stories: real experiences, strange encounters, lessons learned through trial and discovery. Those who remain use those stories to inspire others to venture outward, to imagine what lies beyond the next hill, river, or road. In this way, storytelling is not just entertainment, but a cultural engine that keeps the cycle alive.
+
+Though generally peaceful and community-focused, gnomes are not fragile in spirit. When their homes, freedoms, or loved ones are threatened, they respond with coordinated ingenuity and quiet determination. They rarely seek conflict directly, but they are remarkably resourceful when forced to protect what matters to them. At their core, gnomes believe life is meant to be shared, remembered, and passed on. They go out into the world to gather stories, and they tell stories so others will feel inspired to live life to the fullest.
+
+### Physical Description
+Gnomes are small humanoids with compact, agile builds and expressive features. Most stand between three and four feet tall, with light frames designed for quick movement, dexterity, and endurance over brute strength. Their posture and motion often reflect their personality—lively, attentive, and constantly engaged with their surroundings.
+
+Their faces are typically rounded and highly expressive, with bright, alert eyes that convey curiosity, humor, or warmth with ease. Eye colors are often vivid and varied, including shades of blue, green, amber, hazel, and violet. Gnomish expressions tend to be open and readable, making their emotional state easy to interpret.
+
+Hair among gnomes varies widely in both color and style. Natural shades such as brown, black, blonde, and red are common, but many also exhibit uncommon tones such as silver, white, copper, or soft natural-looking tints depending on lineage. Hairstyles are often personal and expressive, ranging from simple and practical to elaborate and whimsical. Facial hair is common among adults and is frequently styled with individuality and care.
+
+### Relations
+Gnomes are naturally open, curious, and socially engaged, often forming connections quickly through conversation, shared meals, and storytelling. They tend to approach others with genuine interest, valuing lived experience and personality over status or reputation. This makes them highly adaptable in diverse societies, where they often serve as storytellers, artisans, messengers, or community connectors.
