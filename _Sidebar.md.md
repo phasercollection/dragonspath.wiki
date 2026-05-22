@@ -36,7 +36,7 @@
 - [[Orc]]
 - [[Kobold]]
 - [[Kitsune]]
-- [[Felis]]
+- [[Nekomata]]
 - [[Lagopel]]
 #### Rare
 - [[Obitu]]
