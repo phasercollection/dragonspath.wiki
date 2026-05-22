@@ -38,7 +38,7 @@
 - [[Kitsune]]
 - [[Felis]]
 - [[Lagopel]]
-#### Rare Races
+#### Rare
 - [[Obitu]]
 - [[Forgeborn]]
 ### Classes
