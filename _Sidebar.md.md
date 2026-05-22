@@ -35,6 +35,12 @@
 - [[Fairy]]
 - [[Orc]]
 - [[Kobold]]
+- [[Kitsune]]
+- [[Felis]]
+- [[Lagopel]]
+#### Rare Races
+- [[Obitu]]
+- [[Forgeborn]]
 ### Classes
 - [[Warrior]]
 - [[Monk]]
