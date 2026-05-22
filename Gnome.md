@@ -13,7 +13,7 @@ Gnomes are small humanoids with compact, agile builds and expressive features. M
 
 Their faces are typically rounded and highly expressive, with bright, alert eyes that convey curiosity, humor, or warmth with ease. Eye colors are often vivid and varied, including shades of blue, green, amber, hazel, and violet. Gnomish expressions tend to be open and readable, making their emotional state easy to interpret.
 
-Hair among gnomes varies widely in both color and style. Natural shades such as brown, black, blonde, and red are common, but many also exhibit uncommon tones such as silver, white, copper, or soft natural-looking tints depending on lineage. Hairstyles are often personal and expressive, ranging from simple and practical to elaborate and whimsical. Facial hair is common among adults and is frequently styled with individuality and care.
+Hair among gnomes varies widely in both color and style. Natural shades such as brown, black, blonde, and red are common, but many also exhibit uncommon tones such as silver, white, copper, or even unnatural-looking tints depending on lineage. Hairstyles are often personal and expressive, ranging from simple and practical to elaborate and whimsical. Facial hair is common among adults and is frequently styled with individuality and care.
 
 ### Relations
 Gnomes are naturally open, curious, and socially engaged, often forming connections quickly through conversation, shared meals, and storytelling. They tend to approach others with genuine interest, valuing lived experience and personality over status or reputation. This makes them highly adaptable in diverse societies, where they often serve as storytellers, artisans, messengers, or community connectors.
