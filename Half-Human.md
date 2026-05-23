@@ -20,7 +20,7 @@ In addition to the above traits gained from being having human ancestry, Half Hu
 
 #### Dwarf
 
-#### Dragonborn
+#### Dragonkin
 
 #### Kitsune
 
