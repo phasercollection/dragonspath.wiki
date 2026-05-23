@@ -41,7 +41,6 @@
 #### Rare
 - [[Owlin]]
 - [[Ysoki]]
-- [[Manas]]
 - [[Obitu]]
 - [[Verdalith]]
 - [[Forgeborn]]
