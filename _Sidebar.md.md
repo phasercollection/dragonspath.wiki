@@ -43,6 +43,7 @@
 - [[Verdalith]]
 - [[Ysoki]]
 #### Very Rare
+- [[Vampyr]]
 - [[Forgeborn]]
 - [[Obitu]]
 ### Classes
