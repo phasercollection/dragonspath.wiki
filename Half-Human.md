@@ -7,3 +7,20 @@ The social perception of Half Humans differs widely between cultures and histori
 ### Physical Description
 Half Humans often display blended characteristics inherited from both parent lineages, though the degree and manner of inheritance can vary substantially between individuals. In some cases, inherited features remain physically subtle, while in others they may be highly pronounced. Due to this variability, no universal physical standard exists for Half Humans as a whole, and individuals are often identified socially according to whichever ancestry is most visually apparent. Many Half Humans possess secondary characteristics that reflect mixed heritage, including unusual eye coloration, altered ear shape, atypical hair texture, inherited markings, or slight variations in musculature and build.
 
+## Racial Traits
+Ability Score Modifiers: Half Human characters gain a +2 to one ability score of their choice. <br>
+Size: Half Humans are Medium creatures and thus receive no bonuses or penalties due to their size. <br>
+Base Speed: Half Humans have a base speed of 30 feet.
+
+## Racial Heritage
+In addition to the above traits gained from being having human ancestry, Half Humans gain traits from their other parent's ancestry as well. Choose one of the following heritages to represent your mixed blood.
+#### Elf
+
+#### Orc
+
+#### Dwarf
+
+#### Dragonborn
+
+#### Kitsune
+
