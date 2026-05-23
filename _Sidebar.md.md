@@ -36,14 +36,15 @@
 - [[Orc]]
 - [[Kobold]]
 - [[Kitsune]]
-- [[Nekomata]]
-- [[Lagopel]]
 #### Rare
 - [[Owlin]]
-- [[Ysoki]]
-- [[Obitu]]
+- [[Nekomata]]
+- [[Lagopel]]
 - [[Verdalith]]
+- [[Ysoki]]
+#### Very Rare
 - [[Forgeborn]]
+- [[Obitu]]
 ### Classes
 - [[Warrior]]
 - [[Monk]]
