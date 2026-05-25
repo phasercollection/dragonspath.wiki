@@ -183,32 +183,32 @@ _The Performance skill embodies the art of expression through sound, movement, s
 
 When you gain proficiency in performance choose one of the following types of performances to be proficient at. The type of performance you are proficient at determines the skill used for the Performance skill check. This skill can be taken as a proficiency multiple times, choosing a different type of performance each time.
 
-**Vocal (Charisma)** A vocal performance includes comedy, storytelling, acting and singing. This check cannot be performed if you lose the ability to speak in any way. 
+##### **Vocal (Charisma)** A vocal performance includes comedy, storytelling, acting and singing. This check cannot be performed if you lose the ability to speak in any way. 
 
-**Instrumental (Constitution)**  An instrumental performance includes percussion, string and wind instruments. This check cannot be performed if you do not have the relevant instrument to play in your hands.
+##### **Instrumental (Constitution)**  An instrumental performance includes percussion, string and wind instruments. This check cannot be performed if you do not have the relevant instrument to play in your hands.
 
-**Physical (Dexterity)** A physical performance includes dance, mime and contortion. This check cannot be performed if your movement is impaired in any way.
+##### **Physical (Dexterity)** A physical performance includes dance, mime and contortion. This check cannot be performed if your movement is impaired in any way.
 
-**Artistic (Intelligence)** An artistic performance includes painting, drawing and sculpting. This check cannot be performed if you do not have the relevant materials for your craft. 
+##### **Artistic (Intelligence)** An artistic performance includes painting, drawing and sculpting. This check cannot be performed if you do not have the relevant materials for your craft. 
 
-Create Distraction (◆◆) You draw attention to yourself through dramatic behavior, loud performance, staged commotion, or captivating entertainment. Roll a Performance check opposed by the Perception checks of nearby observers. On success, creatures focus on your performance, allowing allies to hide, sneak, pick pockets, or move unnoticed at GM discretion. Particularly attentive, disciplined, or hostile observers may gain advantage on their opposed checks.
+**Create Distraction (◆◆)** You draw attention to yourself through dramatic behavior, loud performance, staged commotion, or captivating entertainment. Roll a Performance check opposed by the Perception checks of nearby observers. On success, creatures focus on your performance, allowing allies to hide, sneak, pick pockets, or move unnoticed at GM discretion. Particularly attentive, disciplined, or hostile observers may gain advantage on their opposed checks.
 
-Inspire Crowd (◆◆◆) You attempt to influence the emotional state of a crowd through speech, music, ritual, or dramatic display. Roll a Performance check against a DC determined by the crowd’s size, disposition, emotional state, and current circumstances. Success allows you to calm tensions, stir enthusiasm, inspire courage, encourage celebration, or direct attention toward a cause or individual. This does not force creatures to act against their nature or override direct self-preservation.
+**Inspire Crowd (◆◆◆)** You attempt to influence the emotional state of a crowd through speech, music, ritual, or dramatic display. Roll a Performance check against a DC determined by the crowd’s size, disposition, emotional state, and current circumstances. Success allows you to calm tensions, stir enthusiasm, inspire courage, encourage celebration, or direct attention toward a cause or individual. This does not force creatures to act against their nature or override direct self-preservation.
 
-Build Reputation (Downtime) By regularly performing in a settlement, court, tavern, temple, military camp, or other social environment, you establish a recognizable public identity. Roll a Performance check with a DC determined by the prominence and culture of the settlement. Success improves your local reputation, making it easier to gather rumors, secure invitations, find patrons, attract audiences, or gain access to influential individuals related to your performance style. Repeated successful performances may cause your fame to spread to neighboring regions at GM discretion. Failure may result in poor reception, ridicule, or negative rumors damaging your reputation.
+**Build Reputation (Downtime)** By regularly performing in a settlement, court, tavern, temple, military camp, or other social environment, you establish a recognizable public identity. Roll a Performance check with a DC determined by the prominence and culture of the settlement. Success improves your local reputation, making it easier to gather rumors, secure invitations, find patrons, attract audiences, or gain access to influential individuals related to your performance style. Repeated successful performances may cause your fame to spread to neighboring regions at GM discretion. Failure may result in poor reception, ridicule, or negative rumors damaging your reputation.
 
 ## Profession _______ (Varies)
 _The Profession skill represents practical expertise gained through training, labor, trade experience, and occupational responsibility. A profession reflects not only technical knowledge, but also familiarity with the culture, tools, expectations, and social connections associated with a particular field of work._
 
 When you gain proficiency in Profession choose one of the following profession types to be proficient in. The type of profession you are proficient at determines the skill used for the Profession skill check.
 
-**Labor (Strength)** Physical trades relying on endurance, force, and manual labor such as miners, smiths, lumberjacks, farmhands, or sailors.
+##### **Labor (Strength)** Physical trades relying on endurance, force, and manual labor such as miners, smiths, lumberjacks, farmhands, or sailors.
 
-**Education (Intelligence)** Educated professions requiring technical expertise, analysis, or administration such as scribes, engineers, administrators, cartographers, architects, or bureaucrats.
+##### **Education (Intelligence)** Educated professions requiring technical expertise, analysis, or administration such as scribes, engineers, administrators, cartographers, architects, or bureaucrats.
 
-**Service (Wisdom)** Practical professions centered around care, reliability, discipline, and situational judgment such as bartenders, couriers, midwives, caretakers, or courtesans.
+##### **Service (Wisdom)** Practical professions centered around care, reliability, discipline, and situational judgment such as bartenders, couriers, midwives, caretakers, or courtesans.
 
-**Trade (Charisma)** Commercial professions centered around negotiation, networking, persuasion, and public interaction such as merchants, innkeepers, brokers, or auctioneers.
+##### **Trade (Charisma)** Commercial professions centered around negotiation, networking, persuasion, and public interaction such as merchants, innkeepers, brokers, or auctioneers.
 
 **Earn a Wage** You can earn half your Profession check result in gold pieces per day of dedicated work. You know how to use the tools of your trade, how to perform the profession’s daily tasks, how to supervise helpers, and how to handle common problems. You can also answer questions about your Profession.
 
