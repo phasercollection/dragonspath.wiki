@@ -67,3 +67,30 @@ _The Crafting skill represents your aptitude for creating and evaluating various
 **Transfer an Enchantment** (10 Minutes)
 
 ----**Activate a Magic Item** (◆◆) You make a Crafting check each time you activate a device such as a wand. Failure to meet the DC means you are unable to activate the item, and it may have negative consequences depending on the specific item. If you succeed on the check, you are able to channel the magical energy stored within the item, unleashing its intended effect. Activating a magic item in this way is a minimum of two-actions, but it may be longer depending on the actual casting time of the relevant magic.----
+
+## Deception (Charisma)
+_The Deception skill embodies the art of falsehoods, allowing you to expertly weave webs of deceit and manipulate appearances. Through cunning lies, skillful disguises, and the forging of convincing documents, you can navigate the intricate realm of deception, ensuring that truth remains hidden, and your intentions shrouded in mystery._
+
+**Lie** You use deception to fool someone into believing that what you are saying is true. Make a Deception check opposed by the target's Insight check, on a successful check the target believes your lie until they are presented with believable evidence to the contrary. Deception checks are modified depending upon the believability of the lie. Note that some lies are so improbable that it is impossible to convince anyone that they are true (subject to GM discretion).
+
+**Disguise** (10 Minutes) Dress yourself up to mimic someone else's appearance. Putting on a disguise takes up to ten minutes. Your Deception check result determines how good the disguise is, and it is opposed by others’ Perception check results. You need a disguise kit or other appropriate disguise material to make this check.
+
+**Forgery** (◆◆◆) Creating a forgery takes a full round per page made. The deception check is made secretly, so that you’re not sure how good your forgery is. Your deception check is opposed by the linguistics check of the person who examines the document to verify its authenticity. 
+Forgery requires writing materials appropriate to the document being forged. To forge a document on which the handwriting is not specific to a person, you need only to have a similar document. To forge a document written in the hand of a particular person, a large sample of that person’s handwriting is needed.
+
+## Diplomacy (Charisma)
+_Diplomacy is the art of tact, persuasion, and negotiation. Those skilled in diplomacy possess a silver tongue and a keen understanding of social dynamics. With their words, they can calm tensions, sway opinions, and forge alliances in even the most challenging situations._
+
+**Convince** You can make a Diplomacy check to employ various techniques and strategies to persuade others and change their opinions or attitudes. With this skill, you can employ logical arguments, emotional appeals, or manipulation tactics to sway individuals to your point of view. This skill is opposed either by Insight or Diplomacy. You have advantage on this roll with helpful and friendly NPCs and disadvantage with unfriendly and hostile NPCs.
+
+**Shift Attitude** You can make a Diplomacy check to make an NPC favor you more. Make an opposed Diplomacy check to temporarily raise an NPC's disposition by one tier on a successful roll. Failure leaves their disposition unchanged, while a natural one lowers it by one tier. You cannot influence creatures that don't understand you or have an Intelligence of 3 or less. Influencing is generally ineffective in combat or against creatures with actively hostile intentions. You can only attempt to influence an NPC once per day, regardless of success or failure.
+
+*Note that this skill action does not affect player characters, as players retain full control over their characters' responses and decisions.*
+
+| **NPC Attitude** | **Description**                                                                         |
+| ---------------- | --------------------------------------------------------------------------------------- |
+| Helpful          | Willing to help you and responds favorably to your requests.                            |
+| Friendly         | Has a good attitude towards you but won’t necessarily stick their neck out to help you. |
+| Indifferent      | Doesn’t care about you either way. (Most NPCs start here)                               |
+| Unfriendly       | Dislikes you and doesn’t want to help you.                                              |
+| Hostile          | Actively works against you, might attack you because of their dislike.                  |
