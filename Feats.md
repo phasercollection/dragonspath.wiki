@@ -6,6 +6,7 @@
 
 ## Skill Feats
 [[Intimidating Presence]]
+[[Voice of the Wild]]
 
 ## Magic Feats
 
