@@ -4,7 +4,7 @@ We will explore the mechanics of skill checks, shedding light on how characters 
 
 ### Skill Proficiency
 
-Your character has a number of skills they are proficient in dependent on their class and their Intelligence modifier. Gaining proficiency in a skill represents a measure of training in that skill, allowing you to add the low proficiency bonus to that skill. In addition, each class has a number of favored skills, called class skills.  If a character gains proficiency in a class skill, they may add use the average proficiency instead of the low proficiency.
+Your character has a number of skills they are proficient in dependent on their class and their Intelligence modifier. Gaining proficiency in a skill represents a measure of training in that skill, allowing you to add the low proficiency bonus to that skill. In addition, each class has a number of favored skills, called class skills.  If a character gains proficiency in a class skill, they may add use the average proficiency instead of the low proficiency. Some feats or abilities grant expertise in a skill. A skill a character has expertise in uses the high proficiency.
 
 Determining the total bonus for a skill involves several steps. To arrive at the final value, follow these guidelines:
 
