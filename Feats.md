@@ -5,6 +5,7 @@
 ## Combat Feats
 
 ## Skill Feats
+[[Intimidating Presence]]
 
 ## Magic Feats
 
