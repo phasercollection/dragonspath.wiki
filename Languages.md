@@ -1,1 +1,1 @@
-Abyssal, Aklo, Aquan, Auran, Celestial, Dark Folk, Draconic, Dwarven, Elven, Giant, Gnoll, Gnome, Goblin, Halfling, Ignan, Infernal, Necril, Orc, Sphinx, Sylvan, Terran, or Undercommon.
+Common, Abyssal, Aklo, Aquan, Auran, Beastspeech, Celestial, Draconic, Dwarven, Elven, Giant, Gnoll, Gnome, Goblin, Ignan, Infernal, Necril, Orc, Sphinx, Sylvan, Terran, Undercommon.
