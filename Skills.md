@@ -86,3 +86,60 @@ _Diplomacy is the art of tact, persuasion, and negotiation. Those skilled in dip
 **Shift Attitude** You can make a Diplomacy check to make an NPC favor you more. Make an opposed Diplomacy check to temporarily raise an NPC's disposition by one tier on a successful roll. Failure leaves their disposition unchanged, while a natural one lowers it by one tier. You cannot influence creatures that don't understand you or have an Intelligence of 3 or less. Influencing is generally ineffective in combat or against creatures with actively hostile intentions. You can only attempt to influence an NPC once per day, regardless of success or failure.
 
 *Note that this skill action does not affect player characters, as players retain full control over their characters' responses and decisions.*
+
+## Engineering (Intelligence)
+_The Engineering_ _skill embodies the art and science of designing, constructing, and manipulating complex machinery, structures, and technological marvels._
+
+**Recall Mechanical Lore** (◈) You can recall knowledge about buildings, structures, constructs, and various mechanical items. Through your expertise, you can recall valuable information and insights related to these subjects. The difficulty of recalling specific details is determined by the Game Master, who considers the level of obscurity or rarity associated with the information you seek.
+
+**Check Structure** (◆) You can spend an action to determine the structural integrity of an object, including how hard it is to destroy and where its weak points would be. The result of the engineering check determines how much information you get. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
+
+**Repair**  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to their Hit Die.
+
+## Handle Animal (Charisma)
+**Calm Wild Animal** A character can use Handle Animal to improve the attitude of an animal. This skill functions just like a Diplomacy check made to improve the attitude of a person. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. 
+ 
+**Train Trick** Requires downtime or repeated checks over several hours/days. Each session, roll Handle Animal vs. a DC based on the animal’s intelligence and the complexity of the task. Success counts as progress toward mastering the new trick. 
+
+**Ride** You control your mount’s movement for 1 round. Difficult maneuvers (tight turns, jumping obstacles, charging through danger) require a Handle Animal check (DC set by terrain and action). Failure may cause the mount to slow, veer, or hesitate.
+
+## Insight (Wisdom)
+_The Insight skill sharpens your perception and intuition, allowing you to read people, situations, and the subtle cues that others might miss. Whether in negotiations, social interactions, or unraveling intricate plots, your keen insight serves as a guiding compass, guiding you toward understanding and making informed decisions._
+
+**Sense Motives** (◇⮌) This skill allows you to make accurate judgments about the social landscape and people's behavior. By astutely observing their actions, words, and demeanor, you can discern hidden motives, detect deception, and identify genuine trustworthiness. Whether it's unraveling the true intentions of others, recognizing impostors, or evaluating the authenticity of a situation, your perceptive nature enables you to navigate social complexities with confidence and insight.
+
+**Detect Influence** (◆◆) Roll Insight against a DC based on the source of influence (e.g., enchantment, possession, coercion). On success, you suspect or identify that something is off. On a critical success, you recognize the type or source of the influence (e.g., magical charm, fear, mental domination). This does not reveal the exact spell
+
+**Special** You are more likely to anticipate combat, giving you an advantage in determining the order of actions.  A character that has insight as a proficient skill gets a +1 bonus to initiative checks.
+
+## Intimidation (Charisma)
+_Intimidation is the art of wielding fear as a weapon, harnessing your presence and assertiveness to cow and dominate others. Your mastery of intimidation strikes dread into the hearts of your enemies and compels them to bend to your will, making you a force to be reckoned with._
+
+**Demoralize** (◆◆) You can use this skill to cause an opponent to become shaken for a number of rounds. The DC of this check increases with the target’s wisdom modifier and their hit dice. If you are successful, the target is shaken for one round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten an opponent this way if it is within 30 feet and can clearly see and hear you. Using demoralize on the same creature extends the duration.
+
+**Bully** You can make an Intimidation check to coerce, threaten, or pressure others into compliance through fear, dominance, or aggressive behavior. With this skill, you can employ verbal threats, imposing presence, humiliation, or displays of power to force individuals to back down or act against their better judgment. This skill is opposed either by Diplomacy or Intimidation. You have advantage on this roll against frightened, intimidated, or outnumbered NPCs and disadvantage against fearless, or defiant NPCs.
+
+**Threaten** You can make an Intimidation check to exert control and assert dominance over individuals, either through overt displays of aggression or subtle psychological manipulation. By successfully threatening your target you can intimidate them, potentially causing them to be more likely to comply with your demands. Dominant targets will shift their attitude negatively two steps if you are not a constant threat. Threatening is generally ineffective in combat. You can only attempt to threaten an NPC once per day, regardless of success or failure.
+
+## Investigation (Intelligence)
+_Investigation is a skill that allows you to meticulously examine your surroundings, uncover hidden clues, and deduce valuable information. With keen observation and a sharp analytical mind, you can delve into mysteries, solve puzzles, and uncover the truth that lies beneath the surface._
+
+**Locate Traps** (◆◆) You can actively seek out and identify hidden traps within your vicinity. By carefully examining your surroundings and employing your knowledge of trap mechanisms, you can locate concealed triggers, pressure plates, tripwires, and other trap components. This skill involves a meticulous search for telltale signs of traps, such as irregularities in the floor, suspiciously placed objects, or subtle mechanisms.
+
+**Analyze Surroundings** (◆◆) You examine your surrounding looking for things like secret doors, hidden objects, or other details of your environment. This skill enables you to gather valuable information about your surroundings, aiding in strategic planning, and piecing together mysteries.
+
+## Knowledge (Intelligence)
+_The Knowledge skill_ _represents your vast repertoire of accumulated knowledge and expertise in various subjects.  With this skill, you possess a deep understanding of academic disciplines, historical events, mythical lore, cultural customs, and much more._
+
+**Recall Historical Lore** (◈)  With this skill, you possess a deep familiarity with past events, significant historical figures, notable landmarks, cultural regions, political systems, and the intricate workings of nobility and royalty. Whether it's unraveling the mysteries of lost civilizations, tracing the lineage of noble families, or interpreting the impact of geographical factors on historical events, you can become a true scholar and guide in matters of history, geography, and nobility.
+
+**Analyze Creature** (◆) You can use this skill to identify Supernatural Beasts, Aberrations, Monstrous Humanoids, and Arcane Creatures including their special powers or vulnerabilities. In general, the DC of such a check raises with the creature’s CR. A successful check allows you to remember a bit of useful information about that creature. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
+
+## Linguistics
+_You possess a remarkable aptitude for linguistic endeavors, adept in both spoken and written communication. Your language skills extend to multiple tongues, allowing you to fluently converse and comprehend various languages given sufficient time. Additionally, your proficiency in writing enables you to skillfully create and detect forgeries._
+
+**Decipher** (◆) When faced with cryptic writing, you possess the ability to decipher its meaning. The complexity of the text determines the difficulty. Succeeding in the linguistics check grants you a general understanding of the content, equivalent to approximately one page of text. However, if the check fails by 5 or more you draw false conclusions from the text. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
+
+**Detect Forgery** (◆◆) By examining a document you can use a linguistics check to determine it’s legitimacy. The DC for this check is the original deception check used to create the document.
+
+**Special** If you are proficient in linguistics you gain an additional known [language](Languages). If it is a class skill you gain two additional known languages.
