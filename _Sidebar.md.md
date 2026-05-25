@@ -7,11 +7,11 @@
 
 ---
 
-## Character Creation
+## Rules
+- [[Character Creation]]
 - [[Attributes]]
 - [[Skills]]
 - [[Advancement]]
-## Rules
 - [[Combat]]
 - [[Magic]]
 - [[Conditions]]
