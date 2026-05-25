@@ -86,11 +86,3 @@ _Diplomacy is the art of tact, persuasion, and negotiation. Those skilled in dip
 **Shift Attitude** You can make a Diplomacy check to make an NPC favor you more. Make an opposed Diplomacy check to temporarily raise an NPC's disposition by one tier on a successful roll. Failure leaves their disposition unchanged, while a natural one lowers it by one tier. You cannot influence creatures that don't understand you or have an Intelligence of 3 or less. Influencing is generally ineffective in combat or against creatures with actively hostile intentions. You can only attempt to influence an NPC once per day, regardless of success or failure.
 
 *Note that this skill action does not affect player characters, as players retain full control over their characters' responses and decisions.*
-
-| **NPC Attitude** | **Description**                                                                         |
-| ---------------- | --------------------------------------------------------------------------------------- |
-| Helpful          | Willing to help you and responds favorably to your requests.                            |
-| Friendly         | Has a good attitude towards you but won’t necessarily stick their neck out to help you. |
-| Indifferent      | Doesn’t care about you either way. (Most NPCs start here)                               |
-| Unfriendly       | Dislikes you and doesn’t want to help you.                                              |
-| Hostile          | Actively works against you, might attack you because of their dislike.                  |
