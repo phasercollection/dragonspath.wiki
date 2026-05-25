@@ -142,4 +142,52 @@ _You possess a remarkable aptitude for linguistic endeavors, adept in both spoke
 
 **Detect Forgery** (◆◆) By examining a document you can use a linguistics check to determine it’s legitimacy. The DC for this check is the original deception check used to create the document.
 
-**Special** If you are proficient in linguistics you gain an additional known [language](Languages). If it is a class skill you gain two additional known languages.
+**Special** If you are proficient in linguistics you gain an additional known [language](Languages). If it is a class skill you gain two additional known [languages](Languages).
+
+## Medicine (Wisdom)
+_The Medicine skill encompasses your knowledge and expertise in the field of healing and medical practices. Your understanding of anatomy, physiology, and medical techniques allows you to mend wounds, alleviate suffering, and preserve the well-being of those in need._
+
+**Recall Medicinal Lore** (◈) Medicine lore, with its focus on poisons, diseases, and medicinal herbs, represents your extensive knowledge of the intricate world of toxicology, infectious ailments, and the healing properties of various flora.
+
+**Forensics** (◆) This skill allows you to examine a deceased individual and gather evidence to determine the cause of death. By carefully observing the body and studying wounds, you can identify the specific factors and circumstances that led to the person's demise. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
+
+**Stabilize** (◆◆) You usually use first aid to save a dying character. If a character is making death saving throws, you can make him stable with a medicine check (DC 8 + their character level). A stable character is not dying but does not regain consciousness. You must touch a character to apply emergency first aid.
+
+## Might (Strength)
+_Unleash your raw physical power with the might skill. Whether it's throwing heavy objects, shoving foes with a single push, or barreling your way through a locked door, your might knows no bounds._
+
+**Force**  (◆) You can exert physical force to either open a locked door or one that is being firmly held shut, or to keep a door securely closed. Make a might check vs the DC of the lock or a contested might check vs the person on the other side of the door.
+
+**Shove** (◆◆) Make a contested might check. If your check is successful, your target is pushed back 5 feet. For every 5 by which your might roll exceeds your opponent's might roll you can push the target back an additional 5 feet. A target must be shoved in a straight line, directly away from you.
+
+**Trip**  (◆◆)  As an opposed might check you can attempt to trip your opponent. You can only trip an opponent who is no more than one size category larger than you. If your might roll exceeds the target's might roll or acrobatics roll (their choice), the target is knocked prone. If your might roll fails by 10 or more, you are knocked prone instead. If the target has more than two legs, they get a +2 bonus to their might roll for each additional pair of legs they have. Some creatures—such as oozes, creatures without legs, and flying creatures—cannot be tripped.
+
+**Grab** (◆◆) You can grab a target by making a might check, pitted against your target's acrobatics or athletics check (their choice). If you succeed on this check both you and the target are grappled (see conditions). 
+
+## Nature (Wisdom)
+_Whether it's identifying plants and animals, surviving in the wilderness, or unraveling the mysteries of the natural world, your expertise in the Nature skill grants you insight and harmony with the untamed realms that surround you._
+
+**Recall Nature Lore** (◈) Nature lore grants you practical knowledge and understanding of the natural world. You can easily identify and anticipate natural hazards, swiftly recognize common plants and animals, discern unnatural weather phenomena, and detect artificial elements in the environment.
+
+**Track** (◆) To track or follow tracks in the wilderness, you must make a Nature check. The DC for this check is based on the freshness of the tracks as well as weather conditions and whether there have been any attempts to cover the tracks. You move at half your normal speed when following tracks.
+
+**Survival** You can keep yourself and others safe and fed in the wild. The DC for this check is based on how harsh the environment is and how available resources are. You can provide food and water for more people the more your check result exceeds the DC. Making this check can take between 10 minutes and an hour.
+
+## Perception (Wisdom)
+**Spot** (◆) You can make a Perception check to visually notice hidden details, concealed creatures, suspicious activity, or subtle changes in your surroundings. With this skill, you can scan an area for movement, detect disguises, or pick out important visual clues that others might overlook.
+
+**Listen** (◆) You can make a Perception check to detect and interpret sounds within your environment. With this skill, you can overhear conversations, identify approaching creatures, pinpoint hidden movement, or notice unusual noises that may signal danger or opportunity.
+
+## Performance _______ (Charisma)
+
+## Profession _______ (Intelligence)
+
+## Religion (Wisdom)
+
+## Sleight of Hand (Dexterity)
+
+## Stealth (Dexterity)
+
+## Tactics (Intelligence)
+
+## Urban (Intelligence)
