@@ -67,7 +67,7 @@ Terran is spoken by earth elementals, dao, and beings tied to stone, soil, and d
 
 ## Lost Languages
 #### Khaarune
-Kharuun was once spoken across a now-collapsed desert kingdom remembered for its monumental architecture and sun-temple dynasties. It is preserved only in broken inscriptions, funerary records, and sealed relic chambers. The language is harsh, deliberate, and heavily structured, with a strong emphasis on repetition and formal declaration. Many surviving texts suggest it was used for law, ritual, and royal decree, but the full spoken tradition has been lost.
+Khaarune was once spoken across a now-collapsed desert kingdom remembered for its monumental architecture and sun-temple dynasties. It is preserved only in broken inscriptions, funerary records, and sealed relic chambers. The language is harsh, deliberate, and heavily structured, with a strong emphasis on repetition and formal declaration. Many surviving texts suggest it was used for law, ritual, and royal decree, but the full spoken tradition has been lost.
 
 #### Iteran
 Iteran is a dead language found only in deep dungeons, catacomb cities, and sealed burial complexes that predate most surface civilizations. No culture is known to still speak it, and its origin remains uncertain even to modern scholars. The language is quiet, breathy, and fragmented in sound, as though it was designed to be spoken in enclosed stone corridors. Its phrases often trail off unnaturally, and surviving recordings suggest meaning depended heavily on echo, chamber acoustics, and spatial resonance. 
