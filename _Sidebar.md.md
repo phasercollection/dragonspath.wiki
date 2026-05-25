@@ -60,3 +60,7 @@
 - [[Feats]]
 - [[Spell Lists]]
 - [[Equipment]]
+
+---
+
+## Setting
