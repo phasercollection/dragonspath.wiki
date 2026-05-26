@@ -20,8 +20,6 @@
 ---
 
 ## Player Options
-### Backgrounds
-- [[Sailor]]
 ### Races
 #### Common
 - [[Human]]
