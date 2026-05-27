@@ -58,7 +58,7 @@
 - [[Combat Basics]]
 - [[Magic]]
 - [[Conditions]]
-- [[Damage Types]]
+- [Damage Types](Damage_Types)
 
 ---
 
