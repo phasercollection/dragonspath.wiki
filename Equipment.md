@@ -1,5 +1,3 @@
-# Equipment
-
 Equipment represents the weapons, armor, tools, supplies, and magical items a character carries during play. A character’s carrying capacity is determined by their Strength score and tracked using an inventory slot system.
 
 ---
