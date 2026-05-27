@@ -1,3 +1,6 @@
 **Attached** A weapon with the Attached tag cannot be used independently. It must be attached to another specified object to function. Once combined the object can be used as a melee weapon. Weapons with the tag property can be enchanted as melee weapons and apply their enchantment when used as a melee attack after being combined. 
 
+**Exposing** A weapon with the Exposing tag leaves its wielder open to retaliation. Whenever you make an attack with an Exposing weapon, you provoke attacks of opportunity from creatures within reach of you that are able to make them.
+
 **Monastic** Weapons with the Monastic tag are specially designed to align with the combat techniques and training of monks. Monks are proficient in all weapons with this property, making them exceptionally skilled with these tools.
+
