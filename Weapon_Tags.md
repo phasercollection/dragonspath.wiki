@@ -6,3 +6,5 @@
 
 **Monastic** Weapons with the Monastic tag are specially designed to align with the combat techniques and training of monks. Monks are proficient in all weapons with this property, making them exceptionally skilled with these tools.
 
+**Nonlethal** Weapons with the Nonlethal tag are designed to incapacitate rather than kill. Damage dealt by a Nonlethal weapon cannot kill a creature reduced to 0 hit points. Creatures reduced to 0 hit points by a Nonlethal weapon are instead knocked unconscious.
+
