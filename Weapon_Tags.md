@@ -2,5 +2,7 @@
 
 **Exposing** A weapon with the Exposing tag leaves its wielder open to retaliation. Whenever you make an attack with an Exposing weapon, you provoke attacks of opportunity from creatures within reach of you that are able to make them.
 
+**Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot.
+
 **Monastic** Weapons with the Monastic tag are specially designed to align with the combat techniques and training of monks. Monks are proficient in all weapons with this property, making them exceptionally skilled with these tools.
 
