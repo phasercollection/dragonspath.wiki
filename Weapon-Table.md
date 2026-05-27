@@ -2,15 +2,15 @@
 |       Name        | Cost | Damage | Crit |             Tags             |
 | :---------------: | :--: | :----: | :--: | :--------------------------: |
 |  Unarmed Strike   |  -   |   1    |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Nonlethal](Weapon_Tags)  |
-|    Limb Wraps     | 1 sp |  -   |   -    | [Monastic](Weapon_Tags), [Attached](Weapon_Tags) (Unarmed) |
+|    Limb Wraps     | 1 sp |  -   |   -    | [Attached](Weapon_Tags) (Unarmed) |
 | Improvised Weapon |  -   |  1d3   |  -   |              [Exposing](Weapon_Tags)               |
 
 ### One-Handed Simple Weapons
 
 |      Name       | Cost  | Damage | Crit  |                      Tags                       |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
-|     Dagger      | 2 gp  |  1d4   | 19-20 |   [Piercing](Damage_Types), [[Finesse]], [Light](Weapon_Tags)    |
-|      Kunai      | 2 gp  |  1d4   |   -   |        [Piercing](Damage_Types), [[Thrown]] (10 ft)         |
+|     Dagger      | 2 gp  |  1d4   | 19-20 |   [Melee](Weapon_Tags), [Piercing](Damage_Types), [[Finesse]], [Light](Weapon_Tags)    |
+|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types)       |
 |      Mace       | 8 gp  |  1d6   |   -   |                 [Bludgeoning](Damage_Types)                 |
 | Sharpened Hook  | 6 gp  |  1d6   |   -   |                  [Piercing](Damage_Types)                   |
 |   Shortsword    | 10 gp |  1d6   |   -   |                  [Slashing](Damage_Types)                     |
