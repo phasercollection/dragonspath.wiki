@@ -9,15 +9,15 @@
 
 |      Name       | Cost  | Damage | Crit  |                      Tags                       |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
-|     Dagger      | 2 gp  |  1d4   | 19-20 |   [Piercing](Damage_Types), [[Finesse]], [[Lightweight]]    |
+|     Dagger      | 2 gp  |  1d4   | 19-20 |   [Piercing](Damage_Types), [[Finesse]], [Light](Weapon_Tags)    |
 |      Kunai      | 2 gp  |  1d4   |   -   |        [Piercing](Damage_Types), [[Thrown]] (10 ft)         |
 |      Mace       | 8 gp  |  1d6   |   -   |                 [Bludgeoning](Damage_Types)                 |
 | Sharpened Hook  | 6 gp  |  1d6   |   -   |                  [Piercing](Damage_Types)                   |
 |   Shortsword    | 10 gp |  1d6   |   -   |                  [Slashing](Damage_Types)                     |
-|     Sickle      | 4 gp  |  1d4   |   -   |          [Slashing](Damage_Types), [[Lightweight]]          |
-| Spiked Knuckles | 1 gp  |  1d3   |   -   |   [Piercing](Damage_Types), [[Monastic]], [[Lightweight]]   |
-|  Studded Club   | 2 gp  |  1d4   |   -   |        [Bludgeoning](Damage_Types), [[Lightweight]]         |
-|  Wooden Stake   | 2 sp  |  1d2   |   -   | [Piercing](Damage_Types), [[Lightweight]], [[Vampire Bane]] |
+|     Sickle      | 4 gp  |  1d4   |   -   |          [Slashing](Damage_Types), [[Light](Weapon_Tags)          |
+| Spiked Knuckles | 1 gp  |  1d3   |   -   |   [Piercing](Damage_Types), [Monastic](Weapon_Tags), [Light](Weapon_Tags)   |
+|  Studded Club   | 2 gp  |  1d4   |   -   |        [Bludgeoning](Damage_Types), [Light](Weapon_Tags)         |
+|  Wooden Stake   | 2 sp  |  1d2   |   -   | [Piercing](Damage_Types), [Light](Weapon_Tags), [[Vampire Bane]] |
 
 ### Two-Handed Simple Weapons
 
@@ -46,14 +46,14 @@
 |  Hand Axe  |      |  1d4   |  -   |   [Slashing](Damage_Types), [[Thrown]] (15 ft), [[Lightweight]]    |
 |  Javelin   |      |        |      |                                                        |
 | Longsword  |      |        |      |                                                        |
-|  Nunchuck  |      |  1d6   |  -   |        [Bludgeoning](Damage_Types), [[Monastic]], [[Twin]]         |
-|    Pick    |      |  1d4   |  -   |   [Piercing](Damage_Types), [[Mountaineering]], [[Lightweight]]    |
+|  Nunchuck  |      |  1d6   |  -   |        [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Twin]]         |
+|    Pick    |      |  1d4   |  -   |   [Piercing](Damage_Types), [[Mountaineering]], [Light](Weapon_Tags)  |
 |  Pickaxe   |      |        |      |                                                        |
 |   Rapier   |      |        |      |                                                        |
-|    Sai     |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [[Monastic]], [[Disarming]], [[Twin]] |
+|    Sai     |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Disarming]], [[Twin]] |
 |  Scimitar  |      |        |      |                                                        |
 | Sword Cane |      |        |      |                                                        |
-|   Tonfa    |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [[Monastic]], [[Defensive]], [[Twin]] |
+|   Tonfa    |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Defensive]], [[Twin]] |
 | War Hammer |      |        |      |                                                        |
 |    Whip    |      |        |      |                                                        |
 
@@ -98,7 +98,7 @@
 |     Kukri     |      |        |          |                                                          |
 |     Sabre     |      |        |          |                                                          |
 | Scorpion Whip |      |        |          |                                                          |
-|   Starknife   |      |  1d4   |    x3    |    [Piercing](Damage_Types), [[Thrown]] (20 ft), [[Lightweight]]     |
+|   Starknife   |      |  1d4   |    x3    |    [Piercing](Damage_Types), [[Thrown]] (20 ft), [Light](Weapon_Tags)     |
 |  Stingsword   |      |        |          |                                                          |
 | Swordbreaker  |      |        |          |                                                          |
 |  Tail Hammer  |      |        |          |                                                          |
@@ -113,7 +113,6 @@
 |   Butchering Axe    |      |        |      |      |
 |    Chain Hammer     |      |        |      |      |
 |    Curved Blade     |      |        |      |      |
-|     Drum Hammer     |      |        |      |      |
 |      Flailpole      |      |        |      |      |
 |      Flickmace      |      |        |      |      |
 |       Halberd       |      |        |      |      |
