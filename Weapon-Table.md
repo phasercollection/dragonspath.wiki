@@ -2,7 +2,7 @@
 |       Name        | Cost | Damage | Crit | Weight |             Tags             |
 | :---------------: | :--: | :----: | :--: | :----: | :--------------------------: |
 |  Unarmed Strike   |  -   |   1    |  -   |   -    | [Bludgeoning](Damage_Types), Non-lethal  |
-|    Limb Wraps     | 1 sp |   -    |  -   |   -    | [Monastic](Weapon_Tags), Attached (Unarmed) |
+|    Limb Wraps     | 1 sp |   -    |  -   |   -    | [Monastic](Weapon_Tags), [Attached](Weapon_Tags) (Unarmed) |
 | Improvised Weapon |  -   |  1d3   |  -   |   -    |              -               |
 
 ### One-Handed Simple Weapons
