@@ -3,7 +3,7 @@
 | :---------------: | :--: | :----: | :--: | :--------------------------: |
 |  Unarmed Strike   |  -   |   1    |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Nonlethal](Weapon_Tags)  |
 |    Limb Wraps     | 1 sp |  -   |   -    | [Attached](Weapon_Tags) (Unarmed) |
-| Improvised Weapon |  -   |  1d3   |  -   |              [Exposing](Weapon_Tags)               |
+| Improvised Weapon |  -   |  1d3   |  -   | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Exposing](Weapon_Tags)               |
 
 ### One-Handed Simple Weapons
 
