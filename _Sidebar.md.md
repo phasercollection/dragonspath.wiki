@@ -3,19 +3,10 @@
 ## Start Here
 - [[Home]]
 - [[Core Concepts]]
-- [[Session Zero]]
-
----
-
-## Rules
 - [[Character Creation]]
 - [[Attributes]]
 - [[Skills]]
 - [[Advancement]]
-- [[Combat]]
-- [[Magic]]
-- [[Conditions]]
-
 
 ---
 
@@ -60,6 +51,14 @@
 - [[Feats]]
 - [[Spell Lists]]
 - [[Equipment]]
+
+---
+
+## Combat
+- [[Combat Basics]]
+- [[Magic]]
+- [[Conditions]]
+- [[Damage Types]]
 
 ---
 
