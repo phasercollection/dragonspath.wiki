@@ -36,13 +36,13 @@ Small slot items cannot be combined into large slots, and large slot items canno
 
 | Strength Score | Large Slots | Small Slots |
 |---|---|---|
-| 1–7 | 1 | 4 |
-| 8–11 | 2 | 8 |
-| 12–15 | 3 | 16 |
-| 16–19 | 5 | 24 |
-| 20–23 | 8 | 36 |
-| 24–27 | 11 | 48 |
-| 28+ | 14 | 60 |
+| 1–7 | 1 | 3 |
+| 8–11 | 2 | 6 |
+| 12–15 | 3 | 12 |
+| 16–19 | 5 | 18 |
+| 20–23 | 8 | 27 |
+| 24–27 | 11 | 36 |
+| 28-30 | 14 | 45 |
 
 ---
 
