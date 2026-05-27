@@ -6,11 +6,11 @@ Equipment represents the weapons, armor, tools, supplies, and magical items a ch
 
 # Index
 
-- [Weapon Table](#weapon-table)
-- [Armor Table](#armor-table)
-- [Gear Table](#gear-table)
-- [Rune Table](#rune-table)
-- [Magic Item Table](#magic-item-table)
+- [[Weapon Table]]
+- [[Armor Table]]
+- [[Gear Table]]
+- [[Rune Table]]
+- [[Magic Item Table]]
 
 ---
 
@@ -55,34 +55,22 @@ The following items do **not** count against a character’s carrying capacity:
 - One worn set of armor
 - Up to 3 small slots worth of belt pouch items
 - Attuned magic items
+- Currency
 
 Any additional carried items beyond these free equipped items must occupy inventory slots normally.
 
 ---
 
-## Weapon Slot Sizes
+## Weapon & Armor Slot Sizes
 
-Weapons occupy large slots based on their type.
+Weapons and armor occupy large slots based on their type.
 
-| Weapon Type | Slot Cost |
-|---|---|
-| Two Light Weapons | 1 Large Slot |
-| One-Handed Weapon | 1 Large Slot |
-| Two-Handed Weapon | 2 Large Slots |
-
----
-
-## Armor & Shield Slot Sizes
-
-Armor and shields occupy large slots based on their category.
-
-| Equipment Type | Slot Cost |
-|---|---|
-| Light Armor | 1 Large Slot |
-| Medium Armor | 2 Large Slots |
-| Heavy Armor | 3 Large Slots |
-| Shield | 1 Large Slot |
-| Tower Shield | 2 Large Slots |
+| Weapon Type | Slot Cost | Equipment Type | Slot Cost |
+|---|---|---|---|
+| Two Light Weapons | 1 Large Slot | Light Armor | 1 Large Slot |
+| One-Handed Weapon | 1 Large Slot | Medium Armor | 2 Large Slots |
+| Two-Handed Weapon | 2 Large Slots | Heavy Armor | 3 Large Slots |
+| Shield | 1 Large Slot | Tower Shield | 2 Large Slots |
 
 ---
 
