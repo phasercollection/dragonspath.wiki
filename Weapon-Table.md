@@ -1,7 +1,7 @@
 
 |       Name        | Cost | Damage | Crit | Weight |             Tags             |
 | :---------------: | :--: | :----: | :--: | :----: | :--------------------------: |
-|  Unarmed Strike   |  -   |   1    |  -   |   -    | [Bludgeoning](Damage_Types), Non-lethal  |
+|  Unarmed Strike   |  -   |   1    |  -   |   -    | [Bludgeoning](Damage_Types), [Nonlethal](Weapon_Tags)  |
 |    Limb Wraps     | 1 sp |   -    |  -   |   -    | [Monastic](Weapon_Tags), [Attached](Weapon_Tags) (Unarmed) |
 | Improvised Weapon |  -   |  1d3   |  -   |   -    |              [Exposing](Weapon_Tags)               |
 
