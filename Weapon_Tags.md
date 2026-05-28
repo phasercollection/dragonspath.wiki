@@ -22,6 +22,8 @@
 
 **Silent** Weapons with the Silent tag are designed to strike with minimal noise and disruption. Making an attack with a Silent weapon does not reveal your location while hidden.
 
+**Stacking** Weapons with the Stacking tag are compact and easily carried in large quantities. Up to 10 weapons with the Stacking tag can be stored within a single large inventory slot.
+
 **Trip** Weapons with the Trip tag are designed to unbalance and sweep opponents off their feet. After hitting a creature with a Trip weapon, you may use a Quick Action to force the target to make a Brace saving throw. On a failed save, the target is knocked prone.
 
 **Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
