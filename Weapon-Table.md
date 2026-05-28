@@ -22,9 +22,9 @@
 |     Name     | Cost | Damage  | Crit |                      Tags                      |
 | :----------: | :--: | :-----: | :--: | :--------------------------------------------: |
 |    Chain     | 4 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [[Flexible]]          |
-|  Greatclub   | 5 gp |   1d8   |  -   |                [Bludgeoning](Damage_Types)                 |
-| Woodsman's Axe | 3 gp | 1d6 |  -   |         [Slashing](Damage_Types), [[Versatile]]         |
-|    Spear     | 5 gp |   1d6   |  -   | [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
+|  Greatclub   | 5 gp |   1d8   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types)                 |
+| Woodsman's Axe | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Slashing](Damage_Types) |
+|    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
 
 ### Ranged Simple Weapons
 
