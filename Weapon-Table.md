@@ -10,7 +10,7 @@
 |      Name       | Cost  | Damage | Crit  |                      Tags                       |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
 |     Dagger      | 2 gp  |  1d4   | 19-20 |   [Melee](Weapon_Tags), [Piercing](Damage_Types), [Finesse](Weapon_Tags), [Light](Weapon_Tags)    |
-|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types)       |
+|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
 |      Mace       | 8 gp  |  1d6   |   -   | [Melee](Weapon_Types), [Bludgeoning](Damage_Types) |
 | Shortsword | 10 gp | 1d6 |   -   | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 | Sickle | 4 gp  | 1d4 |   -   |          [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
