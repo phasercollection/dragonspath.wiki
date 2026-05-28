@@ -18,6 +18,8 @@
 
 **Reach** Weapons with the Reach tag are capable of striking targets beyond adjacent spaces, allowing the wielder to attack from a safer distance. This tag is followed by a range value in feet, indicating the weapon’s reach. Attacks made against creatures closer than the weapon’s listed reach are made with disadvantage.
 
+**Reload** Ammunition must be loaded into this weapon with a Quick Action before it can be attacked with.
+
 **Silent** Doesnt reveal location when hidden.
 
 **Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
