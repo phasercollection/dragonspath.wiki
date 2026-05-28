@@ -7,22 +7,22 @@
 
 ### One-Handed Simple Weapons
 
-|      Name       | Cost  | Damage | Crit  |                      Tags                       |
+| Name | Cost | Damage | Crit  | Tags |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
 |     Dagger      | 2 gp  |  1d4   | 19-20 |   [Melee](Weapon_Tags), [Piercing](Damage_Types), [Finesse](Weapon_Tags), [Light](Weapon_Tags)    |
-|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
 |      Mace       | 8 gp  |  1d6   |   -   | [Melee](Weapon_Types), [Bludgeoning](Damage_Types) |
 | Shortsword | 10 gp | 1d6 |   -   | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 | Sickle | 4 gp  | 1d4 |   -   |          [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
 |  Studded Club   | 2 gp  |  1d4   |   -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Light](Weapon_Tags) |
 |  Wooden Stake   | 2 sp  |  1d2   |   -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Light](Weapon_Tags), [[Vampire Bane]] |
-|    Shuriken    | 5 sp  |  1d4   | 10 ft |  -   |               [Piercing](Damage_Types)               |
-|    Blowgun     | 2 gp  |  1d4   | 20 ft |  -   |       [Piercing](Damage_Types)     |
+|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
+|  Shuriken  | 5 sp | 1d4 |  -   | [Thrown](Weapon_Tags) (10 ft), [Piercing](Damage_Types), [Light](Weapon_Tags)  |
+|    Blowgun     | 2 gp  |  1d2  |  -   | [Ranged](Weapon_Tags) (20 ft), [Piercing](Damage_Types), [Silent](Weapon_Tags) |
 
 
 ### Two-Handed Simple Weapons
 
-|     Name     | Cost | Damage  | Crit |                      Tags                      |
+| Name | Cost | Damage | Crit | Tags |
 | :----------: | :--: | :-----: | :--: | :--------------------------------------------: |
 |    Chain     | 4 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [[Flexible]]          |
 |  Greatclub   | 5 gp |   1d8   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types)                 |
