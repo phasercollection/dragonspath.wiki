@@ -30,7 +30,7 @@
 | Iron Pike | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Piercing](Damage_Types) |
 |    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
 |     Sling      | 1 gp  |  1d4   | 20 ft |  -   |     [Bludgeoning](Damage_Types), [[Ammunition]]      |
-| Light Crossbow | 35 gp |  1d6   | 50 ft |  -   | [Piercing](Damage_Types), [[Ammunition]], [[Reload]] |
+| Crossbow | 35 gp |  1d6 |  -   | [Ranged](Weapon_Tags) (50 ft), [Piercing](Damage_Types), [Reload](Weapon_Tags) |
 
 ### One-Handed Martial Weapons
 
