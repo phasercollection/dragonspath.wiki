@@ -4,6 +4,8 @@
 
 **Finesse** Weapons with the Finesse tag are balance and precise, favoring agility and control over brure force. If the wielder has the Weapon Finesse feat, they may use Dexterity instead of Strength for attack and damage rolls with this weapon.
 
+**Flexible** Ignore AC from shields and half cover.
+
 **Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot. The other half of the large inventory slot can be occupied by any other Light weapon.
 
 **Melee** Weapons with the Melee tag are designed for close-quarters combat and rely on physical strength to strike effectively. Attacks made with a Melee weapon use the Strength modifier for attack and damage rolls.
@@ -21,3 +23,5 @@
 **Vampire Bane** Weapons with the Vampire Bane tag are specially crafted to hinder the unnatural vitality of vampires. When a weapon with the Vampire Bane tag reduces a vampire to 0 HP, that vampire loses its regeneration ability for the next hour.
 
 **Versatile** A Versatile weapon is normally wielded in two hands but can be used in one hand when needed. When wielded in one hand, the wielder doesn't add their Strength bonus to the weapon's damage rolls. Additionally, if a Versatile weapon has the Reach tag, it loses the benefits and drawbacks of the Reach tag when wielded in one hand. This means the weapon no longer gains extended reach, but it also no longer has disadvantage on adjacent targets.
+
+**Wide Arc** Quick action target an additional creature adhacent with an attack.
