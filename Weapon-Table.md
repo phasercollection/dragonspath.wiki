@@ -38,7 +38,7 @@
 | :--------: | :--: | :----: | :--: | :----------------------------------------------------: |
 | Battle Axe |      |        |      |                                                        |
 |   Flail    |      |        |      |                                                        |
-|  Hand Axe  |      |  1d4   |  -   |   [Slashing](Damage_Types), [[Thrown]] (15 ft), [[Lightweight]]    |
+|  Hand Axe  |      |  1d4   |  -   |   [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types),  [[Lightweight]]    |
 |  Javelin   |      |        |      |                                                        |
 | Longsword  |      |        |      |                                                        |
 |  Nunchuck  |      |  1d6   |  -   |        [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Twin]]         |
