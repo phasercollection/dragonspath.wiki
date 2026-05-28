@@ -21,9 +21,9 @@
 
 |     Name     | Cost | Damage  | Crit |                      Tags                      |
 | :----------: | :--: | :-----: | :--: | :--------------------------------------------: |
-|    Chain     | 4 gp |   1d6   |  -   |         [Bludgeoning](Damage_Types), [[Flexible]]          |
+|    Chain     | 4 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [[Flexible]]          |
 |  Greatclub   | 5 gp |   1d8   |  -   |                [Bludgeoning](Damage_Types)                 |
-| Quarterstaff | 2 gp | 1d6/1d8 |  -   |         [Bludgeoning](Damage_Types), [[Versatile]]         |
+| Woodsman's Axe | 3 gp | 1d6 |  -   |         [Slashing](Damage_Types), [[Versatile]]         |
 |    Spear     | 5 gp |   1d6   |  -   | [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
 
 ### Ranged Simple Weapons
@@ -68,7 +68,7 @@
 |     Lance      |      |        |      |      |
 | Lucerne Hammer |      |        |      |      |
 |  Morningstar   |      |        |      |      |
-|     Scythe     |      |        |      |      |
+|  Quarterstaff     |      |        |      |      |
 |    Trident     |      |        |      |      |
 
 ### Ranged Martial Weapons
@@ -118,7 +118,7 @@
 |     Mancatcher      |      |        |      |      |
 |    Meteor Hammer    |      |        |      |      |
 |     Ram Hammer      |      |        |      |      |
-|    Switchscythe     |      |        |      |      |
+|    Scythe     |      |        |      |      |
 | Three-Section Staff |      |        |      |      |
 |    Waistcleaver     |      |        |      |      |
 
