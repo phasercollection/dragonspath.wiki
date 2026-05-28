@@ -2,7 +2,9 @@
 
 **Exposing** A weapon with the Exposing tag leaves its wielder open to retaliation. Whenever you make an attack with an Exposing weapon, you provoke attacks of opportunity from creatures within reach of you that are able to make them.
 
-**Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot.
+**Finesse** Weapons with the Finesse tag are balance and precise, favoring agility and control over brure force. If the wielder has the Weapon Finesse feat, they may use Dexterity instead of Strength for attack and damage rolls with this weapon.
+
+**Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot. The other half of the large incentoey slot can be occupied by any other Light weapon.
 
 **Melee** Weapons with the Melee tag are designed for close-quarters combat and rely on physical strength to strike effectively. Attacks made with a Melee weapon use the Strength modifier for attack and damage rolls.
 
