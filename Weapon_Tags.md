@@ -4,7 +4,15 @@
 
 **Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot.
 
+**Melee** Weapons with the Melee tag are designed for close-quarters combat and rely on physical strength to strike effectively. Attacks made with a Melee weapon use the Strength modifier for attack and damage rolls.
+
 **Monastic** Weapons with the Monastic tag are specially designed to align with the combat techniques and training of monks. Monks are proficient in all weapons with this property, making them exceptionally skilled with these tools.
 
 **Nonlethal** Weapons with the Nonlethal tag are designed to incapacitate rather than kill. Damage dealt by a Nonlethal weapon cannot kill a creature reduced to 0 hit points. Creatures reduced to 0 hit points by a Nonlethal weapon are instead knocked unconscious.
+
+**Ranged** Weapons with the Ranged tag are designed to fire ammunition at distant targets with precision and accuracy. Attacks made with a Ranged weapon use the Dexterity modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be fired.
+
+**Reach** Weapons with the Reach tag are capable of striking targets beyond adjacent spaces, allowing the wielder to attack from a safer distance. This tag is followed by a range value in feet, indicating the weapon’s reach. Attacks made against creatures closer than the weapon’s listed reach are made with disadvantage.
+
+**Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
 
