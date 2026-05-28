@@ -37,13 +37,12 @@
 |    Name    | Cost | Damage | Crit |                          Tags                          |
 | :--------: | :--: | :----: | :--: | :----------------------------------------------------: |
 | Battle Axe | 10 gp | 1d6 | x3 | [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
-|   Flail    |      | 1d8 | - |           |
+|   Flail    |      |  | - |           |
 |  Hand Axe  |  8gp | 1d6 |  - | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types) |
 |  Javelin   |  3 gp | 1d6 | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (20 ft), [Piercing](Damage_Types) |                                                        |
-| Longsword  |      |        |      |                                                        |
-|  Nunchuck  | 2 gp |  1d6   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [Momentum](Weapon_Tag) |
-|    Pick    |      |  1d4   |  -   |   [Piercing](Damage_Types), [[Mountaineering]], [Light](Weapon_Tags)  |
-|  Pickaxe   |      |        |      |                                                        |
+| Longsword  | 12 gp | 1d8 | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
+|  Nunchuck  | 2 gp |  1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [Momentum](Weapon_Tags) |
+| Heavy Pick | 8 gp |  1d8   |  -   |   [Melee](Weapon_Tags), [Piercing](Damage_Types)  |
 |   Rapier   |      |        |      |                                                        |
 |    Sai     |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Disarming]], [[Twin]] |
 |  Scimitar  |      |        |      |                                                        |
