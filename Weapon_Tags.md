@@ -4,7 +4,7 @@
 
 **Finesse** Weapons with the Finesse tag are balance and precise, favoring agility and control over brure force. If the wielder has the Weapon Finesse feat, they may use Dexterity instead of Strength for attack and damage rolls with this weapon.
 
-**Flexible** Ignore AC from shields and half cover.
+**Flexible** Weapons with the Flexible tag are designed to bend, wrap, or maneuver around defenses that would stop more rigid arms. Attacks made with a Flexible weapon ignore Armor Class bonuses granted by shields and half cover.
 
 **Light** Weapons with the Light tag are easy to wield in one hand and ideal for swift, agile fighting styles. A Light weapon can be used in the off-hand without incurring penalties. Additionally, a Light weapon occupies only half of a large inventory slot instead of a full large inventory slot. The other half of the large inventory slot can be occupied by any other Light weapon.
 
@@ -18,11 +18,11 @@
 
 **Reach** Weapons with the Reach tag are capable of striking targets beyond adjacent spaces, allowing the wielder to attack from a safer distance. This tag is followed by a range value in feet, indicating the weapon’s reach. Attacks made against creatures closer than the weapon’s listed reach are made with disadvantage.
 
-**Reload** Ammunition must be loaded into this weapon with a Quick Action before it can be attacked with.
+**Reload** Weapons with the Reload tag require ammunition to be manually prepared before they can be fired. Ammunition must be loaded into a Reload weapon with a Quick Action before attacks can be made with it.
 
-**Silent** Doesnt reveal location when hidden.
+**Silent** Weapons with the Silent tag are designed to strike with minimal noise and disruption. Making an attack with a Silent weapon does not reveal your location while hidden.
 
-**Trip** After a successful hit, quick action saving throw or be knocked prone.
+**Trip** Weapons with the Trip tag are designed to unbalance and sweep opponents off their feet. After hitting a creature with a Trip weapon, you may use a Quick Action to force the target to make a Brace saving throw. On a failed save, the target is knocked prone.
 
 **Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
 
@@ -30,4 +30,4 @@
 
 **Versatile** A Versatile weapon is normally wielded in two hands but can be used in one hand when needed. When wielded in one hand, the wielder doesn't add their Strength bonus to the weapon's damage rolls. Additionally, if a Versatile weapon has the Reach tag, it loses the benefits and drawbacks of the Reach tag when wielded in one hand. This means the weapon no longer gains extended reach, but it also no longer has disadvantage on adjacent targets.
 
-**Wide Arc** Quick action target an additional creature adhacent with an attack.
+**Wide Arc** Weapons with the Wide Arc tag are designed to sweep through multiple foes in a single motion. After hitting a creature with a Wide Arc weapon, you may use a Quick Action to target an additional creature adjacent to both you and the original target with the same attack. This does not count as a separate Attack Action or require a separate attack roll.
