@@ -18,3 +18,6 @@
 
 **Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
 
+**Vampire Bane** Weapons with the Vampire Bane tag are specially crafted to hinder the unnatural vitality of vampires. When a weapon with the Vampire Bane tag reduces a vampire to 0 HP, that vampire loses its regeneration ability for the next hour.
+
+**Versatile** A Versatile weapon is normally wielded in two hands but can be used in one hand when needed. When wielded in one hand, the wielder doesn't add their Strength bonus to the weapon's damage rolls. Additionally, if a Versatile weapon has the Reach tag, it loses the benefits and drawbacks of the Reach tag when wielded in one hand. This means the weapon no longer gains extended reach, but it also no longer has disadvantage on adjacent targets.
