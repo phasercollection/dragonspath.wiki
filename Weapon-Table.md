@@ -24,6 +24,7 @@
 |    Chain     | 4 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [[Flexible]]          |
 |  Greatclub   | 5 gp |   1d8   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types)                 |
 | Woodsman's Axe | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Slashing](Damage_Types) |
+| Iron Pike | 1 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Piercing](Damage_Types) |
 |    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
 
 ### Ranged Simple Weapons
