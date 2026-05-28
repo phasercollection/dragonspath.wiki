@@ -16,6 +16,9 @@
 | Sickle | 4 gp  | 1d4 |   -   |          [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
 |  Studded Club   | 2 gp  |  1d4   |   -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Light](Weapon_Tags) |
 |  Wooden Stake   | 2 sp  |  1d2   |   -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Light](Weapon_Tags), [[Vampire Bane]] |
+|    Shuriken    | 5 sp  |  1d4   | 10 ft |  -   |               [Piercing](Damage_Types)               |
+|    Blowgun     | 2 gp  |  1d4   | 20 ft |  -   |       [Piercing](Damage_Types)     |
+
 
 ### Two-Handed Simple Weapons
 
@@ -26,15 +29,8 @@
 | Woodsman's Axe | 2 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 | Iron Pike | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Piercing](Damage_Types) |
 |    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [[Versatile]], [[Reach]] (10 ft) |
-
-### Ranged Simple Weapons
-
-|      Name      | Cost  | Damage | Range | Crit |                   Tags                   |
-| :------------: | :---: | :----: | :---: | :--: | :--------------------------------------: |
-|    Shuriken    | 5 sp  |  1d4   | 10 ft |  -   |               [Piercing](Damage_Types)               |
-|    Blowgun     | 2 gp  |  1d4   | 20 ft |  -   |       [Piercing](Damage_Types), [[Ammunition]]       |
-| Light Crossbow | 35 gp |  1d6   | 50 ft |  -   | [Piercing](Damage_Types), [[Ammunition]], [[Reload]] |
 |     Sling      | 1 gp  |  1d4   | 20 ft |  -   |     [Bludgeoning](Damage_Types), [[Ammunition]]      |
+| Light Crossbow | 35 gp |  1d6   | 50 ft |  -   | [Piercing](Damage_Types), [[Ammunition]], [[Reload]] |
 
 ### One-Handed Martial Weapons
 
