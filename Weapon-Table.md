@@ -87,6 +87,7 @@
 | :-----------: | :--: | :----: | :------: | :------------------------------------------------------: |
 |  Chain Sword  |      |        |          |                                                          |
 |  Claw Blade   |      |        |          |                                                          |
+| Combat Wok |      |        |          | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Cooking](Weapon_Tags) |
 |   Dogslicer   |      |        |          |                                                          |
 | Dueling Sword |      |        |          |                                                          |
 |     Estoc     |      |        |          |                                                          |
@@ -94,10 +95,11 @@
 |  Nunchuck  | 2 gp |  1d8  |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [Momentum](Weapon_Tags) |
 |     Sabre     |      |        |          |                                                          |
 | Scorpion Whip |      |        |          |                                                          |
-|   Starknife   |      |  1d4   |    x3    |    [Piercing](Damage_Types), [[Thrown]] (20 ft), [Light](Weapon_Tags)     |
+|   Starknife   |      |  1d4   |    x3    | [Piercing](Damage_Types), [[Thrown]] (20 ft), [Light](Weapon_Tags)  |
 |  Stingsword   |      |        |          |                                                          |
 | Swordbreaker  |      |        |          |                                                          |
 |  Tail Hammer  |      |        |          |                                                          |
+| Tuning Dagger |      |        |          | [Piercing](Damage_Types), [Resonant](Weapon_Tags)  |
 |   Wakizashi   |      |        |          |                                                          |
 |    War Fan    |      |        |          |                                                          |
 |  War Shield   |      |        |          |                                                          |
