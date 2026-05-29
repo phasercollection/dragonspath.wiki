@@ -99,7 +99,7 @@
 |  Stingsword   |      |        |          |                                                          |
 | Swordbreaker  |      |        |          |                                                          |
 |  Tail Hammer  |      |        |          |                                                          |
-| Tuning Dagger |      |        |          | [Piercing](Damage_Types), [Resonant](Weapon_Tags)  |
+| Tuning Dagger |      |        |          | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Musical](Weapon_Tags), [Resonant](Weapon_Tags)  |
 |   Wakizashi   |      |        |          |                                                          |
 |    War Fan    |      |        |          |                                                          |
 |  War Shield   |      |        |          |                                                          |
