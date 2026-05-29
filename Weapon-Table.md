@@ -9,7 +9,7 @@
 
 | Name | Cost | Damage | Crit  | Tags |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
-|    Blowgun     | 2 gp  |  1d2  |  -   | [Ranged](Weapon_Tags) (20 ft), [Piercing](Damage_Types), [Silent](Weapon_Tags) |
+|    Blowgun     | 2 gp  |  1d2  |  -   | [Ranged](Weapon_Tags) (20 ft), [Piercing](Damage_Types), [Reload](Weapon_Tags), [Silent](Weapon_Tags) |
 |     Dagger      | 2 gp  |  1d4   | 19-20 | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Finesse](Weapon_Tags), [Light](Weapon_Tags)    |
 |      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
 |      Mace       | 8 gp  |  1d6   |   -   | [Melee](Weapon_Types), [Bludgeoning](Damage_Types) |
