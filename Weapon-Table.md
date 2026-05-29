@@ -9,15 +9,16 @@
 
 | Name | Cost | Damage | Crit  | Tags |
 | :-------------: | :---: | :----: | :---: | :---------------------------------------------: |
+|    Blowgun     | 2 gp  |  1d2  |  -   | [Ranged](Weapon_Tags) (20 ft), [Piercing](Damage_Types), [Silent](Weapon_Tags) |
 |     Dagger      | 2 gp  |  1d4   | 19-20 | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Finesse](Weapon_Tags), [Light](Weapon_Tags)    |
+|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
 |      Mace       | 8 gp  |  1d6   |   -   | [Melee](Weapon_Types), [Bludgeoning](Damage_Types) |
+|  Shuriken  | 5 sp | 1d4 |  -   | [Thrown](Weapon_Tags) (10 ft), [Piercing](Damage_Types), [Stacking](Weapon_Tags)  |
 | Shortsword | 10 gp | 1d6 |   -   | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 | Sickle | 4 gp  | 1d4 |   -   |          [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
 |  Studded Club   | 2 gp  |  1d4   |   -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Light](Weapon_Tags) |
 |  Wooden Stake   | 2 sp  |  1d2   |   -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Light](Weapon_Tags), [[Vampire Bane]] |
-|      Kunai      | 2 gp  |  1d4   |   -   |  [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Piercing](Damage_Types), [Light](Weapon_Tags)     |
-|  Shuriken  | 5 sp | 1d4 |  -   | [Thrown](Weapon_Tags) (10 ft), [Piercing](Damage_Types), [Stacking](Weapon_Tags)  |
-|    Blowgun     | 2 gp  |  1d2  |  -   | [Ranged](Weapon_Tags) (20 ft), [Piercing](Damage_Types), [Silent](Weapon_Tags) |
+
 
 
 ### Two-Handed Simple Weapons
@@ -25,22 +26,24 @@
 | Name | Cost | Damage | Crit | Tags |
 | :----------: | :--: | :-----: | :--: | :--------------------------------------------: |
 |    Chain     | 4 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Flexible](Weapon_Tags) |
-|  Greatclub   | 5 gp |   1d8   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types)                 |
-| Woodsman's Axe | 2 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Slashing](Damage_Types) |
-| Iron Pike | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Piercing](Damage_Types) |
-|    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Versatile](Weapon_Tags), [Reach](Weapon_Tags) (10 ft) |
-|     Sling      | 1 gp  | 1d4 |  -   |   [Ranged](Weapon_Tags) (30 ft), [Bludgeoning](Damage_Types) |
 | Crossbow | 35 gp |  1d6 |  -   | [Ranged](Weapon_Tags) (50 ft), [Piercing](Damage_Types), [Reload](Weapon_Tags) |
+|  Greatclub   | 1 gp |   1d8   |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types)                 |
+| Iron Pike | 3 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Piercing](Damage_Types) |
+|     Sling      | 1 gp  | 1d4 |  -   |   [Ranged](Weapon_Tags) (30 ft), [Bludgeoning](Damage_Types) |
+|    Spear     | 5 gp |   1d6   |  -   | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Versatile](Weapon_Tags), [Reach](Weapon_Tags) (10 ft) |
+| Woodsman's Axe | 2 gp | 1d8 |  -   |         [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 
 ### One-Handed Martial Weapons
 
 |    Name    | Cost | Damage | Crit |                          Tags                          |
 | :--------: | :--: | :----: | :--: | :----------------------------------------------------: |
 | Battle Axe | 12 gp | 1d6 | x3 | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
+|    Chakram     |      |        | x3 |  [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types) |
 |  Cutlass  | 16 gp | 1d6 |  19-20  | [Melee](Weapon_Tags), [Slashing](Damage_Types), [Finesse](Weapon_Tags) |
 |  Flail | 10 gp | 1d8 | - | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types) |
 |  Hand Axe  |  8gp | 1d6 | - | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types), [Light](Weapon_Tags) |
-|  Javelin   |  3 gp | 1d6 | - | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (20 ft), [Piercing](Damage_Types) |
+| Hand Crossbow  |      |        |      |            |
+|  Javelin   |  2 gp | 1d8 | - | [Thrown](Weapon_Tags) (20 ft), [Piercing](Damage_Types) |
 |  Kukri  |  8 gp | 1d4 | 18-20 | [Melee](Weapon_Tags), [Slashing](Damage_Types), [Light](Weapon_Tags) |
 | Longsword  | 12 gp | 1d8 | - | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
 |  Morningstar   | 8 gp | 1d8 | - | [Melee](Weapon_Tags), [Bludgeoning and Piercing](Damage_Types) |
@@ -51,7 +54,7 @@
 | Sword Cane |      |        |      |    |
 |   Tonfa    |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Defensive]], [[Twin]] |
 | War Hammer | 12 gp |  1d6  | x3 | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types) |
-|    Whip    | 1 gp | 1d4 | - | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Reach](Weapon_Tags) (15 ft), [Trip](Weapon_Tags), [Nonlethal](Weapon_Tags), [Exposing](Weapon_Tags) |
+|    Whip    | 1 gp | 1d4 | - | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Flexible](Weapon_Tags), [Reach](Weapon_Tags) (15 ft), [Trip](Weapon_Tags), [Nonlethal](Weapon_Tags), [Exposing](Weapon_Tags) |
 
 ### Two-Handed Martial Weapons
 
@@ -72,10 +75,8 @@
 
 |      Name      | Cost | Damage | Crit | Tags |
 | :------------: | :--: | :----: | :--: | :--------: |
-|    Chakram     |      |        |      |            |
 |  Weighted Net  |      |        |      |            |
 |  Sling Staff   |      |        |      |            |
-| Hand Crossbow  |      |        |      |            |
 | Heavy Crossbow |      |        |      |            |
 |    Shortbow    |      |        |      |            |
 |    Longbow     |      |        |      |            |
