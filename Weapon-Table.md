@@ -87,7 +87,7 @@
 | :-----------: | :--: | :----: | :------: | :------------------------------------------------------: |
 |  Chain Sword  |      |        |          |                                                          |
 |  Claw Blade   |      |        |          |                                                          |
-| Combat Wok |      |        |          | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Cooking](Weapon_Tags) |
+| Combat Wok |      |        |          | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types), [Cooking](Weapon_Tags), [Oil Coated](Weapon_Tags) |
 |   Dogslicer   |      |        |          |                                                          |
 | Dueling Sword |      |        |          |                                                          |
 |     Estoc     |      |        |          |                                                          |
