@@ -1,6 +1,6 @@
-**Spell List** arcane, nature <br>
-**Cast** (◆) Verbal, Somatic <br>
-**Tags**  [Cantrip](Spell_Tags), [Evocation](Spell_Tags), [Acid](Damage_Types) <br>
+**Spell List** [Arcane](Arcane-Spell-List), [Nature](Nature-Spell-List) <br>
+**Cast** (◆) [Verbal](Spell-Tags), [Somatic](Spell-Tags)  <br>
+**Tags**  [Cantrip](Spell-Tags), [Evocation](Spell-Tags), [Acid](Damage-Types) <br>
 **Range** short (60 ft.)**; Area** 5 foot [Square](Area-of-Effect) <br>
 **Saving Throw** reflex half
 
