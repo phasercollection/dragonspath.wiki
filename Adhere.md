@@ -1,5 +1,5 @@
 **Spell List** arcane, nature, weave <br>
-**Cast** (◆) [Verbal][Spell_Tags], [Somatic](Spell_Tags), [Material](Spell_Tags) (tree sap) <br>
+**Cast** (◆) (Verbal)[Spell_Tags], [Somatic](Spell_Tags), [Material](Spell_Tags) (tree sap) <br>
 **Tags** [Cantrip](Spell_Tags), [Transmutation](Spell_Tags)*
 **Range** Immediate (5 ft.)**; Target** two objects or a 5 foot [Square](Area-of-Effect) surface <br>
 **Duration** 1 minute/caster level 
