@@ -1,4 +1,4 @@
-**Spell List** arcane, nature, weave <br>
+**Spell List** [Arcane](Arcane-Spell-List), [Nature](Nature-Spell-List), [Weave](Weave-Spell-List) <br>
 **Cast** (◆) [Verbal](Spell-Tags), [Somatic](Spell-Tags), [Material](Spell-Tags) (tree sap) <br>
 **Tags** [Cantrip](Spell-Tags), [Transmutation](Spell-Tags) <br>
 **Range** Immediate (5 ft.)**; Target** two objects or a 5 foot [Square](Area-of-Effect) surface <br>
