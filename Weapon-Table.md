@@ -38,7 +38,7 @@
 |    Name    | Cost | Damage | Crit |                          Tags                          |
 | :--------: | :--: | :----: | :--: | :----------------------------------------------------: |
 | Battle Axe | 12 gp | 1d6 | x3 | [Melee](Weapon_Tags), [Slashing](Damage_Types) |
-|    Chakram     |      |        | x3 |  [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types) |
+|    Chakram     | 1 gp | 1d6 | x3 |  [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types) |
 |  Cutlass  | 16 gp | 1d6 |  19-20  | [Melee](Weapon_Tags), [Slashing](Damage_Types), [Finesse](Weapon_Tags) |
 |  Flail | 10 gp | 1d8 | - | [Melee](Weapon_Tags), [Bludgeoning](Damage_Types) |
 |  Hand Axe  |  8gp | 1d6 | - | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (15 ft), [Slashing](Damage_Types), [Light](Weapon_Tags) |
@@ -49,7 +49,7 @@
 |  Morningstar   | 8 gp | 1d8 | - | [Melee](Weapon_Tags), [Bludgeoning and Piercing](Damage_Types) |
 | Heavy Pick | 8 gp |  1d8   |  -   |   [Melee](Weapon_Tags), [Piercing](Damage_Types)  |
 |   Rapier   | 20 gp | 1d6 |  19-20  | [Melee](Weapon_Tags), [Piercing](Damage_Types), [Finesse](Weapon_Tags) |
-|    Sai     |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Disarming]], [[Twin]] |
+|    Sai     |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [Disarming](Weapon_Tags), [[Twin]] |
 |  Scimitar  | 26 gp | 1d6 |  x3  | [Melee](Weapon_Tags), [Slashing](Damage_Types), [Twin](Weapon_Tags) |
 | Sword Cane |      |        |      |    |
 |   Tonfa    |      |  1d4   |  -   | [Bludgeoning](Damage_Types), [Monastic](Weapon_Tags), [[Defensive]], [[Twin]] |
