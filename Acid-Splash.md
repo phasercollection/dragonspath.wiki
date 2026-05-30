@@ -1,7 +1,6 @@
-*Cantrip Evocation* <br>
 **Spell List** arcane, nature <br>
 **Cast** (◆) Verbal, Somatic <br>
-**Trait** Acid <br>
+**Tags**  Cantrip, [Evocation](Spell Schools), [Acid](Damage_Types) <br> <br>
 **Range** short (60 ft.)**; Area** 5 foot [Square](Area-of-Effect) <br>
 **Saving Throw** reflex half
 
