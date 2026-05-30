@@ -1,7 +1,7 @@
-*Cantrip Transmutation* 
 **Spell List** arcane, nature, weave <br>
-**Cast** (◆) Verbal, Somatic, Material (tree sap) <br>
-**Range** immediate (5 ft.)**; Target** two objects or a 5 foot [Square](Area-of-Effect) surface <br>
+**Cast** (◆) [Verbal][Spell_Tags], [Somatic](Spell_Tags), [Material](Spell_Tags) (tree sap) <br>
+**Tags** [Cantrip](Spell_Tags), [Transmutation](Spell_Tags)*
+**Range** Immediate (5 ft.)**; Target** two objects or a 5 foot [Square](Area-of-Effect) surface <br>
 **Duration** 1 minute/caster level 
 
 You create a molecular bond between an object you touch and another object or surface that object is touching. Pulling the object free of that surface requires a successful athletics check against your spell DC to detach the two objects. If you instead touch one unoccupied 5-foot square, that surface becomes charged with adhering magic. That space becomes difficult terrain.
