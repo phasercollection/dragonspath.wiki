@@ -1,3 +1,11 @@
+# Index
+
+- [[Arcane Spell List]]
+- [[Armor Table]]
+- [[Gear Table]]
+- [[Rune Table]]
+- [[Magic Item Table]]
+
 ## Arcane Spell List
 #### Cantrips (30 Total)
 [[Acid Splash]], [[Adhere]], [[Animate Rope]], [[Animate Skull]], [[Approximate]], [[Black Candle]], [[Cinder Burst]], [[Dancing Lights]], [[Deep Breath]], [[Elara's Restyle]], [[Figment]], [[Ice Knife]], [[Inscribe]], [[Lich Slap]], [[Light]], [[Mage Hand]], [[Malik's Calling Card]], [[Manipulate Corpse]], [[Message]], [[Origami]], [[Pause]], [[Prestidigitation]], [[Psychic Paper]], [[Puff of Poison]], [[Raincloud]], [[Ray of Frost]], [[Read Aura]], [[Shocking Grasp]], [[Summon Pet]], [[Water Barrier]]
