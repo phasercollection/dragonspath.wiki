@@ -2,9 +2,9 @@
 
 - [[Arcane Spell List]]
 - [[Divine Spell List]]
-- [[Gear Table]]
-- [[Rune Table]]
-- [[Magic Item Table]]
+- [[Nature Spell List]]
+- [[Weave Spell List]]
+- [[Abjuration Spells]]
 
 ## Arcane Spell List
 
