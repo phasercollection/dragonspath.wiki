@@ -1,4 +1,3 @@
-## Divine Spell List
 #### Cantrips (22 Total)
 [[Animate Skull]], [[Approximate]], [[Break]], [[Consensus]], [[Create Water]], [[Elara's Restyle]], [[Forbidding Ward]], [[Haunting Hymn]], [[Illuminate]], [[Judgement]], [[Lich Slap]], [[Light]], [[Malik's Calling Card]], [[Pause]], [[Read Aura]], [[Sacred Flame]], [[Sanctify Corpse]], [[Stabilize]], [[Summon Pet]], [[Thaumaturgy]], [[Toll the Dead]], [[Ward Shell]]
 
