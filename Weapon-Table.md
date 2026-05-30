@@ -1,8 +1,8 @@
 
 |       Name        | Cost | Damage | Crit |             Tags             |
 | :---------------: | :--: | :----: | :--: | :--------------------------: |
-|  Unarmed Strike   |  -   |   1    |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage-Types), [Nonlethal](Weapon_Tags)  |
-|    Limb Wraps     | 1 sp |  -   |   -    | [Attached](Weapon_Tags) (Unarmed) |
+|  Unarmed Strike   |  -   |   1    |  -   | [Melee](Weapon_Tags), [Bludgeoning](Damage-Types), [Nonlethal](Weapon-Tags)  |
+|    Limb Wraps     | 1 sp |  -   |   -    | [Attached](Weapon-Tags) (Unarmed) |
 | Improvised Weapon |  -   |  1d3   |  -   | [Melee](Weapon_Tags), [Thrown](Weapon_Tags) (10ft), [Exposing](Weapon_Tags)               |
 
 ### One-Handed Simple Weapons
