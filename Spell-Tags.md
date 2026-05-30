@@ -1,1 +1,1 @@
-AAAA
+**Abjuration** Magic that protects and denies. Abjuration spells create barriers, shields, and wards; prevent damage, movement, or magical effects; dispel, suppress, or counter supernatural forces; grant resistance, immunity, or other forms of protection; seal locations, objects, or creatures; and banish unwanted entities, energies, or influences.
