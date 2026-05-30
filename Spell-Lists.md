@@ -1,7 +1,7 @@
 # Index
 
 - [[Arcane Spell List]]
-- [[Armor Table]]
+- [[Divine Spell List]]
 - [[Gear Table]]
 - [[Rune Table]]
 - [[Magic Item Table]]
