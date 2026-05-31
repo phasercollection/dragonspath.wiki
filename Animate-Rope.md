@@ -1,7 +1,7 @@
-*Cantrip Transmutation* 
-**Spell List** arcane, pact, psychic, weave
-**Cast** (◆) [[Verbal]]
-**Range** medium (120 ft.)**; Target** one rope-like object, length up to 50 ft.
+**Spell List** [Arcane](Arcane-Spell-List), [Weave](Weave-Spell-List) <br>
+**Cast** (◆) [Verbal](Spell-Tags) <br>
+**Tags** [Cantrip](Spell-Tags), [Transmutation](Spell-Tags) <br>
+**Range** medium (120 ft.)**; Target** one rope-like object, length up to 50 ft. <br>
 **Duration** 1 round/caster level
 
 You can animate a nonliving rope-like object. The possible commands are “coil” (form a neat, coiled stack), “coil and knot,” “loop,” “loop and knot,” “tie and knot,” and the opposites of all of the above (“uncoil,” and so forth). You can give one command each round as a swift action, as if directing an active spell.
