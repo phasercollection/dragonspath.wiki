@@ -30,4 +30,6 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 **Skilled** Humans are proficient in one additional skill of their choice.
 
+**Determination** Once per long rest, you may reroll any attack roll or saving throw you make. You can use determination after the roll is made, but before the outcome is determined.
+
 **Languages** Humans begin play speaking Common. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
