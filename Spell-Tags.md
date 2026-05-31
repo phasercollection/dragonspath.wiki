@@ -1,5 +1,7 @@
 **Abjuration** Abjuration spells are protective in nature, though some have aggressive applications. They create magical barriers; negate, or counter harmful effects and magic; seal creatures, objects, or locations; harm or repel trespassers; and banish unwanted entities or energies, sometimes sending them to other planes of existence.
 
+**Caster Level** A measure of a spellcaster's magical power and experience. A caster's level determines the strength, duration, range, and other scaling effects of their spells when specified. Unless affected by feats or abilities, a caster level is equal to the level of the creature casting the spell.
+
 **Conjuration** Conjuration spells are the art of creating and calling things into existence through magic. They create objects, materials, and magical constructs; summon creatures, energies, or phenomena; and transport creatures or objects from one location to another, whether across a room, across the world, or between planes of existence.
 
 **Divination** The school of divination encompasses spells that reveal information, uncover hidden truths, and extend perception beyond its normal limits. Divination spells allow casters to perceive distant places, detect creatures, objects, or magical effects, glimpse the past or future, and gain knowledge that would otherwise remain unknown.
