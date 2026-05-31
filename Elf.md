@@ -8,7 +8,11 @@ Despite their ancient reputation, elves are not isolationists. Many live comfort
 Elves are often viewed as calm and thoughtful, though outsiders sometimes mistake their patience for emotional distance or superiority. In truth, elves experience emotion deeply, but they are taught from an early age to maintain composure and perspective. To many elves, life is a long journey of understanding, and every action contributes to the legacy left behind for future generations.
 
 ### Relations
-Elves maintain generally positive relations with most peoples, though their perspectives are often shaped by their long lifespans and deep respect for the natural world. Humans are often viewed with a mixture of admiration and concern. Elves respect humanity's adaptability, ambition, and ability to achieve remarkable accomplishments within a single lifetime. However, they are frequently troubled by the speed at which humans expand, exploit resources, and pursue change. Dwarves share a mutual appreciation for mastery, tradition, and skilled craftsmanship. However, their philosophies often clash. Where dwarves reshape mountains into grand halls and vast kingdoms, elves prefer to work alongside nature rather than alter it. These disagreements occasionally create tension, particularly regarding mining, logging, and territorial development. Fairies are among the closest spiritual kin to elves. Both peoples share a deep connection to nature, beauty, magic, and the unseen wonders of the world. Elves often regard fairies as reminders of the wild and mysterious forces that existed before civilization, while fairies frequently see elves as trusted guardians of the natural world. Their relationship is generally friendly and cooperative, though elves sometimes find fairies frustratingly whimsical and unpredictable.
+Elves maintain generally positive relations with most peoples, though their perspectives are often shaped by their long lifespans and deep respect for the natural world. Humans are often viewed with a mixture of admiration and concern. Elves respect humanity's adaptability, ambition, and ability to achieve remarkable accomplishments within a single lifetime. However, they are frequently troubled by the speed at which humans expand, exploit resources, and pursue change. 
+
+Dwarves share a mutual appreciation for mastery, tradition, and skilled craftsmanship. However, their philosophies often clash. Where dwarves reshape mountains into grand halls and vast kingdoms, elves prefer to work alongside nature rather than alter it. These disagreements occasionally create tension, particularly regarding mining, logging, and territorial development. 
+
+Fairies are among the closest spiritual kin to elves. Both peoples share a deep connection to nature, beauty, magic, and the unseen wonders of the world. Elves often regard fairies as reminders of the wild and mysterious forces that existed before civilization, while fairies frequently see elves as trusted guardians of the natural world. Their relationship is generally friendly and cooperative, though elves sometimes find fairies frustratingly whimsical and unpredictable.
 
 ### Physical Description
 Elves are tall, graceful humanoids known for their striking appearance and fluid movements. Most elves stand between six and seven and a half feet tall, giving them an imposing presence despite their typically slender builds. Their bodies are lean and athletic rather than heavily muscular, with long limbs and balanced proportions that allow them to move with exceptional agility and quiet precision.
@@ -22,3 +26,11 @@ Elven eyes commonly appear in vivid or unusual colors such as emerald green, amb
 | ------ | ---------------- | ----------------- | -------------- |
 | Male   | 6 ft - 7 ft 3 in | 125 lbs - 200 lbs | 900 - 1,200 years |
 | Female | 6 ft 2 in - 7 ft 8 in  | 85 lbs - 160 lbs  | 900 - 1,200 years |
+
+# Racial Traits
+
+**Ability Score Modifiers** Elves are elegant and wise, but their form is frail. They gain +2 Dexterity, +2 Wisdom, and –2 Constitution.
+
+**Size** Elves are Medium creatures and thus receive no bonuses or penalties due to their size.
+
+**Base Speed** Elves have a base speed of 30 feet.
