@@ -28,3 +28,6 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 **Base Speed** Humans have a base speed of 30 feet.
 
+**Skilled** Humans are proficient in one additional skill of their choice.
+
+**Languages** Humans begin play speaking Common. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
