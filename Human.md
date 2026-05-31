@@ -22,7 +22,7 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 # Racial Traits
 
-**Ability Score Modifiers** Human characters gain a +1 bonus to three different ability scores of their choice.
+**Ability Score Modifiers** Human characters gain a +1 bonus to three different ability scores of their choice to represent their diverse natures.
 
 **Size** Humans are medium creatures and thus receive no bonuses or penalties due to their size.
 
