@@ -17,8 +17,8 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 |        | Height           | Weight            | Lifespan       |
 | ------ | ---------------- | ----------------- | -------------- |
-| Male   | 5ft - 6 ft. 6in. | 130 lbs - 220 lbs | 80 - 100 years |
-| Female | 4ft. 7in. - 6ft  | 95 lbs - 185 lbs  | 80 - 100 years |
+| Male   | 5ft - 6 ft. 6in. | 130 lbs - 250 lbs | 80 - 100 years |
+| Female | 4ft. 7in. - 6ft  | 95 lbs - 200 lbs  | 80 - 100 years |
 
 # Racial Traits
 
