@@ -7,11 +7,12 @@ Despite their ancient reputation, elves are not isolationists. Many live comfort
 
 Elves are often viewed as calm and thoughtful, though outsiders sometimes mistake their patience for emotional distance or superiority. In truth, elves experience emotion deeply, but they are taught from an early age to maintain composure and perspective. To many elves, life is a long journey of understanding, and every action contributes to the legacy left behind for future generations.
 
+### Relations
+Elves maintain generally positive relations with most peoples, though their perspectives are often shaped by their long lifespans and deep respect for the natural world. Humans are often viewed with a mixture of admiration and concern. Elves respect humanity's adaptability, ambition, and ability to achieve remarkable accomplishments within a single lifetime. However, they are frequently troubled by the speed at which humans expand, exploit resources, and pursue change.
+
 ### Physical Description
 Elves are tall, graceful humanoids known for their striking appearance and fluid movements. Most elves stand between six and seven and a half feet tall, giving them an imposing presence despite their typically slender builds. Their bodies are lean and athletic rather than heavily muscular, with long limbs and balanced proportions that allow them to move with exceptional agility and quiet precision.
 
 Their pointed ears are the most recognizable feature of the race, though ear shape and size vary between different elven cultures and bloodlines. Elven faces tend to possess sharp yet elegant features, including high cheekbones, narrow noses, and almond-shaped eyes. Their voices are often calm and melodic, carrying a natural rhythm that many other races find soothing or intimidating.
 
 Elven eyes commonly appear in vivid or unusual colors such as emerald green, amber, silver, violet, or deep blue. Their hair ranges from natural shades to colors rarely seen among humans, including silver, pale gold, snow white, copper red, deep black, or faint natural hues of green or blue. Elves age very slowly, maintaining youthful appearances for centuries with only subtle signs of age appearing over long periods of time.
-
-### Relations
