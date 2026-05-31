@@ -39,3 +39,25 @@
 | Tent (Large)      | 15 gp |    2 L     |
 | Torch             | 1 cp  |   1/2 S    |
 | Waterskin         | 2 sp  |   1/3 S    |
+
+### Alchemical Gear Table
+
+| Item                      | Price | Gear Slots |
+| ------------------------- | ----- | :--------: |
+| Acid (Flask)              | 18 gp |   1/3 S    |
+| Alchemical Cement         |       |    2 S     |
+| Alchemist's Fire (Flask)  | 20 gp |   1/3 S    |
+| Antidote (Vial)           |       |   1/10 S   |
+| Antiplague (Flask)        |       |   1/3 S    |
+| Bottled Lightning (Flask) | 30 gp |   1/3 S    |
+| Liquid Frost (Flask)      | 28 gp |   1/3 S    |
+| Ghost Ink (Vial)          |       |   1/10 S   |
+| Glue Bomb (Flask)         | 15 gp |   1/3 S    |
+| Holy Water (Flask)        |       |   1/3 S    |
+| Smelling Salts            |       |   1/3 S    |
+| Smoke Ball                | 10 gp |   1/3 S    |
+| Sunrod                    |       |   1/2 S    |
+| Tanglefoot Bag            |       |    1 S     |
+| Twitch Tonic (Flask)      |       |   1/3 S    |
+
+
