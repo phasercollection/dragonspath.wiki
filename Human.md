@@ -8,8 +8,23 @@ Despite their ambition, humans are deeply communal people. Festivals, weddings, 
 
 Humans are also creatures of contradiction. They are capable of immense compassion and staggering cruelty, breathtaking creativity and reckless destruction. A single human kingdom may produce brilliant philosophers, ruthless conquerors, saintly healers, and dangerous fanatics all within the same era. This unpredictability is both feared and admired throughout the world. Humanity rarely follows a single path for long, and it is this refusal to remain stagnant that ensures humans continue to shape the course of history again and again.
 
-### Physical Description
-Humans are medium-sized humanoids that lack natural armor, scales, fur, or other prominent physical defenses. Their appearance varies enormously between populations, with a wide range of skin tones, hair colors, eye colors, facial structures, and body types shaped by ancestry and environment. Most humans stand between five and six and a half feet tall, though exceptional individuals may fall outside this range. Their builds vary dramatically depending on lifestyle and region, from lean and wiry travelers to broad-shouldered laborers and heavily muscled warriors. Human skin can range from pale ivory to deep brown and nearly every shade between, often shaped by the environment their ancestors inhabited. Their hair grows primarily atop the head and differs widely in color and texture, appearing straight, curled, coiled, thick, fine, dark, light, or even silver with age. Many humans also grow hair along the face, particularly around the chin and jaw, which some cultivate into elaborate styles as symbols of age, status, or personal identity. Because they lack strong natural distinguishing features, humans often use clothing, hairstyles, jewelry, tattoos, and other adornments to display culture, status, profession, or personal identity, resulting in tremendous diversity in appearance across their societies.
-
 ### Relations
 Humans are highly social and adaptable, capable of forming alliances, rivalries, and cultural exchanges with nearly any people they encounter. Their curiosity and ambition drive them to explore foreign lands, establish trade networks, and involve themselves in the affairs of others, making them one of the most widespread and influential races in the world. This openness allows humans to integrate foreign customs and individuals into their societies more readily than many races, though it also means human expansion often creates tension and conflict. Humans generally admire elves for their grace, artistry, and ancient wisdom, though they often grow frustrated with elven patience and emotional distance. Dragonkin are viewed with a mixture of respect, fascination, and unease, especially in regions shaped by draconic history or conquest. Tieflings often experience prejudice in human societies, particularly in strongly religious nations, though humans are also among the most likely races to fully accept and integrate them. Human opinions on goblins vary drastically; some communities see them only as raiders and troublemakers, while others employ goblins as laborers, scouts, merchants, or mercenaries. Because humanity is so culturally diverse, almost every possible relationship can exist somewhere between humans and the  other races.
+
+### Physical Description
+Humans are medium-sized humanoids that lack natural armor, scales, fur, or other prominent physical defenses. Their appearance varies enormously between populations, with a wide range of skin tones, hair colors, eye colors, facial structures, and body types shaped by ancestry and environment. Most humans stand between four and a half and six and a half feet tall, though exceptional individuals may fall outside this range. Their builds vary dramatically depending on lifestyle and region, from lean and wiry travelers to broad-shouldered laborers and heavily muscled warriors. Human skin can range from pale ivory to deep brown and nearly every shade between, often shaped by the environment their ancestors inhabited. Their hair grows primarily atop the head and differs widely in color and texture, appearing straight, curled, coiled, thick, fine, dark, light, or even silver with age. Many humans also grow hair along the face, particularly around the chin and jaw, which some cultivate into elaborate styles as symbols of age, status, or personal identity. Because they lack strong natural distinguishing features, humans often use clothing, hairstyles, jewelry, tattoos, and other adornments to display culture, status, profession, or personal identity, resulting in tremendous diversity in appearance across their societies.
+
+
+|        | Height           | Weight            | Lifespan       |
+| ------ | ---------------- | ----------------- | -------------- |
+| Male   | 5ft - 6 ft. 6in. | 130 lbs - 220 lbs | 80 - 100 years |
+| Female | 4ft. 7in. - 6ft  | 95 lbs - 185 lbs  | 80 - 100 years |
+
+# Racial Traits
+
+**Ability Score Modifiers** Human characters gain a +1 bonus to three different ability scores of their choice.
+
+**Size** Humans are medium creatures and thus receive no bonuses or penalties due to their size.
+
+**Base Speed** Humans have a base speed of 30 feet.
+
