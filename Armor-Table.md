@@ -7,6 +7,7 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | [[Improvised Medium Armor]] | -    |    +3    |     2      | -5 ft  | -4  |      25%      | Improvised |
 | [[Improvised Heavy Armor]]  | -    |    +5    |     0      | -10 ft | -6  |      40%      | Improvised |
 | Improvised Shield           | -    |    +1    | -2 Penalty | -5 ft  | -2  |      15%      | Improvised |
+
 ### Light Armor 
 
 | Armor               | Cost  | AC Bonus | Max Dex | Speed | ACP | Spell Failure | Property |
