@@ -16,3 +16,9 @@ Elves are tall, graceful humanoids known for their striking appearance and fluid
 Their pointed ears are the most recognizable feature of the race, though ear shape and size vary between different elven cultures and bloodlines. Elven faces tend to possess sharp yet elegant features, including high cheekbones, narrow noses, and almond-shaped eyes. Their voices are often calm and melodic, carrying a natural rhythm that many other races find soothing or intimidating.
 
 Elven eyes commonly appear in vivid or unusual colors such as emerald green, amber, silver, violet, or deep blue. Their hair ranges from natural shades to colors rarely seen among humans, including silver, pale gold, snow white, copper red, deep black, or faint natural hues of green or blue. Elves age very slowly, maintaining youthful appearances for centuries with only subtle signs of age appearing over long periods of time.
+
+
+|        | Height           | Weight            | Lifespan       |
+| ------ | ---------------- | ----------------- | -------------- |
+| Male   | 6 ft - 7 ft 3 in | 125 lbs - 200 lbs | 900 - 1,200 years |
+| Female | 6 ft 2 in - 7 ft 8 in  | 85 lbs - 160 lbs  | 900 - 1,200 years |
