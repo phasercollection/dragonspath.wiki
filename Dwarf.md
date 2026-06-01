@@ -5,7 +5,12 @@ Most dwarven societies are centered around tightly connected clans and large com
 Dwarven culture places immense value on skill, reliability, and contribution to the community. Every dwarf is expected to master a trade or craft, whether it be smithing, masonry, brewing, engineering, warfare, artistry, or scholarship. Reputation is deeply important among dwarves, and one’s word is considered a reflection of both personal honor and clan legacy. Promises, contracts, and oaths are treated with extreme seriousness, sometimes lasting across generations.
 
 Dwarves are guarded, gruff, and often standoffish toward outsiders. They do not trust easily, and many dwarves believe trust should be earned through action rather than charm or promises. Their reserved nature and blunt honesty can make them appear unfriendly to races that value openness or diplomacy. However, this caution comes from a deeply rooted cultural belief that loyalty and companionship are sacred bonds that should not be given lightly.
+
 Once a dwarf considers someone a true friend, that bond is rarely broken. Dwarven loyalty is legendary, extending beyond individuals to entire communities and bloodlines. It is often said that gaining the friendship of one dwarf means gaining the respect of nearly all dwarves, save for a stubborn few unwilling to let go of old prejudices or grudges. A dwarven companion is fiercely loyal, often to a fault, willing to endure hardship, danger, or even death for those they consider kin.
+
+
+### Relations
+Despite their reputation for isolation and suspicion, dwarves are not absent from the wider world. Dwarven merchants, engineers, mercenaries, and craftsmen are found in cities across many lands, though they often maintain close ties to their ancestral clans. Wherever dwarves travel, they carry their traditions with them, preserving their customs, honoring their ancestors, and judging others not by words, but by consistency, reliability, and strength of character.
 
 ### Physical Description
 Dwarves are short, broad, and powerfully built humanoids known for their exceptional physical durability and endurance. Most dwarves stand between four and five feet tall, though their dense musculature and sturdy frames make them significantly heavier than they first appear. Their bodies are built for labor, survival, and long hours of difficult work in harsh environments.
@@ -14,5 +19,15 @@ Dwarven features are often rugged and weathered, with thick brows, strong jaws, 
 
 Beards hold strong cultural importance among many dwarven societies, particularly as symbols of maturity, pride, and identity. Both men and women in some dwarven cultures wear elaborate braids, rings, beads, or metalwork woven into their hair and beards to represent family history, achievements, or clan affiliations. Wrinkles, scars, burns, and signs of hard labor are common among older dwarves and are generally worn with pride rather than hidden. To dwarves, visible marks of hardship are signs of experience and perseverance.
 
-### Relations
-Despite their reputation for isolation and suspicion, dwarves are not absent from the wider world. Dwarven merchants, engineers, mercenaries, and craftsmen are found in cities across many lands, though they often maintain close ties to their ancestral clans. Wherever dwarves travel, they carry their traditions with them, preserving their customs, honoring their ancestors, and judging others not by words, but by consistency, reliability, and strength of character.
+|        | Height           | Weight            | Lifespan       |
+| ------ | ---------------- | ----------------- | -------------- |
+| Male   | 4 ft - 4 ft 10 in | 160 lbs - 320 lbs | 600 - 825 years |
+| Female | 4 ft - 4 ft 8 in  | 140 lbs - 300 lbs  | 570 - 800 years |
+
+# Racial Traits
+
+**Ability Score Modifiers** Dwarves are both strong and tough, but also a bit gruff. They gain +2 Strength, +2 Constitution, and –2 Charisma.
+
+**Size** Dwarves are Medium creatures and thus receive no bonuses or penalties due to their size.
+
+**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor or encumbrance.
