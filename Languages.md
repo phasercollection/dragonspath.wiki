@@ -53,6 +53,9 @@ Abyssal is spoken by demons and cults bound to chaotic, destructive forces. The 
 #### Aquan
 Aquan is spoken by water elementals, marids, and aquatic peoples touched by elemental currents. The language is smooth and continuous in sound, but it is not shaped by strict rhythmic precision. Speech in Aquan often moves in long, winding phrases that bend and curl like currents rather than structured waves. Words may overlap in meaning, or shift subtly depending on tone and context. Aquan speakers frequently use repetition not for reinforcement, but for refinement. They are restating ideas with slight emotional or tonal variation until the intended feeling is fully expressed.
 
+### Auran
+Auran is spoken by air elementals, sylphs, skybound beings, and civilizations that dwell in high altitudes or drifting aerial realms. The language is light, fluid, and ever-shifting in cadence, as though it refuses to settle into any fixed form. Speech in Auran often rises and falls unpredictably, carried more by breath and intention than by strict phonetic structure. Words can feel unfinished or open-ended, yet still fully understood by native speakers who interpret meaning through movement, rhythm, and the spaces between sounds. Within its own logic, it is a language of motion and perception, where truth is not held still but experienced as a passing current through shared atmosphere.
+
 #### Celestial
 Celestial is spoken by angels, divine messengers, and beings associated with higher planes of order and radiance. The language is clear, resonant, and deeply harmonic, with speech that feels intentionally structured and unwavering. Words are carefully formed and evenly paced, often creating a sense of inevitability or profound clarity in meaning. To many listeners, Celestial can feel overwhelming in its precision and emotional weight. Even simple expressions may carry feelings of awe, comfort, or judgment, depending on context.
 
