@@ -110,7 +110,7 @@
 | :-----------------: | :--: | :----: | :--: | :--: |
 |   Butchering Axe    |      |        |      |      |
 |    Chain Hammer     |      |        |      |      |
-|    Curved Blade     |      |        |      |      |
+|    Elven Curved Blade     |      |        |      |      |
 |      Flailpole      |      |        |      |      |
 |      Flickmace      |      |        |      |      |
 |       Halberd       |      |        |      |      |
