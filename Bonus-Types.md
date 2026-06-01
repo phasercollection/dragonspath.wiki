@@ -1,0 +1,1 @@
+**Alchemical Bonus** A bonus typically granted by alchemical items, such as potions or extracts. These bonuses represent the effects of consuming or using alchemical substances and are usually temporary.
