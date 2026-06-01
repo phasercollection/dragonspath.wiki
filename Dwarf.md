@@ -30,4 +30,4 @@ Beards hold strong cultural importance among many dwarven societies, particularl
 
 **Size** Dwarves are Medium creatures and thus receive no bonuses or penalties due to their size.
 
-**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor or encumbrance.
+**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor.
