@@ -39,14 +39,17 @@
 ### Classes
 - [[Warrior]]
 - [[Monk]]
-- [[Alchemist]]
 - [[Duelist]]
 - [[Magus]]
-- [[Templar]]
+- [[Alchemist]]
 - [[Muse]]
 - [[Sage]]
 - [[Oracle]]
 - [[Druid]]
+
+### Future Classes
+- [[Templar]]
+
 ### Other Options
 - [[Feats]]
 - [[Spell Lists]]
