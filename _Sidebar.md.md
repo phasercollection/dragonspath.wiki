@@ -48,7 +48,13 @@
 - [[Druid]]
 
 ### Future Classes
-- [[Templar]]
+- Templar
+- Ranger
+- Barbarian
+- Necromancer
+- Rune Dancer
+- Gambler
+- Warlock
 
 ### Other Options
 - [[Feats]]
