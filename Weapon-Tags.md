@@ -36,7 +36,7 @@
 
 **Trip** Weapons with the Trip tag are designed to unbalance and sweep opponents off their feet. After hitting a creature with a Trip weapon, you may use a Quick Action to force the target to make a Brace saving throw. On a failed save, the target is knocked prone.
 
-**Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier for attack and damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
+**Thrown** A weapon with the Thrown tag can be hurled directly at nearby opponents, using the wielder’s physical force to deliver the attack. Attacks made with a Thrown weapon use the Strength modifier or the Dexterity modifier for attack rolls, but do not add an ability modifer to damage rolls. This tag is followed by a range value in feet, indicating the maximum distance the weapon can be thrown.
 
 **Twin** Weapons with the Twin tag are designed to be used in matched pairs, allowing the wielder to maximize their effectiveness through coordinated strikes. While you are wielding a weapon with the Twin tag in each hand, you gain a +1 bonus to damage rolls made with those weapons. This bonus damage is the same type as the weapon's normal damage.
 
