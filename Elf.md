@@ -40,3 +40,5 @@ Elven eyes commonly appear in vivid or unusual colors such as emerald green, amb
 **Keen Senses** Elves receive a +1 [racial bonus](Bonus-Types) on perception checks.
 
 **Weapon Familiarity** Elves are proficient with longbows and treat Elven Curved Blades as martial weapons.
+
+**Languages** Elves begin play speaking Common and Elven. Elves with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
