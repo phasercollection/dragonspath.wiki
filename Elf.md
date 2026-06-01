@@ -37,6 +37,6 @@ Elven eyes commonly appear in vivid or unusual colors such as emerald green, amb
 
 **Elven Magic** Elves can cast [[Longstrider]] once per day as a spell-like ability. In addition, they can cast [[Idyllic Sleep]] and [[Know Direction]] as spell like abilities at will. Wisdom is their spellcasting modifier for these spell-like abilities.
 
-**Keen Senses** Elves receive a +1 [racial bonus]() on perception checks.
+**Keen Senses** Elves receive a +1 [racial bonus](Bonus-Types) on perception checks.
 
 **Weapon Familiarity** Elves are proficient with longbows and treat Elven Curved Blades as martial weapons.
