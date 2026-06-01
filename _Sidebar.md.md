@@ -58,8 +58,14 @@
 - [[Combat Basics]]
 - [[Magic]]
 - [[Conditions]]
-- [Damage Types](Damage_Types)
+- [Damage Types](Damage-Types)
 
 ---
 
 ## Setting
+
+
+---
+
+## Temp
+- [[Bonus Types]]
