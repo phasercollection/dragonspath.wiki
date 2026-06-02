@@ -56,6 +56,7 @@
 - [[Druid]]
 
 ### Future Classes
+- Knight
 - Templar
 - Warden
 - Barbarian
