@@ -36,6 +36,14 @@
 - [[Vampyr]]
 - [[Forgeborn]]
 - [[Obitu]]
+### Future Races
+- Crydera
+- Drow
+- Duergar
+- Tengu
+- Corvo
+- Vanaera
+- Gargoyle
 ### Classes
 - [[Warrior]]
 - [[Monk]]
@@ -52,7 +60,6 @@
 - Warden
 - Ravager
 - Necromancer
-- Rune Dancer
 - Gambler
 - Warlock
 
