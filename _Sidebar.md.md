@@ -58,7 +58,7 @@
 ### Future Classes
 - Templar
 - Warden
-- Ravager
+- Barbarian
 - Necromancer
 - Gambler
 - Warlock
