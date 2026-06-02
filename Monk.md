@@ -29,13 +29,13 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 11th      | +6      | +2      |       5       |        3         |     +40 ft     |                     |
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature                       |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power                    |
-| 14th      | +7      | +3      |       6       |        4         |     +50 ft     |                          |
+| 14th      | +7      | +3      |       6       |        4         |     +40 ft     |                          |
 | 15th      | +8      | +3      |       7       |        4         |     +50 ft     | Multiattack (3rd)                      |
 | 16th      | +8      | +3      |       7       |        5         |     +50 ft     |                    |
-| 17th      | +9      | +4      |       8       |        5         |     +60 ft     |               |
-| 18th      | +9      | +4      |       8       |        5         |     +60 ft     | Subclass Feature                       |
+| 17th      | +9      | +4      |       8       |        5         |     +50 ft     |               |
+| 18th      | +9      | +4      |       8       |        5         |     +50 ft     | Subclass Feature                       |
 | 19th      | +10     | +4      |       9       |        5         |     +60 ft     | Additional Ki Power                    |
-| 20th      | +10     | +4      |      10       |        6         |     +70 ft     |                              |
+| 20th      | +10     | +4      |      10       |        6         |     +60 ft     |                              |
  
 ## Class Features
 
