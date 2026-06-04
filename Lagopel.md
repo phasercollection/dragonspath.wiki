@@ -4,7 +4,7 @@ A defining trait of the Logopel is a lunar-influenced behavioral cycle that grad
 
 Between these points lies a gradual transition where both states intermingle, producing a wide range of intermediate temperaments rather than fixed categories. Logopel experience this shifting rhythm as a natural part of their identity, with communities adapting their social expectations, labor, travel, and traditions to accommodate these changes. Rather than being viewed as instability, this internal cycle is considered a fundamental aspect of Logopel nature. It is understood as a balancing force between inward reflection and outward motion, each phase giving strength to the other in turn.
 
-### Physical Description
+## Physical Description
 
 Logopel are humanoid in structure with prominent rabbit-like traits. They typically stand between five and a half and six and a half feet tall, with lean, lightweight builds optimized for speed, agility, and silent movement. Their physiology favors rapid acceleration, precise jumping, and controlled mid-air adjustments rather than raw physical strength.
 
