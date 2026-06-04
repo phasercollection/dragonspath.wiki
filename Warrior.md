@@ -85,6 +85,9 @@ The newly attuned weapon must be one he is currently holding or can draw as part
 
 The warrior may only swap one attunement per round in this way.
 
+### **Armor Training**
+At 10th level, the warrior has learned to move efficiently while wearing cumbersome armor. While wearing medium or heavy armor, reduce the armor's armor check penalty by 1 (to a minimum of 0). Additionally, reduce the total movement speed penalty imposed by worn armor and shields by 5 feet. This reduction applies only once, regardless of how many sources are imposing movement penalties.
+
 ### **Skirmisher**
 At 11th level, when an enemy makes an attack of opportunity against the warrior, that attack is made with disadvantage. This effect does not stack with other abilities that impose disadvantage on attacks of opportunity against the warrior.
 
@@ -93,6 +96,9 @@ Beginning at 13th level, the warrior is more proficient in assessing others. Whe
 
 ### **Improved Critical**
 At 14th level, when wielding a weapon the warrior is proficient with, his critical threat range increases by 1. This bonus stacks with other effects that increase critical threat range, such as runes or weapon traits.
+
+### **Grounded Stance**
+At 15th level, the warrior remains a threat even when knocked from his feet. Being prone does not impose disadvantage on the warrior's melee attack rolls. Additionally, the warrior may make attacks of opportunity while prone.
 
 ### **Indomitable**
 At 16th level, the warrior has advantage on saving throws against being charmed, frightened, or stunned.
