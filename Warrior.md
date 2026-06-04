@@ -16,7 +16,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
   
 #### Class Table: Warrior
 
-| **Level** | **Martial Bonus** | **Spellcasting Bonus** | **Max Runes** | Attunement Slots | **Class Features**                  |
+| **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | **Class Features**                  |
 | --------- | ------- | ------- | :-----------: | :--------------: | ----------------------------------- |
 | 1st       | +2      | +0      |       0       |        0         | Armored Brace, Peerless Fighter     |
 | 2nd       | +2      | +1      |       1       |        1         | Tactical Assessment                 |
