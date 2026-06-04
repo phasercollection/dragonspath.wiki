@@ -68,6 +68,14 @@ At 1st level, a monk gains a pool of ki points, supernatural energy he can use t
 ### **Focused Movement** 
 At 2nd level, a monk gains an enhancement bonus to his land speed, as shown on Table: Monk. A monk wearing armor or carrying a medium or heavy load loses this extra speed.
 
+### **Subclass**
+At 3rd level, the monk chooses a martial path that reflects their chosen path of enlightenment. This choice grants additional features at higher levels as described by the chosen subclass.
+
+Available subclasses include:
+
+[[Drunken Master]] An unpredictable martial artist who uses the stagger and chaos of intoxication to fluidly evade attacks and redirect momentum.
+[[Flowing Soul]] Channels astral projections of their spirit to fight alongside them, creating a fluid, multi-position presence on the battlefield.
+
 ### **Parry Blows** (◈⮌) 
 At 4th level, a monk can deflect incoming attacks. He must have at least one free hand to use this ability. Once per round when he would normally be hit with a weapon attack, he can spend a ki point to reduce the damage he takes from the attack by 1d10 + his Wisdom modifier + his monk level. If the damage from the attack is reduced to 0 it is treated as a miss and no additional effects that would occur as a result of a hit will trigger.
 
