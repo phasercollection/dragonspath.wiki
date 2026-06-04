@@ -4,6 +4,9 @@
 
 ## Combat Feats
 
+[[Strong Arm]]
+
+
 ## Skill Feats
 [[Intimidating Presence]]
 
