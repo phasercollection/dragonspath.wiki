@@ -74,6 +74,7 @@ At 3rd level, the monk chooses a martial path that reflects their chosen path of
 Available subclasses include:
 
 [[Drunken Master]] An unpredictable martial artist who uses the stagger and chaos of intoxication to fluidly evade attacks and redirect momentum.
+
 [[Flowing Soul]] Channels astral projections of their spirit to fight alongside them, creating a fluid, multi-position presence on the battlefield.
 
 ### **Parry Blows** (◈⮌) 
