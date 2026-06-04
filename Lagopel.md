@@ -10,7 +10,7 @@ Logopel are humanoid in structure with prominent rabbit-like traits. They typica
 
 Their most distinctive feature is their elongated rabbit ears, which serve both expressive and sensory roles. These ears are highly responsive, shifting position in subtle ways that reflect attention, emotional state, and environmental awareness. In some individuals, ear sensitivity allows them to detect faint vibrations or directional shifts in air and ground movement.
 
-Instead of human-like skin tones, Logopel are characterized by fur coloration, which varies widely across individuals. Their fur ranges through natural earth tones, muted grays, warm creams, deep browns, and occasionally more unusual desaturated or silvery hues. The fur often appears soft and dense, with slight seasonal variation in thickness and texture depending on environment and cycle phase.
+Logopel are characterized by fur coloration, which varies widely across individuals. Their fur ranges through natural earth tones, muted grays, warm creams, deep browns, and occasionally more unusual desaturated or silvery hues. The fur often appears soft and dense, with slight seasonal variation in thickness and texture depending on environment and cycle phase.
 
 Hair is typically thick, soft, and voluminous, blending naturally with the fur patterns and ranging in tone from subtle highlights to deeper contrasting shades. Eyes are large and highly expressive, often reflecting emotional state with unusual clarity; under certain conditions of the lunar cycle, some individuals exhibit faint reflective qualities. A small tail is present in most Logopel, though it is often concealed beneath clothing or fur layers.
 
