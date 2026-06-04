@@ -32,7 +32,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 12th      | +6      | +3      |       5       |        4         | Subclass Feature                    |
 | 13th      | +7      | +3      |       6       |        4         | Improved Tactical Assessment        |
 | 14th      | +7      | +3      |       6       |        4         | Improved Critical                   |
-| 15th      | +8      | +3      |       7       |        4         | Multiattack (3rd)                   |
+| 15th      | +8      | +3      |       7       |        4         | Multiattack (3rd), Grounded Stance  |
 | 16th      | +8      | +3      |       7       |        5         | Indomitable                         |
 | 17th      | +9      | +4      |       8       |        5         | Hardened Instincts                  |
 | 18th      | +9      | +4      |       8       |        5         | Subclass Feature                    |
