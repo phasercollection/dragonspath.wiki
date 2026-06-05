@@ -14,7 +14,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 **Class Skills** The Monk class skills are Acrobatics (Dex), Athletics (Str), Crafting (Int), Diplomacy (Cha), Insight (Wis), Knowledge (Int), Linguistics (Int), Medicine (Wis), Nature (Wis), Performance \[Visual] (Dex), Religion (Wis), Stealth (Dex), Tactics (Int), and Use Magic Device (Cha)
 
-#### Class Table: Monk
+#### Class Table: Vigilante
 
 | **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Weak Point Damage | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
