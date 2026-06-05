@@ -4,6 +4,8 @@
 
 **Charmed** A creature who is charmed can't attack the charmer or target it with harmful abilities/effects. They have disadvantage on perception checks against creatures other than the charmer.
 
+**Clumsy** A creature with the clumsy status has disadvantage on reflex saving throws and dexterity skill checks.
+
 **Controlled** A creature who is controlled cannot choose what actions they take. Their actions are determined by the creature that controls them.
 
 **Dazed** A creature who is dazed cannot take reactions.
@@ -13,6 +15,8 @@
 **Dying** A creature who is dying is also Incapacitated. A creature who is dying is at 0 HP and is making death saving throws.
 
 **Entangled** A creature who is entangled has their speed set to 0. They cannot cast spells with somatic components.
+
+**Enfeebled** A creature who is enfeebled has disadvantage on 
 
 **Fatigued** Creatures who are fatigued have stacking penalties. See Fatigues for table.
 
