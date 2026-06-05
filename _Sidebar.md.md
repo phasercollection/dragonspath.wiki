@@ -73,7 +73,7 @@
 ---
 
 ## Combat
-- [[Combat Basics]]
+- [[Gameplay Basics]]
 - [[Magic]]
 - [[Conditions]]
 - [Damage Types](Damage-Types)
