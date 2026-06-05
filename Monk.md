@@ -73,9 +73,9 @@ At 3rd level, the monk chooses a martial path that reflects their chosen path of
 
 Available subclasses include:
 
-[[Drunken Master]] An unpredictable martial artist who uses the stagger and chaos of intoxication to fluidly evade attacks and redirect momentum.
+[Drunken Master](Drunken-Master-Subclass) A martial artist who uses the stagger and chaos of intoxication to fluidly evade attacks and redirect momentum.
 
-[[Flowing Soul]] Channels astral projections of their spirit to fight alongside them, creating a fluid, multi-position presence on the battlefield.
+[Flowing Soul](Flowing-Soul-Subclass) Channels astral projections of their spirit to fight alongside them, creating a fluid, multi-position presence on the battlefield.
 
 ### **Parry Blows** (◈⮌) 
 At 4th level, a monk can deflect incoming attacks. He must have at least one free hand to use this ability. Once per round when he would normally be hit with a weapon attack, he can spend a ki point to reduce the damage he takes from the attack by 1d10 + his Wisdom modifier + his monk level. If the damage from the attack is reduced to 0 it is treated as a miss and no additional effects that would occur as a result of a hit will trigger.
