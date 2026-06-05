@@ -26,9 +26,17 @@
 
 **Invisible** When a creature is invisible they have advantage on stealth checks and they target flatfooted AC with their attacks. Creatures that rely on sight cannot directly target the invisible creature with attacks unless they guess its location or are within melee range.
 
+**Nauseated** A nauseated creature has disadvantage on all skill checks.
+
+**Panicked** A creature that is panicked is also Frightened. They must spend all of their actions fleeing from the source of their fear as long as it remains within line of sight.
+
 **Paralyzed** A creature that is paralyzed is Incapacitated and cannot take free actions. Paralyzed creatures automatically fail saving throws and melee attacks against them that overcome AC are critical hits.
 
+**Petrified** A creature who is petrified is also Unconscious except they do not fall prone. A petrified creature is treated as an object for the purpose of spells and abilities. A Petrified creature is immune to disease and is resistant to all damage. 
+
 **Prone** A creature who is prone has disadvantage on all melee attack rolls. Additionally, melee attack rolls against them have advantage and ranged attack rolls against them have disadvantage. While prone, a creature can only move up to 10 feet or their movement Speed, whichever is lower when taking a move action. Standing up from prone is an action.
+
+**Shaken** A creature that is shaken has disadvantage on all saving throws.
 
 **Slowed** A creature who is slowed can take one less action per turn. Additionally, their movement speed is halved.
 
@@ -36,8 +44,8 @@
 
 **Stunned** A creature who is stunned can take two less actions per turn. Additionally, they cannot take reactions.
 
-**Quickened** A creature who is quickened can take an additional action per turn. Additionally, their movement speed is doubled.
+**Quickened** A creature who is quickened can take an additional action per turn. Additionally, their movement speed is 50% higher.
 
 **Unconscious** A character that is unconscious is Paralyzed and unaware of their surroundings.
 
-**Wet** A creature who is wet is vulnerable to 
+**Wet** A creature who is wet is vulnerable to Lightning, but resistant to Fire. 
