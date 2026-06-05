@@ -43,6 +43,15 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 **Equipment Proficiencies** The monk is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
 
-Exploit Opening
+Weak Point Strike
 
 Works like sneak attack. Triggers on conditions on enemies. Flanked, Stunned and more.
+
+### **Subclass**
+At 3rd level, the vigilante chooses a path that represents. This choice grants additional features at higher levels as described by the chosen subclass.
+
+Available subclasses include:
+
+[Rogue](Rogue-Subclass) 
+
+[Swashbuckler](Swashbuckler-Subclass) 
