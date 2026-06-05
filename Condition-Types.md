@@ -28,11 +28,11 @@
 
 **Greased** Characters who are greased are vulnerable to fire damage. Additionally, they have advantage on checks made to escape restraints or grapples. A greased character that takes fire damage loses the greased condition.
 
-**Hidden**
+**Hidden** Creatures who are hidden do not alert other creatures to their presence. Creatures who are hidden have advantage on attack rolls against creatures that are unaware of their presence and cannot be targeted for attacks unless they are first found.
 
 **Incapacitated** A creature who is incapacitated is Prone and can only take free actions. 
 
-**Invisible** When a creature is invisible they have advantage on stealth checks and they target flatfooted AC with their attacks. Creatures that rely on sight cannot directly target the invisible creature with attacks unless they guess its location or are within melee range.
+**Invisible** When a creature is invisible they have advantage on stealth checks and they target flatfooted AC with their attacks. Creatures that rely on sight cannot directly target the invisible creature with attacks unless they guess its location or are within melee range. Invisible creatures do not trigger attacks of opportunity.
 
 **Nauseated** A nauseated creature has disadvantage on all skill checks.
 
