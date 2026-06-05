@@ -18,26 +18,26 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 | **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Weak Point Damage | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
-| 1st       | +2      | +0      |       0       |        0         |      +1d6      | Weak Point Strike,              |
-| 2nd       | +2      | +1      |       1       |        1         |      +1d6      |                        |
-| 3rd       | +2      | +1      |       1       |        1         |      +2d6     | Subclass Choice                        |
-| 4th       | +3      | +1      |       1       |        2         |      +2d6    |                             |
-| 5th       | +3      | +1      |       2       |        2         |      +3d6    |                            |
-| 6th       | +3      | +1      |       2       |        2         |      +3d6     | Subclass Feature                       |
-| 7th       | +4      | +2      |       3       |        2         |      +4d6     |     |
-| 8th       | +4      | +2      |       3       |        3         |      +4d6     |                               |
-| 9th       | +5      | +2      |       4       |        3         |      +5d6     | Subclass Feature                       |
-| 10th      | +5      | +2      |       4       |        3         |      +5d6     |                       |
-| 11th      | +6      | +2      |       5       |        3         |      +6d6    |                     |
-| 12th      | +6      | +3      |       5       |        4         |      +6d6     | Subclass Feature                       |
-| 13th      | +7      | +3      |       6       |        4         |      +7d6     |                    |
-| 14th      | +7      | +3      |       6       |        4         |      +7d6     |                          |
-| 15th      | +8      | +3      |       7       |        4         |      +8d6     |                       |
-| 16th      | +8      | +3      |       7       |        5         |      +8d6     |                    |
-| 17th      | +9      | +4      |       8       |        5         |      +9d6     |               |
-| 18th      | +9      | +4      |       8       |        5         |      +9d6    | Subclass Feature                       |
-| 19th      | +10     | +4      |       9       |        5         |      +10d6     |                     |
-| 20th      | +10     | +4      |      10       |        6         |      +10d6     |                              |
+| 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike,              |
+| 2nd       | +1      | +1      |       1       |        1         |      +1d6      |                        |
+| 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice                        |
+| 4th       | +2      | +2      |       1       |        2         |      +2d6    |                             |
+| 5th       | +2      | +2      |       2       |        2         |      +3d6    |                            |
+| 6th       | +2      | +2      |       2       |        2         |      +3d6     | Subclass Feature                       |
+| 7th       | +3      | +3      |       3       |        2         |      +4d6     |     |
+| 8th       | +3      | +3      |       3       |        3         |      +4d6     |                               |
+| 9th       | +3      | +3      |       4       |        3         |      +5d6     | Subclass Feature                       |
+| 10th      | +4      | +4      |       4       |        3         |      +5d6     |                       |
+| 11th      | +4      | +4      |       5       |        3         |      +6d6    |                     |
+| 12th      | +4      | +4      |       5       |        4         |      +6d6     | Subclass Feature                       |
+| 13th      | +5      | +5      |       6       |        4         |      +7d6     |                    |
+| 14th      | +5      | +5      |       6       |        4         |      +7d6     |                          |
+| 15th      | +5      | +5      |       7       |        4         |      +8d6     |                       |
+| 16th      | +6      | +6      |       7       |        5         |      +8d6     |                    |
+| 17th      | +6      | +6      |       8       |        5         |      +9d6     |               |
+| 18th      | +6      | +6      |       8       |        5         |      +9d6    | Subclass Feature                       |
+| 19th      | +7      | +7      |       9       |        5         |      +10d6     |                     |
+| 20th      | +7      | +7      |      10       |        6         |      +10d6     |                              |
   
 ## Class Features
 
