@@ -10,13 +10,15 @@
 
 **Dazed** A creature who is dazed cannot take reactions.
 
-**Deafened** A creature who is deafened has disadvantage on Initiative checks and sound based perception checks. Spellcasters that are deafened have a 20% spell failure chance with verbal component spells. 
+**Deafened** A creature who is deafened has disadvantage on Initiative checks and sound based perception checks. Spellcasters that are deafened have a 20% spell failure chance with verbal component spells.
+
+**Disoriented** A creature that is disoriented has disadvantage on will saves and wisdom skill checks.
 
 **Dying** A creature who is dying is also Incapacitated. A creature who is dying is at 0 HP and is making death saving throws.
 
 **Entangled** A creature who is entangled has their speed set to 0. They cannot cast spells with somatic components.
 
-**Enfeebled** A creature who is enfeebled has disadvantage on 
+**Enfeebled** A creature who is enfeebled has disadvantage on brace saving throws and strength skill checks.
 
 **Fatigued** Creatures who are fatigued have stacking penalties. See Fatigues for table.
 
@@ -25,6 +27,8 @@
 **Grappled** A creature who is Grappled is also Entangled and may only take the following actions: Melee Attack at Disadvantage; Cast a Spell without Somatic Components; Attempt to control the Grapple. A creature who takes control of a grapple can either break free, ending the grapple for both creatures, or maintain the grapple, ending the Grappled condition on themselves and applying the Grappled condition to their original grappler instead.
 
 **Greased** Characters who are greased are vulnerable to fire damage. Additionally, they have advantage on checks made to escape restraints or grapples. A greased character that takes fire damage loses the greased condition.
+
+**Hidden**
 
 **Incapacitated** A creature who is incapacitated is Prone and can only take free actions. 
 
@@ -47,6 +51,8 @@
 **Stable** A creature who is stable is Incapacitated. They are at 0 hp but are not making death saving throws.
 
 **Stunned** A creature who is stunned can take two less actions per turn. Additionally, they cannot take reactions.
+
+**Suppressed** A creature who is suppressed has disadvantage on influence saving throws and charisma skill checks.
 
 **Quickened** A creature who is quickened can take an additional action per turn. Additionally, their movement speed is 50% higher.
 
