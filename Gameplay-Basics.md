@@ -24,14 +24,14 @@ Skill checks cover a wide range of actions, including physical feats like climbi
 
 Together, skill checks provide a flexible resolution system for non-combat challenges, using the same core mechanics as attacks and saves to keep gameplay consistent and easy to learn.
 
-### Combat Rules
+## Combat Rules
 
-#### Rounds in Combat
+### Rounds in Combat
 A round represents approximately six seconds of combat time, during which every creature involved in the encounter takes one turn. The order of turns is determined by initiative at the start of combat and remains the same each round unless an effect changes it. Once every creature has taken a turn, the round ends and a new round begins.
 
 On your turn, you have 3 actions to spend. You may combine actions in any way as long as you have enough remaining on your turn. At the end of your turn, you regain all 3 actions.
 
-#### Actions
+### Actions
 [[Action Table]] <br>
 Each character has 3 actions on their turn. These actions represent everything a character can do in a short span of combat time, including moving, attacking, using abilities, and casting spells. After ending your turn, you regain all 3 actions regardless of the amount of actions you had left when you ended your turn.
 
@@ -43,7 +43,7 @@ Free actions do not cost any actions and may be taken any number of times, as lo
 
 Reactions are actions taken outside a character’s turn in response to specific triggers, such as being attacked or an enemy moving. Some reactions are free, some cost a quick action, some cost a full action, and more powerful reactions may cost multiple actions. A reaction can only be used if the character has enough actions available to pay its cost. Taking reactions means you have less actions available on your next turn.
 
-#### Movement
+### Movement
 
 Movement in combat is measured on a battle grid made up of 5-foot squares. Each square represents a fixed amount of space a character can occupy or move through during their turn. A character’s Speed determines how far they can move in squares when they spend actions to move.
 
@@ -53,7 +53,7 @@ Movement is affected by the environment and conditions. Difficult terrain may re
 
 Moving through another creature’s space is generally not allowed unless that creature is two or more sizes larger or smaller than you, or an ability explicitly permits it. You may not end your movement in a square already occupied by another creature.
 
-##### Attacking
+### Attacking
 Attacks are used to directly harm or hinder another creature. When you make an attack, you choose a valid target within the range of your weapon or ability. The result of the attack is determined by rolling a d20 and comparing it to the target’s Armor Class (AC). If the result meets or exceeds the target’s AC, the attack hits. If it is lower, the attack misses.
 
 An attack may be affected by Advantage or Disadvantage based on conditions, positioning, or abilities. These effects change how many dice are rolled and which result is used, but they do not otherwise alter the structure of the attack. Some abilities or conditions may also prevent a creature from being targeted, or may change what counts as a valid attack.
