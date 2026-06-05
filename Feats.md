@@ -6,6 +6,8 @@
 
 [[Strong Arm]]
 
+[[Diehard]]
+
 
 ## Skill Feats
 [[Intimidating Presence]]
