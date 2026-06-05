@@ -34,3 +34,7 @@ Reactions are actions taken outside a character’s turn in response to specific
 Movement in combat is measured on a battle grid made up of 5-foot squares. Each square represents a fixed amount of space a character can occupy or move through during their turn. A character’s Speed determines how far they can move in squares when they spend actions to move.
 
 When you move, you shift your position from one square to another adjacent square. Movement can be made in any direction, including diagonally, unless the GM specifies otherwise for a particular situation or terrain.
+
+Movement is affected by the environment and conditions. Difficult terrain may require additional effort to enter or reduce how far you can move in a turn. Some conditions or effects may reduce your Speed, restrict movement entirely, or prevent you from entering certain squares. If your movement is reduced to zero, you cannot change your position on the grid unless an ability allows it.
+
+Moving through another creature’s space is generally not allowed unless that creature is two or more sizes larger or smaller than you, or an ability explicitly permits it. You may not end your movement in a square already occupied by another creature.
