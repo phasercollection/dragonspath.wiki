@@ -1,0 +1,1 @@
+Can take a single action while Dying or while Stable.
