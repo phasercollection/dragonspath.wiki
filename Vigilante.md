@@ -1,4 +1,6 @@
-_Through their rigorous training and unwavering dedication, monks unlock the extraordinary potential that lies within every individual. They are masters of martial arts, seamlessly blending graceful movements with deadly strikes. Their bodies are honed to perfection, their minds attuned to the harmony of the universe._
+_They are the heroes of a hundred impossible stories, their names carried on whispers, songs, and campfire tales across the land. No fortress wall is too high, no leap too daring, and no challenge too great for a vigilante. With unmatched agility and fearless determination, they dance through danger with effortless grace, turning every encounter into a spectacle that leaves allies inspired and enemies humiliated. Their deeds grow with every telling, blurring the line between truth and legend.
+
+They possess an instinctive understanding of timing, opportunity, and showmanship, always seeming to be exactly where they are needed most. Whether swinging from chandeliers, racing across rooftops, or crossing blades with a foe thought unbeatable, they thrive where others would falter. Their exploits become stories, their stories become legends, and their legends grant them a presence larger than life._
 
 **Hit Dice** 1d8
 
