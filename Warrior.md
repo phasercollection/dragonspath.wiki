@@ -58,7 +58,7 @@ At 3rd level, the warrior chooses a martial path that reflects their combat phil
 Available subclasses include:
 
 - [[Titan]] A devastating frontline combatant who overwhelms enemies with immense strength and oversized weapons.
-- [[Tactician]] A disciplined battlefield strategist who uses maneuvers, positioning, and leadership to control combat.
+- [Tactician](Tactician-Subclass) A disciplined battlefield strategist who uses maneuvers, positioning, and leadership to control combat.
 
 ### **Adrenaline Rush** (◇)
 At 4th level, the warrior has hidden reserves of stamina that they can draw upon. When rolling initiative, the warrior gains temporary hit points equal to their warrior level.
