@@ -28,7 +28,7 @@
 
 **Greased** Characters who are greased are vulnerable to fire damage. Additionally, they have advantage on checks made to escape restraints or grapples. A greased character that takes fire damage loses the greased condition.
 
-**Hidden** Creatures who are hidden do not alert other creatures to their presence. Creatures who are hidden have advantage on attack rolls against creatures that are unaware of their presence and cannot be targeted for attacks unless they are first found. Taking the attack action or casting a spell with verbal or somatic components breaks the hidden condition.
+**Hidden** Creatures who are hidden do not alert other creatures to their presence. Creatures who are hidden have advantage on attack rolls against creatures that are unaware of their presence and cannot be targeted for attacks unless they are first found. Stepping into line of sight, taking the attack action or casting a spell with verbal or somatic components breaks the hidden condition.
 
 **Incapacitated** A creature who is incapacitated is Prone and can only take free actions. 
 
