@@ -47,7 +47,7 @@
 ### Classes
 - [[Warrior]]
 - [[Monk]]
-- [[Duelist]]
+- [[Vigilante]]
 - [[Magus]]
 - [[Alchemist]]
 - [[Muse]]
