@@ -24,9 +24,9 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 4th       | +3      | +1      |       1       |        2         | Adrenaline Rush                     |
 | 5th       | +3      | +1      |       2       |        2         | Multiattack                         |
 | 6th       | +3      | +1      |       2       |        2         | Subclass Feature                    |
-| 7th       | +4      | +2      |       3       |        2         | Veteran's Bearing, Improved Tactical Assessment                    |
+| 7th       | +4      | +2      |       3       |        2         | Veteran's Bearing                   |
 | 8th       | +4      | +2      |       3       |        3         | Quick Bind                          |
-| 9th       | +5      | +2      |       4       |        3         | Subclass Feature        |
+| 9th       | +5      | +2      |       4       |        3         | Subclass Feature                    |
 | 10th      | +5      | +2      |       4       |        3         | Multiattack (2nd), Armor Training   |
 | 11th      | +6      | +2      |       5       |        3         | Skirmisher                          |
 | 12th      | +6      | +3      |       5       |        4         | Subclass Feature                    |
