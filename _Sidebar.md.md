@@ -87,3 +87,4 @@
 
 ## Temp
 - [[Bonus Types]]
+- [[Condition Types]]
