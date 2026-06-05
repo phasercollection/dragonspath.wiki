@@ -6,11 +6,11 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 **Proficient Skills** 6 + Intelligence Modifier
 
-**High Proficiencies** Reflex Saves, Fortitude Saves, Martial Attack Bonus
+**High Proficiencies** Reflex Saves, Fortitude Saves
 
-**Standard Proficiencies** Influence Saves, Brace Saves, Class Skills
+**Standard Proficiencies** Influence Saves, Brace Saves, Martial Attack Bonus, Spellcasting Attack Bonus, Class Skills
 
-**Low Proficiencies** Will Saves, Spellcasting Attack Bonus, Non-Class Skills
+**Low Proficiencies** Will Saves, Non-Class Skills
 
 **Class Skills** The Monk class skills are Acrobatics (Dex), Athletics (Str), Crafting (Int), Diplomacy (Cha), Insight (Wis), Knowledge (Int), Linguistics (Int), Medicine (Wis), Nature (Wis), Performance \[Visual] (Dex), Religion (Wis), Stealth (Dex), Tactics (Int), and Use Magic Device (Cha)
 
