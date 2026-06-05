@@ -42,5 +42,8 @@ At 9th level, the tactician may issue a Rally Cry by spending one focus die. All
 ### **Additional Battle Maneuvers**
 At 12th level, the tactician’s Focus Dice increase from d6s to d8s. In addition, the tactician learns one additional Battle Maneuver.
 
+### **Placeholder**
+15th level
+
 ### **Battle Insight** (◈)
 At 18th level, a tactician can grant his Intelligence modifier as an Insight Bonus on the attack rolls made by a single ally within line of sight that can hear the tactician. The chosen ally gains the bonus until the end of the tactician’s next turn. This ability can only be used once per round.
