@@ -31,7 +31,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 11th      | +6      | +2      |       5       |        3         | Skirmisher                          |
 | 12th      | +6      | +3      |       5       |        4         | Subclass Feature                    |
 | 13th      | +7      | +3      |       6       |        4         | Improved Tactical Assessment        |
-| 14th      | +7      | +3      |       6       |        4         | Improved Critical                   |
+| 14th      | +7      | +3      |       6       |        4         | Grounded Stance                     |
 | 15th      | +8      | +3      |       7       |        4         | Multiattack (3rd), Subclass Feature |
 | 16th      | +8      | +3      |       7       |        5         | Indomitable                         |
 | 17th      | +9      | +4      |       8       |        5         | Hardened Instincts                  |
@@ -94,11 +94,8 @@ At 11th level, when an enemy makes an attack of opportunity against the warrior,
 ### **Improved Tactical Assessment**
 Beginning at 13th level, the warrior is more proficient in assessing others. When analyzing a creature with Tactical Assessment the warrior may choose one of its ability scores, saving throws or skills instead of its level to learn whether it is equal, superior, or inferior to the warrior's.
 
-### **Improved Critical**
-At 14th level, when wielding a weapon the warrior is proficient with, his critical threat range increases by 1. This bonus stacks with other effects that increase critical threat range, such as runes or weapon traits.
-
 ### **Grounded Stance**
-At 15th level, the warrior remains a threat even when knocked from his feet. Being prone does not impose disadvantage on the warrior's melee attack rolls. Additionally, the warrior may make attacks of opportunity while prone.
+At 14th level, the warrior remains a threat even when knocked from his feet. Being prone does not impose disadvantage on the warrior's melee attack rolls. Additionally, the warrior may make attacks of opportunity while prone.
 
 ### **Indomitable**
 At 16th level, the warrior has advantage on saving throws against being charmed, frightened, or stunned.
