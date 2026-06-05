@@ -57,12 +57,12 @@
 
 ### Future Classes
 - Knight
+- Barbarian
+- Gambler
+- Warden
 - Templar
 - Ranger
-- Warden
-- Barbarian
 - Necromancer
-- Gambler
 - Warlock
 
 ### Other Options
