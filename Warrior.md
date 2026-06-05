@@ -57,7 +57,7 @@ At 3rd level, the warrior chooses a martial path that reflects their combat phil
 
 Available subclasses include:
 
-- [[Titan]] A devastating frontline combatant who overwhelms enemies with immense strength and oversized weapons.
+- [Titan](Titan-Subclass) A devastating frontline combatant who overwhelms enemies with immense strength and oversized weapons.
 - [Tactician](Tactician-Subclass) A disciplined battlefield strategist who uses maneuvers, positioning, and leadership to control combat.
 
 ### **Adrenaline Rush** (◇)
