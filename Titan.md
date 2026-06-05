@@ -16,5 +16,8 @@ A creature with a weapon lodged in it takes `1d6 necrotic damage` at the start o
 
 A creature can use an action to remove a number of lodged weapons up to its Constitution modifier, ending the damage from those weapons.
 
+### **Placeholder**
+15th level
+
 ### **No Escape**
 At 18th level, when a creature within the titan’s reach willingly moves out of their reach, the titan may move up to half their speed as a free action reaction to follow that creature.
