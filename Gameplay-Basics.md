@@ -4,7 +4,7 @@ A round represents approximately six seconds of combat time, during which every 
 On your turn, you have 3 actions to spend. You may combine actions in any way as long as you have enough remaining on your turn. At the end of your turn, you regain all 3 actions.
 
 ### Actions
-[[Action Table]]
+[[Action Table]] <br>
 Each character has 3 actions on their turn. These actions represent everything a character can do in a short span of combat time, including moving, attacking, using abilities, and casting spells. After ending your turn, you regain all 3 actions regardless of the amount of actions you had left when you ended your turn.
 
 Most basic combat options, such as moving or making a single attack, cost 1 action. However, many abilities and most spells cost 2 actions, representing more complex or powerful effects that require greater focus and effort. Some interactions or special abilities may also require 2 actions depending on their complexity. A character may take any combination of actions on their turn as long as they have enough actions remaining.
