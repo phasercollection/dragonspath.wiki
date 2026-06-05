@@ -1,6 +1,12 @@
 ## General Rules
 ### Rolling Dice
 
+When a rule calls for a dice roll, you will usually roll a d20 to determine success or failure. The result of the roll is compared to a target number, such as an Armor Class (AC) for attacks or a Difficulty Class (DC) for skill checks and other challenges. If your roll meets or exceeds the target number, the attempt succeeds. If it is lower, the attempt fails.
+
+Before rolling, you determine whether you have Advantage or Disadvantage. These represent favorable or unfavorable circumstances caused by conditions, positioning, or abilities. Advantage and Disadvantage are applied by rolling multiple d20s instead of one. Once modifiers and Advantage or Disadvantage are determined, you roll the dice and apply any relevant bonuses. Bonuses are fixed numerical additions based on training, equipment, or abilities. After all modifications are applied, you compare the final result to the required target number to determine success or failure.
+
+Dice rolls are the core resolution mechanic of the game. They introduce uncertainty while still allowing character skill, equipment, positioning, and conditions to meaningfully influence outcomes in a consistent and predictable way.
+
 #### Advantage / Disadvantage
 
 Advantage and Disadvantage represent situational shifts in a character’s chances of success caused by conditions, positioning, abilities, or environmental factors. Advantage reflects favorable circumstances, while Disadvantage represents hindrances or unfavorable conditions. These are not numerical modifiers, but state-based effects that change how dice are rolled.
