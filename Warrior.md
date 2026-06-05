@@ -50,7 +50,7 @@ A warrior that is wearing medium or heavy armor may add his Strength modifier, i
 The warrior gains a +1 bonus to melee attack rolls with weapons he is proficient with.
 
 ### **Tactical Assessment** (◆)
-Beginning at 2nd level, the warrior can measure the skills of others in comparison to their own. When activating this ability choose a creature he can see within 60 feet. He learn if it is his equal, superior, or inferior in level.
+Beginning at 2nd level, the warrior can measure the skills of others in comparison to their own. When activating this ability choose a creature he can see within 60 feet. He learns if it is his equal, superior, or inferior in level. A creature can be targeted by this ability only once per day.
 
 ### **Subclass**
 At 3rd level, the warrior chooses a martial path that reflects their combat philosophy and specialized training. This choice grants additional features at higher levels as described by the chosen subclass.
@@ -79,11 +79,7 @@ At level 7, the warrior gains proficiency in one of the following skills of thei
 - Perception
 
 ### **Quick Bind** (◈)
-At 8th level, the warrior may change one of his attuned weapons to a different weapon in his possession. This bypasses the normal 10-minute attunement time.
-
-The newly attuned weapon must be one he is currently holding or can draw as part of the same action. The weapon you unattune becomes dormant, and the warrior loses access to its magical properties until attuned again.
-
-The warrior may only swap one attunement per round in this way.
+At 8th level, the warrior may change one of his attuned weapons to a different weapon in his possession. This bypasses the normal 10-minute attunement time. The newly attuned weapon must be one he is currently holding or can draw as part of the same action. The weapon he unattunes becomes dormant, and the warrior loses access to its magical properties until attuned again. The warrior may only swap one attunement per round in this way.
 
 ### **Armor Training**
 At 10th level, the warrior has learned to move efficiently while wearing cumbersome armor. While wearing medium or heavy armor, reduce the armor's armor check penalty by 1 (to a minimum of 0). Additionally, reduce the total movement speed penalty imposed by worn armor and shields by 5 feet. This reduction applies only once, regardless of how many sources are imposing movement penalties.
