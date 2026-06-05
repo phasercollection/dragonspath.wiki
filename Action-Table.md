@@ -29,3 +29,68 @@
 
 ## Skill Actions
 
+| Action                       | Action Cost | Skill                 | Description                                              |
+| ---------------------------- | :---------: | --------------------- | -------------------------------------------------------- |
+| Controlled Fall              |     ◆⮌      | Acrobatics            | Attempt to mitigate fall damage.                         |
+| Tumble                       |     ◆◆      | Acrobatics            | Move through a hostile creatures square.                 |
+| Escape Artist                |      ◆      | Acrobatics            | Escape from binds or a grapple.                          |
+| Recall Arcane Lore           |      ◈      | Arcana                | Recall knowledge about magic or magical based creatures. |
+| Identify a Spell             |     ◈⮌      | Arcana                | Learn the spell being cast.                              |
+| Identify an Enchantment      |     ◆◆◆     | Arcana                | Learn the runes on a magic item.                         |
+| Climb                        |      ◆      | Athletics             | Climb a rope, tree or wall.                              |
+| Swim (Float)                 |      ◈      | Athletics             | Stay afloat in water without moving.                     |
+| Swim (Move)                  |      ◆      | Athletics             | Move while in water.                                     |
+| Throw                        |     ◆◆      | Athletics             | Toss an item or creature.                                |
+| Appraise an Item             |      ◆      | Crafting              | Estimate an item's worth.                                |
+| Appraise a Hoard             |     ◆◆◆     | Crafting              | Estimate the worth of a large amount of items at once.   |
+| Improvise Tools              |     ◆◆      | Crafting              | Make a temporary tool to fill a purpose.                 |
+| Forgery                      |     ◆◆◆     | Deception             | Mimic an official document or someone's handwriting.     |
+| Make a Request               |      ◆      | Diplomacy             |                                                          |
+| Recall Mechanical Lore       |      ◈      | Engineering           |                                                          |
+| Analyze Construct            |      ◆      | Engineering           |                                                          |
+| Check Structure              |      ◆      | Engineering           |                                                          |
+| Ride Mount                   |      ◆      | Handle Animal         |                                                          |
+| Teach Command                |     ◆◆◆     | Handle Animal         |                                                          |
+| Perform Command              |      ◆      | Handle Animal         |                                                          |
+| Sense Motives                |     ◇⮌      | Insight               |                                                          |
+| Predict Behavior             |      ◈      | Insight               |                                                          |
+| Detect Influence             |     ◆◆      | Insight               |                                                          |
+| Bully                        |      ◆      | Intimidation          |                                                          |
+| Demoralize                   |     ◆◆      | Intimidation          |                                                          |
+| Analyze Surroundings         |     ◆◆      | Investigation         |                                                          |
+| Reconstruct Events           |     ◆◆◆     | Investigation         |                                                          |
+| Locate Traps                 |     ◆◆      | Investigation         |                                                          |
+| Recall Historical Lore       |      ◈      | Knowledge             |                                                          |
+| Analyze Creature             |      ◆      | Knowledge             |                                                          |
+| Decipher                     |      ◆      | Linguistics           |                                                          |
+| Detect Forgery               |     ◆◆      | Linguistics           |                                                          |
+| Identify Language            |      ◇      | Linguistics           |                                                          |
+| Recall Medicinal Lore        |      ◈      | Medicine              |                                                          |
+| Forensics                    |      ◆      | Medicine              |                                                          |
+| Emergency First Aid          |     ◆◆      | Medicine              |                                                          |
+| Force                        |      ◆      | Might                 |                                                          |
+| Shove                        |     ◆◆      | Might                 |                                                          |
+| Trip                         |     ◆◆      | Might                 |                                                          |
+| Grapple                      |     ◆◆      | Might                 |                                                          |
+| Recall Nature Lore           |      ◈      | Nature                |                                                          |
+| Track                        |      ◆      | Nature                |                                                          |
+| Scan Area                    |      ◆      | Perception            |                                                          |
+| Listen Closely               |      ◆      | Perception            |                                                          |
+| Soothe Emotions              |     ◆◆      | Performance {Audible} |                                                          |
+| Dazzling Flourish            |     ◆◆      | Performance {Visual}  |                                                          |
+| Recall Religion Lore         |      ◈      | Religion              |                                                          |
+| Analyze Undead and Outsiders |      ◆      | Religion              |                                                          |
+| Consecrate                   |     ◆◆◆     | Religion              |                                                          |
+| Steal                        |     ◆◆      | Sleight of Hand       |                                                          |
+| Disable Device               |     ◆◆◆     | Sleight of Hand       |                                                          |
+| Conceal an Object            |      ◆      | Sleight of Hand       |                                                          |
+| Hide                         |     ◆◆      | Stealth               |                                                          |
+| Sneak                        |      ◆      | Stealth               |                                                          |
+| Silent Takedown              |     ◆◆◆     | Stealth               |                                                          |
+| Disarm                       |     ◆◆      | Tactics               |                                                          |
+| Feint                        |     ◆◆      | Tactics               |                                                          |
+| Reposition                   |     ◆◆      | Tactics               |                                                          |
+| Dirty Trick                  |     ◆◆      | Tactics               |                                                          |
+| Recall City Lore             |      ◈      | Urban                 |                                                          |
+| Analyze Person               |      ◆      | Urban                 |                                                          |
+| Shadow                       |      ◆      | Urban                 |                                                          |
