@@ -16,10 +16,10 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 #### Class Table: Vigilante
 
-| **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Weak Point Damage | **Class Features**                     |
+| **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Weak Point Damage | **Class Features**                  |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
 | 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike,              |
-| 2nd       | +1      | +1      |       1       |        1         |      +1d6      |                        |
+| 2nd       | +1      | +1      |       1       |        1         |      +1d6      | Cunning Action                       |
 | 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice                        |
 | 4th       | +2      | +2      |       1       |        2         |      +2d6    |                             |
 | 5th       | +2      | +2      |       2       |        2         |      +3d6    |                            |
@@ -46,6 +46,12 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 Weak Point Strike
 
 Works like sneak attack. Triggers on conditions on enemies. Flanked, Stunned and more.
+
+**Cunning Action** Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities.
+
+- **Cunning Action - Dash** The first time a vigilante makes a move action on their turn it is a quick action instead of one action.
+- **Cunning Action - Disengage** The first time a vigilante takes the disengage action on their turn it is a quick action instead of one action.
+
 
 ### **Subclass**
 At 3rd level, the vigilante chooses a path that represents. This choice grants additional features at higher levels as described by the chosen subclass.
