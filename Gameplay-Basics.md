@@ -1,7 +1,7 @@
 ## General Rules
 ### Rolling Dice
 
-When a rule calls for a dice roll, you will usually roll a d20 to determine success or failure. The result of the roll is compared to a target number, such as an Armor Class (AC) for attacks or a Difficulty Class (DC) for skill checks and other challenges. If your roll meets or exceeds the target number, the attempt succeeds. If it is lower, the attempt fails.
+When a rule calls for a dice roll, you will usually roll a d20 to determine success or failure. The result of the roll is compared to a target number, such as an Armor Class (AC) for attacks or a Difficulty Class (DC) for skill checks and other challenges. If your roll exceeds the target number, the attempt succeeds. If it meets or is lower, the attempt fails.
 
 Before rolling, you determine whether you have Advantage or Disadvantage. These represent favorable or unfavorable circumstances caused by conditions, positioning, or abilities. Advantage and Disadvantage are applied by rolling multiple d20s instead of one. Once modifiers and Advantage or Disadvantage are determined, you roll the dice and apply any relevant bonuses. Bonuses are fixed numerical additions based on training, equipment, or abilities. After all modifications are applied, you compare the final result to the required target number to determine success or failure.
 
@@ -32,10 +32,15 @@ Together, skill checks provide a flexible resolution system for non-combat chall
 
 ## Combat Rules
 
+### Initiative
+
+
 ### Rounds in Combat
 A round represents approximately six seconds of combat time, during which every creature involved in the encounter takes one turn. The order of turns is determined by initiative at the start of combat and remains the same each round unless an effect changes it. Once every creature has taken a turn, the round ends and a new round begins.
 
 On your turn, you have 3 actions to spend. You may combine actions in any way as long as you have enough remaining on your turn. At the end of your turn, you regain all 3 actions.
+
+### Surprise Rounds
 
 ### Actions
 [[Action Table]] <br>
