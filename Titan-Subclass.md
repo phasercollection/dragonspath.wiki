@@ -1,5 +1,3 @@
-# Titan Subclass
-
 ### **Oversized Strength**
 The titan can treat weapons that are one size category larger than their race as if they are correctly sized for them. While wielding such a weapon, the titan ignores any penalties or restrictions normally imposed by its size and uses the weapon normally for all purposes, including any two-handed requirements, reach properties, and other usage conditions as written.
 
