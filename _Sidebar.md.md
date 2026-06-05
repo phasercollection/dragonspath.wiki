@@ -58,6 +58,7 @@
 ### Future Classes
 - Knight
 - Templar
+- Ranger
 - Warden
 - Barbarian
 - Necromancer
