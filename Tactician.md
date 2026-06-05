@@ -1,5 +1,3 @@
-# Tactician Subclass
-
 ### **Battle Maneuvers**
 At 3rd level, the tactician gains a number of Focus Dice (d6s) equal to their Intelligence modifier (minimum 1). These dice are used to fuel powerful Battle Maneuvers.
 
