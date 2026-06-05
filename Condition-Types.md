@@ -4,12 +4,40 @@
 
 **Charmed** A creature who is charmed can't attack the charmer or target it with harmful abilities/effects. They have disadvantage on perception checks against creatures other than the charmer.
 
-**Dazzled** A creature who is dazzled has disadvantage on perception checks.
+**Controlled** A creature who is controlled cannot choose what actions they take. Their actions are determined by the creature that controls them.
+
+**Dazed** A creature who is dazed cannot take reactions.
 
 **Deafened** A creature who is deafened has disadvantage on Initiative checks and sound based perception checks. Spellcasters that are deafened have a 20% spell failure chance with verbal component spells. 
 
-**Dying** A creature who is dying is at 0 HP and is making death saving throws. A creature who is dying is also Incapacitated.
+**Dying** A creature who is dying is also Incapacitated. A creature who is dying is at 0 HP and is making death saving throws.
 
-**Entangled** A creature who is entangled has their speed set to 0. 
+**Entangled** A creature who is entangled has their speed set to 0. They cannot cast spells with somatic components.
 
+**Fatigued** Creatures who are fatigued have stacking penalties. See Fatigues for table.
 
+**Frightened** A creature who is frightened is also Shaken and cannot willingly move closer to the source of their frightened condition.
+
+**Grappled** A creature who is Grappled is also Entangled and may only take the following actions: Melee Attack at Disadvantage; Cast a Spell without Somatic Components; Attempt to control the Grapple. A creature who takes control of a grapple can either break free, ending the grapple for both creatures, or maintain the grapple, ending the Grappled condition on themselves and applying the Grappled condition to their original grappler instead.
+
+**Greased** Characters who are greased are vulnerable to fire damage. Additionally, they have advantage on checks made to escape restraints or grapples. A greased character that takes fire damage loses the greased condition.
+
+**Incapacitated** A creature who is incapacitated is Prone and can only take free actions. 
+
+**Invisible** When a creature is invisible they have advantage on stealth checks and they target flatfooted AC with their attacks. Creatures that rely on sight cannot directly target the invisible creature with attacks unless they guess its location or are within melee range.
+
+**Paralyzed** A creature that is paralyzed is Incapacitated and cannot take free actions. Paralyzed creatures automatically fail saving throws and melee attacks against them that overcome AC are critical hits.
+
+**Prone** A creature who is prone has disadvantage on all melee attack rolls. Additionally, melee attack rolls against them have advantage and ranged attack rolls against them have disadvantage. While prone, a creature can only move up to 10 feet or their movement Speed, whichever is lower when taking a move action. Standing up from prone is an action.
+
+**Slowed** A creature who is slowed can take one less action per turn. Additionally, their movement speed is halved.
+
+**Stable** A creature who is stable is Incapacitated. They are at 0 hp but are not making death saving throws.
+
+**Stunned** A creature who is stunned can take two less actions per turn. Additionally, they cannot take reactions.
+
+**Quickened** A creature who is quickened can take an additional action per turn. Additionally, their movement speed is doubled.
+
+**Unconscious** A character that is unconscious is Paralyzed and unaware of their surroundings.
+
+**Wet** A creature who is wet is vulnerable to 
