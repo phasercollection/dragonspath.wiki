@@ -26,7 +26,7 @@ When you make a skill check, you roll a d20 and add any relevant modifiers, such
 ### Saving Throws
 A saving throw, also called a save, represents an attempt to resist a spell, a trap, a poison, a disease, or a similar threat. You don’t normally decide to make a saving throw; you are forced to make one because your character is at risk of harm.
 
-There are five saving throws in _A Dragon’s Path_: Brace, Reflex, Fortitude, Will and Resolve.
+There are five saving throws in _Dragon’s Path_: Brace, Reflex, Fortitude, Will and Resolve.
 
 Brace Saves represent your character’s physical resilience and raw strength when resisting forces like being shoved or holding firm against a rolling boulder.
 
@@ -46,13 +46,13 @@ Fortitude Saves are calculated as:
 
 > D20 + Constitution Modifier + Proficiency Modifier + Miscellaneous Modifiers
 
-Will saves are your character’s resistance to attacks that affect their mental state, or perception.
+Will saves are your character’s resistance to mental attacks, or attacks that affect their perception.
 
 Will Saves are calculated as:
 
 > D20 + Wisdom Modifier + Proficiency Modifier + Miscellaneous Modifiers
 
-Influence saves are your character’s resistance to attacks that affect their personality or compulsions.
+Influence saves are your character’s resistance to compulsions.
 
 Influence Saves are calculated as:
 
