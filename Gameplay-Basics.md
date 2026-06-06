@@ -24,6 +24,39 @@ Skill checks are used when a character attempts an action that depends on traini
 When you make a skill check, you roll a d20 and add any relevant modifiers, such as your ability score modifier and any applicable bonuses. The final result is compared to a Difficulty Class (DC) set by the GM or defined by an ability, item, or rule. If the result exceeds the DC, the check succeeds. If it meets it or is lower, the check fails.
 
 ### Saving Throws
+A saving throw, also called a save, represents an attempt to resist a spell, a trap, a poison, a disease, or a similar threat. You don’t normally decide to make a saving throw; you are forced to make one because your character is at risk of harm.
+
+There are five saving throws in _A Dragon’s Path_: Brace, Reflex, Fortitude, Will and Resolve.
+
+Brace Saves represent your character’s physical resilience and raw strength when resisting forces like being shoved or holding firm against a rolling boulder.
+
+Brace Saves are calculated as:
+
+> D20 + Brace Modifier + Proficiency Modifier + Miscellaneous Modifiers
+
+Reflex saves are your character’s reaction speed to threats such as an exploding fireball, or a pendulum trap.
+
+Reflex Saves are calculated as:
+
+> D20 + Dexterity Modifier + Proficiency Modifier + Miscellaneous Modifiers
+
+Fortitude Saves are your character’s ability to resist poisons and shake off afflictions. 
+
+Fortitude Saves are calculated as:
+
+> D20 + Constitution Modifier + Proficiency Modifier + Miscellaneous Modifiers
+
+Will saves are your character’s resistance to attacks that affect their mental state, or perception.
+
+Will Saves are calculated as:
+
+> D20 + Wisdom Modifier + Proficiency Modifier + Miscellaneous Modifiers
+
+Influence saves are your character’s resistance to attacks that affect their personality or compulsions.
+
+Influence Saves are calculated as:
+
+> D20 + Charisma Modifier + Proficiency Modifier + Miscellaneous Modifiers
 
 ### Resting
 
