@@ -488,3 +488,133 @@ Matt: It'll mean less time to recruit the other troops, so we'd better work quic
 Alyssa: Then we're in agreement. I offer a handshake to Zola. "You've got yourself a deal."
 
 The heroes could have pushed for a better deal, but they're satisfied with the offer from Zola, so they accept her terms. The negotiation ends.
+
+
+Greed
+
+“They want wealth, resources, or advantage.”
+
+Profession (Trade)
+Direct economic gain, profit, or long-term financial advantage
+Diplomacy
+Structured negotiation: “fair exchange” framing
+Deception
+Inflate value, hide risks, or present exaggerated opportunity
+Intimidation
+Imply competitors or enemies will gain wealth instead if they refuse
+Knowledge
+Demonstrate rarity, scarcity, or long-term value of reward
+👑 Higher Authority
+
+“They obey something greater than themselves.”
+
+Religion (primary)
+Invoke divine will, doctrine, prophecy, or sacred duty
+Knowledge
+Reference laws, hierarchies, political structures, or precedent
+Diplomacy
+Frame argument as aligned with their authority’s goals
+Intimidation
+Imply consequences from higher power if they refuse
+Performance
+Mimic authority’s tone, myths, or symbolic language
+⚖️ Justice
+
+“They care about fairness, righteousness, or punishment of wrongdoing.”
+
+Diplomacy
+Frame action as morally correct and balanced
+Religion
+Divine justice, cosmic order, sacred law
+Knowledge
+Cite precedent: “this is how justice has always been upheld”
+Intimidation
+Emphasize consequences for the unjust party
+Investigation
+Reveal wrongdoing, corruption, or hidden crimes
+🏛️ Legacy
+
+“They want to be remembered.”
+
+Performance (primary)
+Elevate narrative, symbolism, or emotional grandeur
+Knowledge
+Compare to historical figures and lasting impact
+Diplomacy
+Frame decision as defining moment in history
+Intimidation
+“You will be remembered for what you choose here”
+Profession (Trade / Education)
+Show structural or institutional long-term impact
+🧘 Peace
+
+“They want stability, calm, or lack of disruption.”
+
+Diplomacy
+Emphasize minimal disruption and stability
+Deception
+Downplay risk or exaggerate chaos of alternatives
+Knowledge
+Show historical collapse caused by unrest or refusal
+Profession (Service)
+Practical framing: reduced workload, fewer consequences
+Insight
+Identify what specifically stresses them and avoid it
+⚔️ Power
+
+“They want influence, control, dominance.”
+
+Intimidation (primary)
+Direct assertion of strength or consequences
+Diplomacy
+Frame deal as increasing their influence or reach
+Knowledge
+Show strategic advantage or power vacuum they can fill
+Deception
+Suggest hidden opportunities for control or leverage
+Tactics
+Demonstrate how this increases strategic dominance
+🛡️ Protection
+
+“They want to safeguard something.”
+
+Diplomacy
+Show how deal strengthens what they protect
+Tactics
+Prove this is the safest or most efficient defense strategy
+Knowledge
+Present threats clearly and logically
+Intimidation
+Emphasize danger if they do NOT act
+Nature
+Environmental or survival-based protection framing
+Medicine
+Protect lives, health, or prevent harm narratives
+🎉 Revelry
+
+“They want enjoyment, stimulation, pleasure.”
+
+Performance (primary)
+Entertainment, humor, spectacle, charm
+Diplomacy
+Frame deal as enabling future enjoyment or social gain
+Deception
+“Fun” exaggeration or misrepresentation of experience
+Profession (Trade)
+Access to rare goods, luxuries, or experiences
+Intimidation (rare angle)
+Contrast boredom vs. excitement under pressure
+🔥 Vengeance
+
+“They want retaliation or justice through harm.”
+
+Intimidation (primary)
+Channel anger into actionable direction
+Investigation
+Identify target, weaknesses, or opportunity for revenge
+Knowledge
+Reveal history, identity, or location of target
+Diplomacy
+Reframe vengeance as controlled, effective, or meaningful
+Deception
+Mislead toward more useful or strategically valuable target
