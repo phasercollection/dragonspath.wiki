@@ -1,12 +1,11 @@
 ### Initiative
 
+### Surprise Rounds
 
 ### Rounds in Combat
 A round represents approximately six seconds of combat time, during which every creature involved in the encounter takes one turn. The order of turns is determined by initiative at the start of combat and remains the same each round unless an effect changes it. Once every creature has taken a turn, the round ends and a new round begins.
 
 On your turn, you have 3 actions to spend. You may combine actions in any way as long as you have enough remaining on your turn. At the end of your turn, you regain all 3 actions.
-
-### Surprise Rounds
 
 ### Actions
 [[Action Table]] <br>
@@ -25,6 +24,13 @@ Reactions are actions taken outside a character’s turn in response to specific
 
 Movement in combat is measured on a battle grid made up of 5-foot squares. Each square represents a fixed amount of space a character can occupy or move through during their turn. A character’s Speed determines how far they can move in squares when they spend actions to move.
 
+#### Terrain
 
+### Attack Rolls 
 
-### Attacking
+#### Attacks of Opportunity
+
+### Damage Rolls
+
+#### Hit Points and Dying
+
