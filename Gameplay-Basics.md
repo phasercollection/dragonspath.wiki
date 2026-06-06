@@ -23,6 +23,14 @@ Skill checks are used when a character attempts an action that depends on traini
 
 When you make a skill check, you roll a d20 and add any relevant modifiers, such as your ability score modifier and any applicable bonuses. The final result is compared to a Difficulty Class (DC) set by the GM or defined by an ability, item, or rule. If the result exceeds the DC, the check succeeds. If it meets it or is lower, the check fails.
 
+### Saving Throws
+
+### Resting
+
+#### Long Rest
+
+#### Short Rest
+
 ## Exploration
 
 ### Light and Vision
