@@ -27,17 +27,17 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 7th       | +4      | +2      |       3       |        2         | Veteran's Bearing                   |
 | 8th       | +4      | +2      |       3       |        3         | Quick Bind                          |
 | 9th       | +5      | +2      |       4       |        3         | Subclass Feature                    |
-| 10th      | +5      | +2      |       4       |        3         | Multiattack (2nd), Armor Training   |
+| 10th      | +5      | +3      |       4       |        3         | Multiattack (2nd), Armor Training   |
 | 11th      | +6      | +3      |       5       |        3         | Skirmisher                          |
 | 12th      | +6      | +3      |       5       |        4         | Subclass Feature                    |
 | 13th      | +7      | +3      |       6       |        4         | Improved Tactical Assessment        |
-| 14th      | +7      | +3      |       6       |        4         | Grounded Stance                     |
-| 15th      | +8      | +3      |       7       |        4         | Multiattack (3rd), Subclass Feature |
+| 14th      | +7      | +4      |       6       |        4         | Grounded Stance                     |
+| 15th      | +8      | +4      |       7       |        4         | Multiattack (3rd), Subclass Feature |
 | 16th      | +8      | +4      |       7       |        5         | Indomitable                         |
 | 17th      | +9      | +4      |       8       |        5         | Hardened Instincts                  |
-| 18th      | +9      | +4      |       8       |        5         | Subclass Feature                    |
-| 19th      | +10     | +4      |       9       |        5         | Fighting Spirit                     |
-| 20th      | +10     | +4      |      10       |        6         | Final Measure                       |
+| 18th      | +9      | +5      |       8       |        5         | Subclass Feature                    |
+| 19th      | +10     | +5      |       9       |        5         | Fighting Spirit                     |
+| 20th      | +10     | +5      |      10       |        6         | Final Measure                       |
  
 ## Class Features
 
