@@ -4,7 +4,7 @@ For example, the warrior class has:
 
 ·        High proficiency in Martial Attack Bonus, Fortitude Saves and Brace Saves 
 
-·        Average proficiency in Reflex saves, Influence saves and their proficient class skills.
+·        Standard proficiency in Reflex saves, Influence saves and their proficient class skills.
 
 ·        Low proficiency in Will saves, proficient non-class skills and Spell Attack Bonus.
 
