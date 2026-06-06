@@ -23,17 +23,17 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 | 3rd       | +2      | +1      |       1       |        1         | Subclass Choice                     |
 | 4th       | +3      | +1      |       1       |        2         | Adrenaline Rush                     |
 | 5th       | +3      | +1      |       2       |        2         | Multiattack                         |
-| 6th       | +3      | +1      |       2       |        2         | Subclass Feature                    |
+| 6th       | +3      | +2      |       2       |        2         | Subclass Feature                    |
 | 7th       | +4      | +2      |       3       |        2         | Veteran's Bearing                   |
 | 8th       | +4      | +2      |       3       |        3         | Quick Bind                          |
 | 9th       | +5      | +2      |       4       |        3         | Subclass Feature                    |
 | 10th      | +5      | +2      |       4       |        3         | Multiattack (2nd), Armor Training   |
-| 11th      | +6      | +2      |       5       |        3         | Skirmisher                          |
+| 11th      | +6      | +3      |       5       |        3         | Skirmisher                          |
 | 12th      | +6      | +3      |       5       |        4         | Subclass Feature                    |
 | 13th      | +7      | +3      |       6       |        4         | Improved Tactical Assessment        |
 | 14th      | +7      | +3      |       6       |        4         | Grounded Stance                     |
 | 15th      | +8      | +3      |       7       |        4         | Multiattack (3rd), Subclass Feature |
-| 16th      | +8      | +3      |       7       |        5         | Indomitable                         |
+| 16th      | +8      | +4      |       7       |        5         | Indomitable                         |
 | 17th      | +9      | +4      |       8       |        5         | Hardened Instincts                  |
 | 18th      | +9      | +4      |       8       |        5         | Subclass Feature                    |
 | 19th      | +10     | +4      |       9       |        5         | Fighting Spirit                     |
