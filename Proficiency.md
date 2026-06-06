@@ -1,10 +1,10 @@
-Proficiency bonus comes in three tiers: High, Average and Low. These numbers are used to determine bonuses for your character’s physical attacks, spell attacks, saving throws and skill checks. What class your character is determines which proficiency level you use for each aspect of your character.
+Proficiency bonus comes in three tiers: High, Standard and Low. These numbers are used to determine bonuses for your character’s physical attacks, spell attacks, saving throws and skill checks. What class your character is determines which proficiency level you use for each aspect of your character.
 
-For example, the barbarian class has:
+For example, the warrior class has:
 
-·        High proficiency in Martial Attack Bonus, and Fortitude saves.
+·        High proficiency in Martial Attack Bonus, Fortitude Saves and Brace Saves 
 
-·        Average proficiency in Reflex saves and their proficient class skills.
+·        Average proficiency in Reflex saves, Influence saves and their proficient class skills.
 
 ·        Low proficiency in Will saves, proficient non-class skills and Spell Attack Bonus.
 
