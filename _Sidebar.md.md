@@ -76,7 +76,6 @@
 - [[Gameplay Basics]]
 - [[Magic]]
 - [[Conditions]]
-- [Damage Types](Damage-Types)
 
 ---
 
@@ -88,3 +87,5 @@
 ## Temp
 - [[Bonus Types]]
 - [[Condition Types]]
+- [Damage Types](Damage-Types)
+- [[Proficiency]]
