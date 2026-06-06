@@ -1,6 +1,6 @@
 # Dragon's Path
 
-## Start Here
+## Introduction
 - [[Home]]
 - [[Core Concepts]]
 - [[Character Creation]]
@@ -9,6 +9,11 @@
 - [[Advancement]]
 
 ---
+## Playing the Game
+- [[Gameplay Basics]]
+- [[Combat]]
+- [[Social Encounters]]
+- [[Magic & Runes]]
 
 ## Player Options
 ### Races
@@ -69,13 +74,6 @@
 - [[Feats]]
 - [[Spell Lists]]
 - [[Equipment]]
-
----
-
-## Combat
-- [[Gameplay Basics]]
-- [[Magic]]
-- [[Conditions]]
 
 ---
 
