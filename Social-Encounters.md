@@ -11,7 +11,7 @@ In order for a negotiation to occur, an NPC must have an interest in negotiating
 Heroes aren't expected to use the negotiation rules every time one character tries to convince an NPC to see things their way. For instance, if a hero wants information about a cult leader from a captured cultist, a single Deception check or Intimidation check is likely all that's needed.
 
 #### Roleplaying Negotiations
-Different groups enjoy different approaches to social encounters. Some groups prefer to discover an NPC's motivations and pitfalls through roleplay and observation, with the GM secretly determining whether an argument appeals to a motivation or triggers a pitfall. Other groups prefer a more transparent approach, players declare which motivations and pitfalls they are targeting when making an Appeal.
+Different groups enjoy different approaches to social encounters. Some groups prefer to target an NPC's motivations and pitfalls through natural roleplay, with the GM secretly determining whether an argument appeals to a motivation or triggers a pitfall. Other groups prefer a more transparent approach, players declare which motivations and pitfalls they are targeting when making an Appeal.
 
 Both approaches work with this system. The GM should choose whichever method best suits their group's playstyle. A hidden approach emphasizes immersion and character insight, while an open approach emphasizes tactical decision-making and collaborative storytelling.
 
