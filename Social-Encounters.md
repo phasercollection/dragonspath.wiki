@@ -10,23 +10,38 @@ In order for a negotiation to occur, an NPC must have an interest in negotiating
 
 Heroes aren't expected to use the negotiation rules every time one character tries to convince an NPC to see things their way. For instance, if a hero wants information about a cult leader from a captured cultist, a single Deception check or Intimidation check is likely all that's needed.
 
+#### Roleplaying Negotiations
+Different groups enjoy different approaches to social encounters. Some groups prefer to discover an NPC's motivations and pitfalls through roleplay and observation, with the GM secretly determining whether an argument appeals to a motivation or triggers a pitfall. Other groups prefer a more transparent approach, players declare which motivations and pitfalls they are targeting when making an Appeal.
+
+Both approaches work with this system. The GM should choose whichever method best suits their group's playstyle. A hidden approach emphasizes immersion and character insight, while an open approach emphasizes tactical decision-making and collaborative storytelling.
+
 ### Negotiation Stats
 During negotiation, the GM assigns NPCs four temporary statistics and features—interest, patience, motivations, and pitfalls. The heroes can strike a favorable deal if they maximize an NPC's interest by making arguments that invoke the NPC's motivations and avoid their pitfalls—but they have to do all that before the NPC's patience wears out.
 
 #### Interest
-An NPC's interest represents how eager they are to make a deal with the heroes. Interest is graded on a scale of 0 (no interest) to 5 (the most possible interest). When a negotiation begins, an NPC's interest is between 1 and 4. If the NPC's interest goes to 5, they make a final offer and the negotiation ends. If the NPC's interest drops to 0, they end a negotiation without offering the heroes any deal. Interest increases and decreases during the negotiation based on the arguments the heroes make.
+An NPC's interest represents how eager they are to make a deal with the heroes. Interest is graded on a scale of 0 (no interest) to 5 (the most possible interest). When a negotiation begins, an NPC's interest is between 1 and 4. If the NPC's interest goes to 5, they make a final offer and the negotiation ends. If the NPC's interest drops to 0, they end a negotiation without offering the heroes any deal. 
+
+When a character makes an appeal, a success increases Interest by 1 and a failure decreases Interest by 1. Pitfalls and motivations may modify this result.
 
 #### Patience
-An NPC's patience represents how much time and effort they're willing to devote to a negotiation. Patience is graded on a scale of 0 to 5, with each NPC starting a negotiation with their patience higher than 0. If an NPC's patience reaches 0, the NPC makes a final offer and negotiation ends. Patience can decrease each time the heroes make an argument during a negotiation.
+An NPC's patience represents how much time and effort they're willing to devote to a negotiation. Patience is graded on a scale of 0 to 5, with each NPC starting a negotiation with their patience higher than 0. If an NPC's patience reaches 0, the NPC makes a final offer and negotiation ends. 
+
+Patience decreases once per round, regardless of the outcome of appeals. A critical failure on an appeal decreases Patience by 1 in addition to any other effects.
 
 #### Motivations
 Each NPC has at least two motivations the heroes can appeal to with their arguments. Arguments that don't appeal to a motivation have a higher DC. Each motivation can be successfully appealed to only once during a negotiation. To successfully appeal to a motivation, the heroes must use the motivation in an argument without mentioning one of the NPC's pitfalls or being caught in a lie.
 
+If an argument appeals to an unused Motivation:
+- Gain +1 additional Interest regardless of the success of the roll.
+- Mark that Motivation as used.
+
 #### Pitfalls
 Pitfalls are motivations that spark ire, discomfort, shame, fear, or some other negative response in an NPC. Using a pitfall in an argument causes an NPC's interest and patience to wane. Each NPC has at least one pitfall, and many have at least two. Pitfalls and motivations are two sides of the same concept. They're presented below as a single list, because what might be a motivation for one NPC is a pitfall for another. Whenever the players make an argument, they risk stumbling into one of an NPC's pitfalls unless they do their research beforehand or read the NPC well.
 
+If a player appeals to a pitfall, the best the character can do is remain neutral on the NPCs Interest. A failed appeal to a pitfall will decrease both Interest and Patience by an additional 1. 
+
 ### List of Motivations and Pitfalls
-An NPC can have any of the following twelve motivations or pitfalls.
+An NPC can have any of the following fifteen motivations or pitfalls.
 
 #### Benevolence
 An NPC with the benevolence motivation believes in sharing what they have with others. However, an NPC involved in a negotiation must be limited in their benevolence, so that they don't just give the heroes what they need.
@@ -98,8 +113,7 @@ An NPC with the power pitfall has no interest in authority for themself. They mi
 Arguments that appeal to a power motivation contend that working with the heroes will increase or protect the NPC's power.
 
 #### Protection
-An NPC with the protection motivation has land, people, information, items, or an organization they want protected above all else. Keeping
- their charge safe is a duty they hold dear, and aiding in that protection earns their favor. Most people have friends or family they wish to protect, but an NPC with the protection motivation believes in doing so at any cost.
+An NPC with the protection motivation has land, people, information, items, or an organization they want protected above all else. Keeping their charge safe is a duty they hold dear, and aiding in that protection earns their favor. Most people have friends or family they wish to protect, but an NPC with the protection motivation believes in doing so at any cost.
 
 An NPC with the protection pitfall is happy to leave others to fend for themselves. They don't believe it's their responsibility to protect anyone other than themself, and might be outright disgusted at the thought of risking their life or their property to protect others.
 
@@ -119,9 +133,36 @@ An NPC with the vengeance pitfall believes that revenge solves nothing. They mig
 
 Arguments that appeal to the vengeance motivation contend that the NPC can gain payback for their pain by helping the heroes.
 
+#### Honor
+An NPC with the honor motivation believes that a person's word, reputation, and conduct matter above all else. They strive to uphold oaths, traditions, codes of conduct, or personal principles even when doing so is costly. Some honor-driven NPCs follow a knightly code, while others adhere to cultural customs, criminal codes, or deeply personal rules.
+
+An NPC with the honor pitfall sees codes and traditions as chains that prevent people from doing what is necessary. They view honor as vanity at best and self-destructive foolishness at worst.
+
+Arguments that appeal to an honor motivation contend that striking a deal is the right thing to do according to the NPC's code, promises, or principles.
+
+#### Belonging
+An NPC with the belonging motivation wants acceptance within a group, community, family, or culture. They place great value on social bonds and may fear isolation or rejection more than physical hardship.
+
+An NPC with the belonging pitfall disdains group identity and prefers to stand apart from others. They may see communities as restrictive, manipulative, or overrated.
+
+Arguments that appeal to a belonging motivation contend that striking a deal will strengthen the NPC's bonds with people they care about.
+
+#### Redemption
+An NPC with the redemption motivation seeks forgiveness for past failures, sins, or mistakes. They wish to become a better person, repair old wounds, or prove that they have changed.
+
+An NPC with the redemption pitfall believes people cannot truly change. They view attempts at atonement as weakness, self-deception, or meaningless gestures.
+
+Arguments that appeal to a redemption motivation contend that helping the heroes gives the NPC an opportunity to make amends or improve themself.
+
 ##### NPCs Change Over Time
 Just like the heroes, NPCs in negotiations are complex individuals who can change over time. It's possible that the heroes might have to negotiate with the same NPC for several different favors during the course of a campaign, over which time the NPC's motivations and pitfalls might change. If the heroes turn a bandit captain with the greed and power motivations into a temporary ally, that criminal might learn from them, changing their ways to rob only those who exploit the poor and giving those earnings to people in need. The next time the heroes negotiate with the bandit captain, they have the benevolence and protection motivations.
 
 ### Actions
 
-During a negotiation, each character may use their turn to contribute to the conversation through a single argument or other meaningful action. Most commonly, a character makes an argument by presenting a point, offer, threat, or appeal and then resolving it with a skill check appropriate to their approach, such as Diplomacy, Deception, Intimidation, Knowledge, Religion, Tactics, Performance, or any other relevant skill as determined by the GM. The result of this check determines how the NPC’s Interest and Patience are affected, based on the success or failure of the argument and whether it aligns with the NPC’s motivations or triggers their pitfalls.
+During a negotiation, each character may use their turn to contribute to the conversation through a single argument or other meaningful action. Most commonly, a character makes an appeal by presenting a point, or argument and then resolving it with a skill check.
+
+#### Appeal
+You present an argument, or line of reasoning intended to persuade the NPC. When making an Appeal, choose a motivation or pitfall that your argument is attempting to invoke and describe how your words connect to that belief, desire, or concern. The character then attempts a Diplomacy check against the NPC's Negotiation DC.
+
+#### Assess Character
+You carefully observe the NPC's words, expressions, body language, and reactions, searching for insight into their values, concerns, and personality. Attempt an Insight check against the NPC's Negotiation DC. On a success the GM may may reveal a Motivation or a Pitfall directly or describe the NPC's behavior in a way that makes the trait apparent.
