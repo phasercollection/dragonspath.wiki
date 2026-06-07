@@ -24,7 +24,7 @@ An NPC's interest represents how eager they are to make a deal with the heroes. 
 When a character makes an appeal, a success increases Interest by 1 and a failure decreases Interest by 1. Pitfalls and motivations may modify this result.
 
 #### Patience
-An NPC's patience represents how much time and effort they're willing to devote to a negotiation. Patience is graded on a scale of 0 to 10, with each NPC starting a negotiation with their patience higher than 0. If an NPC's patience reaches 0, the NPC makes a final offer and negotiation ends. 
+An NPC's patience represents how much time and effort they're willing to devote to a negotiation. Patience is graded on a scale of 0 to 10, with each NPC starting a negotiation with their patience higher than 0. If an NPC's patience reaches 0, the NPC makes a final offer and negotiation ends. An NPCs starting patience typically aligns with how well the players are liked by the NPC with a neutral NPC typically starting at a 3 or 4.
 
 Patience decreases once per round, regardless of the outcome of appeals. A critical failure on an appeal decreases Patience by 1 in addition to any other effects.
 
