@@ -31,9 +31,9 @@ _The Acrobatics skill embodies a character's exceptional control over their body
 
 No matter the DC of the check, while you are using acrobatics in this way, your movement speed is halved, and you’re considered flat-footed. If you take damage while balancing, you must immediately make another acrobatics check at the same DC to avoid falling or being knocked prone.
 
-**Tumble** (◆◆)
+**Tumble** (◆) You may attempt to move through the space of a hostile creature without impediment. Make an Acrobatics check opposed by the hostile creature’s Athletics check. This check is made when you attempt to enter the creature’s space. On a successful check, you may pass through the creature’s space as part of your movement. This movement is otherwise unimpeded by that creature for its duration.
 
-**Controlled Fall** (◆⮌)  To mitigate fall damage, perform an Acrobatics check with a difficulty set by the Game Master. Succeeding on the check allows you to reduce the number of damage dice inflicted by the fall. The better you excel in the check, the greater your agility and skill in minimizing the impact of the descent.
+**Controlled Fall** (◆⮌) To mitigate fall damage, perform an Acrobatics check with a difficulty set by the Game Master. Succeeding on the check allows you to reduce the number of damage dice inflicted by the fall. The better you excel in the check, the greater your agility and skill in minimizing the impact of the descent.
 
 **Escape** **Artist** (◆) Roll an Acrobatics check to end the restrained or grappled condition on your character. The DC will be set depending on the circumstances at hand, whether it be escaping from a physical restraint, escaping a restraining spell, or overcoming a grapple. Provokes an attack of opportunity on a failed check.
 
@@ -49,13 +49,13 @@ _The Arcana skill represents a character's deep understanding of the arcane, ena
 ## Athletics (Strength)
 _Athletics encompasses a realm of physical prowess where individuals push their bodies to extraordinary limits. Within this skill lies a versatile array of actions that showcase exceptional strength, agility, and control._
 
-**Climb** (◆) You can make an athletics check to climb surface with adequate handholds and footholds (natural or artificial), such as a very rough natural rock surface or a tree, or a hanging rope. The DC for this check is based on the roughness of the surface and the availability of handholds. A knotted rope or a rope with a wall to brace against would have a DC of 5 to climb, while a slippery nearly smooth wall would have a DC of 25. The amount of feet you can climb in a round is equal to your movement speed.
+**Climb** (◆) You can make an athletics check to climb surface with adequate handholds and footholds (natural or artificial), such as a very rough natural rock surface or a tree, or a hanging rope. The DC for this check is based on the roughness of the surface and the availability of handholds. On success, you may climb up to a distance equal to your movement speed as part of this action.
 
-**Jump**  (◆)
+**Jump**  (◆) You may attempt to leap horizontally or vertically by making an Athletics check. Your current square must not be difficult terrain and your movement speed must not be impeded to attempt this action. On a successful check, you may jump a distance up to your movement speed (for a long jump) or up to one-fifth your movement speed (for a high jump), as appropriate.
 
 **Swim** (◈ or ◆) While in water you must make swim checks to remain afloat. In calm waters, you might succeed at the action without needing to attempt a check. If you wish to remain afloat and not move, you may make this check as a swift-action. Otherwise make this check as one-action. Success means you may swim at up to half your movement speed. If you fail by 4 or less, you make no progress. If you fail by 5 or more, you go underwater.  
 
-**Throw** (◆◆) 
+**Throw** (◆◆) You may attempt to throw an object or creature within reach by making an Athletics check. On a successful check, determine the thrown distance using the following formula: |Distance = (Strength × 5 feet) ÷ Object's Number of Large Slots| The minimum distance is 5 feet. An unwilling creature may make an opposed athletics or acrobatics check to avoid being thrown. A creature thrown in this way lands prone unless it has a means to arrest its fall or movement.
 
 ## Crafting (Intelligence)
 _The Crafting skill represents your aptitude for creating and evaluating various items. With your mastery of this skill, you possess the knowledge and expertise to appraise the value of objects and undertake the intricate process of crafting them._
@@ -71,7 +71,7 @@ _The Crafting skill represents your aptitude for creating and evaluating various
 ## Deception (Charisma)
 _The Deception skill embodies the art of falsehoods, allowing you to expertly weave webs of deceit and manipulate appearances. Through cunning lies, skillful disguises, and the forging of convincing documents, you can navigate the intricate realm of deception, ensuring that truth remains hidden, and your intentions shrouded in mystery._
 
-**Lie** You use deception to fool someone into believing that what you are saying is true. Make a Deception check opposed by the target's Insight check, on a successful check the target believes your lie until they are presented with believable evidence to the contrary. Deception checks are modified depending upon the believability of the lie. Note that some lies are so improbable that it is impossible to convince anyone that they are true (subject to GM discretion).
+**Lie** You use deception to fool someone into believing that what you are saying is true. Make a Deception check opposed by the target's Insight check, on a successful check the target believes your lie until they are presented with believable evidence to the contrary. Deception checks are modified depending upon the believability of the lie. Note that some lies are so improbable that it is impossible to convince anyone that they are true (subject to GM discretion). During a [Negotiation](Social-Encounters) lying uses the specific negotiation rules.
 
 **Disguise** (10 Minutes) Dress yourself up to mimic someone else's appearance. Putting on a disguise takes up to ten minutes. Your Deception check result determines how good the disguise is, and it is opposed by others’ Perception check results. You need a disguise kit or other appropriate disguise material to make this check.
 
@@ -81,9 +81,9 @@ Forgery requires writing materials appropriate to the document being forged. To 
 ## Diplomacy (Charisma)
 _Diplomacy is the art of tact, persuasion, and negotiation. Those skilled in diplomacy possess a silver tongue and a keen understanding of social dynamics. With their words, they can calm tensions, sway opinions, and forge alliances in even the most challenging situations._
 
-**Convince** You can make a Diplomacy check to employ various techniques and strategies to persuade others and change their opinions or attitudes. With this skill, you can employ logical arguments, emotional appeals, or manipulation tactics to sway individuals to your point of view. This skill is opposed either by Insight or Diplomacy. You have advantage on this roll with helpful and friendly NPCs and disadvantage with unfriendly and hostile NPCs.
+**Network** (◆◆) You leverage your social connections, charm and personal appeal to locate a useful contact, identify a person of influence, or learn who might be able to assist you. Make a Diplomacy check. The DC depends on the size of the settlement and the obscurity of the person or organization being sought.
 
-**Shift Attitude** You can make a Diplomacy check to make an NPC favor you more. Make an opposed Diplomacy check to temporarily raise an NPC's disposition by one tier on a successful roll. Failure leaves their disposition unchanged, while a natural one lowers it by one tier. You cannot influence creatures that don't understand you or have an Intelligence of 3 or less. Influencing is generally ineffective in combat or against creatures with actively hostile intentions. You can only attempt to influence an NPC once per day, regardless of success or failure.
+**Appeal** You can use Diplomacy to influence another creature through tact, reason, negotiation, or social grace. By successfully persuading a target, you can encourage them to adopt your point of view, provide assistance, share information, or agree to a minor request. Make a Diplomacy check opposed by the target's Insight or Diplomacy check, or against a DC determined by the GM. Success causes the target to view your argument favorably and may convince them to cooperate if the request is reasonable and aligns with their interests. During a [Negotiation](Social-Encounters) appealing follows the specific negotiation rules.
 
 *Note that this skill action does not affect player characters, as players retain full control over their characters' responses and decisions.*
 
@@ -117,9 +117,7 @@ _Intimidation is the art of wielding fear as a weapon, harnessing your presence 
 
 **Demoralize** (◆◆) You can use this skill to cause an opponent to become shaken for a number of rounds. The DC of this check increases with the target’s wisdom modifier and their hit dice. If you are successful, the target is shaken for one round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten an opponent this way if it is within 30 feet and can clearly see and hear you. Using demoralize on the same creature extends the duration.
 
-**Bully** You can make an Intimidation check to coerce, threaten, or pressure others into compliance through fear, dominance, or aggressive behavior. With this skill, you can employ verbal threats, imposing presence, humiliation, or displays of power to force individuals to back down or act against their better judgment. This skill is opposed either by Diplomacy or Intimidation. You have advantage on this roll against frightened, intimidated, or outnumbered NPCs and disadvantage against fearless, or defiant NPCs.
-
-**Threaten** You can make an Intimidation check to exert control and assert dominance over individuals, either through overt displays of aggression or subtle psychological manipulation. By successfully threatening your target you can intimidate them, potentially causing them to be more likely to comply with your demands. Dominant targets will shift their attitude negatively two steps if you are not a constant threat. Threatening is generally ineffective in combat. You can only attempt to threaten an NPC once per day, regardless of success or failure.
+**Threaten** You can use Intimidation to exert control through overt aggression, implied consequences, displays of power, or psychological pressure. By successfully threatening a target, you can make them more likely to comply with your demands, avoid interfering with you, or reveal information they would otherwise withhold. Outside of a Negotiation, make an Intimidation check opposed by a DC determined by the GM or an appropriate opposed skill check. Success causes the target to comply with a reasonable demand for a short time, though their attitude toward you may worsen as a result. Threatening during a [Negotiation](Social-Encounters) following the specific negotiation rules.
 
 ## Investigation (Intelligence)
 _Investigation is a skill that allows you to meticulously examine your surroundings, uncover hidden clues, and deduce valuable information. With keen observation and a sharp analytical mind, you can delve into mysteries, solve puzzles, and uncover the truth that lies beneath the surface._
