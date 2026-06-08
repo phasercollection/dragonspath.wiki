@@ -1,5 +1,6 @@
 # Index
 
+- [[Alchemical Spell List]]
 - [[Arcane Spell List]]
 - [[Divine Spell List]]
 - [[Nature Spell List]]
