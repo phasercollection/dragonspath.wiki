@@ -101,11 +101,9 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 **Repair**  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
 
 ## Handle Animal (Wisdom)
-**Calm Wild Animal** A character can use Handle Animal to improve the attitude of an animal. This skill functions just like a Diplomacy check made to improve the attitude of a person. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. 
- 
-**Train Trick** Requires downtime or repeated checks over several hours/days. Each session, roll Handle Animal vs. a DC based on the animal’s intelligence and the complexity of the task. Success counts as progress toward mastering the new trick. 
+**Calm Wild Animal** (◆◆) You may attempt to calm, redirect, or pacify a non-magical animal by making a Handle Animal check. This can be used to prevent an animal from attacking, fleeing, or acting unpredictably in the moment. On a successful check, the animal does not act against you or those you protect for a short duration as determined by the Game Master, provided it is not directly provoked or harmed. The animal may still act according to instinct or environmental threats.
 
-**Ride** You control your mount’s movement for 1 round. Difficult maneuvers (tight turns, jumping obstacles, charging through danger) require a Handle Animal check (DC set by terrain and action). Failure may cause the mount to slow, veer, or hesitate.
+**Ride** (◆) You control your mount’s movement for 1 round. Difficult maneuvers (tight turns, jumping obstacles, charging through danger) require a Handle Animal check (DC set by terrain and action). Failure may cause the mount to slow, veer, or hesitate.
 
 ## Insight (Wisdom)
 _The Insight skill sharpens your perception and intuition, allowing you to read people, situations, and the subtle cues that others might miss. Whether in negotiations, social interactions, or unraveling intricate plots, your keen insight serves as a guiding compass, guiding you toward understanding and making informed decisions._
@@ -119,7 +117,7 @@ _The Insight skill sharpens your perception and intuition, allowing you to read 
 ## Intimidation (Charisma)
 _Intimidation is the art of wielding fear as a weapon, harnessing your presence and assertiveness to cow and dominate others. Your mastery of intimidation strikes dread into the hearts of your enemies and compels them to bend to your will, making you a force to be reckoned with._
 
-**Demoralize** (◆◆) You can use this skill to cause an opponent to become shaken for a number of rounds. The DC of this check increases with the target’s wisdom modifier and their hit dice. If you are successful, the target is shaken for one round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten an opponent this way if it is within 30 feet and can clearly see and hear you. Using demoralize on the same creature extends the duration.
+**Demoralize** (◆◆) You can use this skill to cause an opponent to become shaken for a number of rounds. The DC of this check increases with the target’s wisdom modifier and their proficiency bonus. If you are successful, the target is shaken for one round. This duration increases by 1 round for every 5 by which you beat the DC. You can only threaten an opponent this way if it is within 30 feet and can clearly see and hear you. Using demoralize on the same creature extends the duration.
 
 **Threaten** You can use Intimidation to exert control through overt aggression, implied consequences, displays of power, or psychological pressure. By successfully threatening a target, you can make them more likely to comply with your demands, avoid interfering with you, or reveal information they would otherwise withhold. Outside of a Negotiation, make an Intimidation check opposed by a DC determined by the GM or an appropriate opposed skill check. Success causes the target to comply with a reasonable demand for a short time, though their attitude toward you may worsen as a result. Threatening during a [Negotiation](Social-Encounters) following the specific negotiation rules.
 
@@ -144,7 +142,7 @@ _You possess a remarkable aptitude for linguistic endeavors, adept in both spoke
 
 **Detect Forgery** (◆◆) By examining a document you can use a linguistics check to determine it’s legitimacy. The DC for this check is the original deception check used to create the document.
 
-**Special** If you are proficient in linguistics you gain an additional known [language](Languages). If it is a class skill you gain two additional known [languages](Languages).
+**Special** If you are proficient in linguistics you gain an additional known [language](Languages). If it is a class skill you gain two additional known languages.
 
 ## Medicine (Wisdom)
 _The Medicine skill encompasses your knowledge and expertise in the field of healing and medical practices. Your understanding of anatomy, physiology, and medical techniques allows you to mend wounds, alleviate suffering, and preserve the well-being of those in need._
@@ -153,7 +151,7 @@ _The Medicine skill encompasses your knowledge and expertise in the field of hea
 
 **Forensics** (◆) This skill allows you to examine a deceased individual and gather evidence to determine the cause of death. By carefully observing the body and studying wounds, you can identify the specific factors and circumstances that led to the person's demise. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
 
-**Stabilize** (◆◆) You usually use first aid to save a dying character. If a character is making death saving throws, you can make him stable with a medicine check (DC 8 + their character level). A stable character is not dying but does not regain consciousness. You must touch a character to apply emergency first aid.
+**Emergency First Aid** (◆◆) You usually use first aid to save a dying character. If a character is making death saving throws, you can make him stable with a medicine check (DC 8 + their character level). On a successful check you replace the Dying [condition](Condition-Types) with the Stable condition. You must touch a character to apply emergency first aid.
 
 ## Might (Strength)
 _Unleash your raw physical power with the might skill. Whether it's throwing heavy objects, shoving foes with a single push, or barreling your way through a locked door, your might knows no bounds._
@@ -164,7 +162,7 @@ _Unleash your raw physical power with the might skill. Whether it's throwing hea
 
 **Trip**  (◆◆)  As an opposed might check you can attempt to trip your opponent. You can only trip an opponent who is no more than one size category larger than you. If your might roll exceeds the target's might roll or acrobatics roll (their choice), the target is knocked prone. If your might roll fails by 10 or more, you are knocked prone instead. If the target has more than two legs, they get a +2 bonus to their might roll for each additional pair of legs they have. Some creatures—such as oozes, creatures without legs, and flying creatures—cannot be tripped.
 
-**Grab** (◆◆) You can grab a target by making a might check, pitted against your target's acrobatics or athletics check (their choice). If you succeed on this check both you and the target are grappled (see conditions). 
+**Grab** (◆◆) You can grab a target by making a might check, pitted against your target's acrobatics or athletics check (their choice). If you succeed on this check target gains the grappled [condition](Condition-Types). 
 
 ## Nature (Wisdom)
 _Whether it's identifying plants and animals, surviving in the wilderness, or unraveling the mysteries of the natural world, your expertise in the Nature skill grants you insight and harmony with the untamed realms that surround you._
@@ -225,3 +223,6 @@ When you gain proficiency in Profession choose one of the following profession t
 ## Tactics (Intelligence)
 
 ## Urban (Intelligence)
+**Recall City Lore** (◈) City lore grants you practical knowledge and understanding of urban environments, infrastructure, and social patterns. You can identify common features of settlements such as districts, trade routes, and civic structures, anticipate typical urban hazards like crowd surges or structural hazards, recognize common city-dwelling creatures and professions, and detect signs of organized or artificial influence within an urban environment.
+
+**Tail** (◆) To track a creature in an urban environment, you must make a Urban check. The DC for this check is based on the freshness of the trail as well as the population of the city and whether there have been any attempts to cover their tracks. You move at half your normal speed when tailing a creature.
