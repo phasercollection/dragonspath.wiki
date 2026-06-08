@@ -1,5 +1,3 @@
-[[Temp Draw Steel Rules]]
-
 ### Negotiation
 Negotiation gives the heroes a chance to get what they want without combat... or at least without further combat! You might negotiate with a king to obtain military support against an incursion of demons in a neighboring country. You could enter into talks with a bandit leader to convince her to stop attacking merchant caravans on the road, and instead target nobles loyal to a tyrant. You might attempt to convince an archmage to allow you access to their secret library so you can research the location of a dragon-slaying axe. Negotiation covers all these scenarios and more.
 
