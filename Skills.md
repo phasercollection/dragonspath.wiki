@@ -70,9 +70,7 @@ _The Crafting skill represents your aptitude for creating and evaluating various
 
 **Transfer Rune** (10 Minutes) You attempt to transfer a rune between valid objects by making a Crafting check. A rune may be transferred using one of the following configurations: a transferring weapon and a receiving weapon, a transferring weapon and an empty runestone, or a filled runestone and a receiving weapon.
 
-On a successful check, the rune is fully transferred to the target object. If a rune is transferred from a runestone, the runestone is destroyed once the transfer is complete. Any weapon that gains a rune through this process must be reattuned following the Attunement rules before the rune’s effects can be used. On a failed check, the rune does not transfer and remains in its original object. The time spent is wasted.
-
-----**Activate a Magic Item** (◆◆) You make a Crafting check each time you activate a device such as a wand. Failure to meet the DC means you are unable to activate the item, and it may have negative consequences depending on the specific item. If you succeed on the check, you are able to channel the magical energy stored within the item, unleashing its intended effect. Activating a magic item in this way is a minimum of two-actions, but it may be longer depending on the actual casting time of the relevant magic.----
+On a successful check, the rune is fully transferred to the target object. If a rune is transferred from a runestone, the runestone is destroyed once the transfer is complete. Any weapon that gains a rune through this process must be reattuned following the [Attunement](Magic-&-Runes) rules before the rune’s effects can be used. On a failed check, the rune does not transfer and remains in its original object. The time spent is wasted.
 
 ## Deception (Charisma)
 _The Deception skill embodies the art of falsehoods, allowing you to expertly weave webs of deceit and manipulate appearances. Through cunning lies, skillful disguises, and the forging of convincing documents, you can navigate the intricate realm of deception, ensuring that truth remains hidden, and your intentions shrouded in mystery._
