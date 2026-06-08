@@ -17,3 +17,5 @@ Dragon's Path is not meant to be the “perfect” RPG or a replacement for ever
 This project is ultimately a passion project; an evolving system shaped by years of experience at my table and by the players who helped refine it through play. If other groups find something valuable in it too, that’s incredible. But first and foremost, Dragon's Path is a reflection of the way we love to play tabletop RPGs. 
 
 If you wish to join me on this journey then grab your dice, sharpen your blade and let’s walk the Dragon's Path together.
+
+_Dedicated to my wife, who always puts up with my obsessions._
