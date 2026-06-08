@@ -154,7 +154,7 @@ Just like the heroes, NPCs in negotiations are complex individuals who can chang
 
 During a negotiation, each character may use their turn to contribute to the conversation through a single argument or other meaningful action. Most commonly, a character makes an appeal by presenting a point, or argument and then resolving it with a skill check.
 
-#### Assess Character
+#### Sense Motives
 You carefully observe the NPC's words, expressions, body language, and reactions, searching for insight into their values, concerns, and personality. Attempt an Insight check against the NPC's Negotiation DC. On a success the GM may may reveal a Motivation or a Pitfall directly or describe the NPC's behavior in a way that makes the trait apparent.
 
 #### Appeal
