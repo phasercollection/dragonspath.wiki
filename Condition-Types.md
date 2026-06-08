@@ -44,7 +44,7 @@
 
 **Prone** A creature who is prone has disadvantage on all melee attack rolls. Additionally, melee attack rolls against them have advantage and ranged attack rolls against them have disadvantage. While prone, a creature can only move up to 10 feet or their movement Speed, whichever is lower when taking a move action. Standing up from prone is an action.
 
-**Shaken** A character who is shaken has a -1 on all D20 rolls.
+**Shaken** A creature who is shaken has a -1 on all D20 rolls.
 
 **New Condition** A creature that is shaken has disadvantage on all saving throws.
 
