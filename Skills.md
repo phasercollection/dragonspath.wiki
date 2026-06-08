@@ -55,7 +55,11 @@ _Athletics encompasses a realm of physical prowess where individuals push their 
 
 **Swim** (◈ or ◆) While in water you must make swim checks to remain afloat. In calm waters, you might succeed at the action without needing to attempt a check. If you wish to remain afloat and not move, you may make this check as a swift-action. Otherwise make this check as one-action. Success means you may swim at up to half your movement speed. If you fail by 4 or less, you make no progress. If you fail by 5 or more, you go underwater.  
 
-**Throw** (◆◆) You may attempt to throw an object or creature within reach by making an Athletics check. On a successful check, determine the thrown distance using the following formula: |Distance = (Strength × 5 feet) ÷ Object's Number of Large Slots| The minimum distance is 5 feet. An unwilling creature may make an opposed athletics or acrobatics check to avoid being thrown. A creature thrown in this way lands prone unless it has a means to arrest its fall or movement.
+**Throw** (◆◆) You may attempt to throw an object or creature within reach by making an Athletics check. On a successful check, determine the thrown distance using the following formula: 
+
+> Distance = (Strength × 5 feet) ÷ Object's Number of Large Slots
+
+The minimum distance is 5 feet. An unwilling creature may make an opposed athletics or acrobatics check to avoid being thrown. A creature thrown in this way lands prone unless it has a means to arrest its fall or movement.
 
 ## Crafting (Intelligence)
 _The Crafting skill represents your aptitude for creating and evaluating various items. With your mastery of this skill, you possess the knowledge and expertise to appraise the value of objects and undertake the intricate process of crafting them._
