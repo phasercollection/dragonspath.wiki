@@ -226,7 +226,7 @@ _Stealth represents a character's ability to move unseen, remain unnoticed, and 
 
 **Hide** (◆)You may attempt to obscure yourself from sight by making a Stealth check. You must have suitable cover, concealment, or another means of breaking line of sight. Compare your result against the Perception DC of each observing creature. If a creature is unaware of your presence, a successful check causes you to gain the Hidden condition against that creature. If a creature is aware of your presence, a successful check causes you to gain the Concealed condition against that creature instead. You retain these conditions until you leave your cover or concealment, reveal yourself, or a creature successfully detects you.
 
-**Sneak** (◆) While Hidden or Concealed, you may move carefully to avoid detection by making a Stealth check. On a successful check, you move up to half your movement speed and retain any Hidden or Concealed conditions granted by Stealth. If you fail, creatures against whom you were Hidden become aware of your location, and creatures against whom you were Concealed can clearly observe you.
+**Sneak** (◆) While Hidden or Concealed, you may move carefully to avoid detection by making a Stealth check. On a successful check, you move up to half your movement speed and retain any Hidden or Concealed conditions granted by Stealth. If you fail, creatures against whom you were Hidden or Concealed can clearly observe you.
 
 ## Tactics (Intelligence)
 
