@@ -215,6 +215,7 @@ When you gain proficiency in Profession choose one of the following profession t
 **Alternate Skill Checks** The profession skill may be used in place of a different skill check where appropriate. For example, a character with Profession \[Sailor] might be able to use their profession check instead of an acrobatics check to balance on the deck of a ship due to their experience at sea. The GM may allow the check if it is directly related to your profession’s lived experience, and if he does allow the check he might adjust the DCs as appropriate.
 
 ## Religion (Wisdom)
+**Recall Faith Lore** (◈) Faith lore grants you practical knowledge and understanding of religions, deities, and spiritual practices. You can identify common symbols, rites, and doctrines of major and minor faiths, recognize religious sites and artifacts, recall key tenets or taboos associated with a belief system, and distinguish divine, profane, or magically influenced phenomena from natural occurrences.
 
 ## Sleight of Hand (Dexterity)
 
