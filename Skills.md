@@ -228,6 +228,8 @@ _Stealth represents a character's ability to move unseen, remain unnoticed, and 
 
 **Sneak** (◆) While Hidden or Concealed, you may move carefully to avoid detection by making a Stealth check. On a successful check, you move up to half your movement speed and retain any Hidden or Concealed conditions granted by Stealth. If you fail, creatures against whom you were Hidden or Concealed can clearly observe you.
 
+**Sleight of Hand** (◆)
+
 ## Tactics (Intelligence)
 
 ## Urban (Intelligence)
