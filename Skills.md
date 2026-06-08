@@ -57,7 +57,7 @@ _Athletics encompasses a realm of physical prowess where individuals push their 
 
 **Throw** (◆◆) You may attempt to throw an object or creature within reach by making an Athletics check. On a successful check, determine the thrown distance using the following formula: 
 
-> Distance = (Strength × 5 feet) ÷ Object's Number of Large Slots
+> Distance = (4 + Str Mod - Object's number of Large Slots) x 5 ft
 
 The minimum distance is 5 feet. An unwilling creature may make an opposed athletics or acrobatics check to avoid being thrown. A creature thrown in this way lands prone unless it has a means to arrest its fall or movement.
 
