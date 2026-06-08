@@ -167,6 +167,8 @@ If an argument appeals to an unused Motivation:
 
 If a player appeals to a pitfall, the best the character can do is remain neutral on the NPCs Interest. A failed appeal to a pitfall will decrease both Interest and Patience by an additional 1.
 
+_Although Diplomacy is the default skill for making an Appeal, the GM may allow a character to use a different skill when the argument is framed in a way that naturally expresses that skill’s expertise. For example, Arcana might be used to Appeal to Discovery when the character presents forbidden magical theory or hidden arcane knowledge. Religion might be used to Appeal to Higher Authority when the character invokes divine mandate, sacred doctrine, or the will of a relevant deity._
+
 #### Threaten
 You make an explicit or implicit threat, warning the NPC of consequences should they refuse to cooperate. A threat might involve violence, political consequences, loss of status, exposure of secrets, economic harm, or any other consequence the NPC believes you can plausibly inflict. Attempt an Intimidation check against the NPC's Negotiation DC.
 
