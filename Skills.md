@@ -27,9 +27,7 @@ Some skill checks are opposed by the target’s skill check. When making an oppo
 ## Acrobatics (Dexterity)
 _The Acrobatics skill embodies a character's exceptional control over their body, allowing them to maintain perfect balance, execute controlled falls, perform nimble tumbles, and unleash their inner escape artist._
 
-**Balance** You can make an acrobatics check to attempt to move across a narrow or unsteady surface. The DC for this check is based on the narrowness of the surface, its stability, the slipperiness, and the slope of the surface. A flat 5-foot-wide board in dry conditions would have a DC 5 check to cross, an unsteady thin rail at a 45 degree angle during a thunderstorm would have a DC of 25 to cross.
-
-No matter the DC of the check, while you are using acrobatics in this way, your movement speed is halved, and you’re considered flat-footed. If you take damage while balancing, you must immediately make another acrobatics check at the same DC to avoid falling or being knocked prone.
+**Balance** (◇) You can make an acrobatics check when you attempt to move across a narrow or unsteady surface. The DC for this check is based on the narrowness of the surface, its stability, the slipperiness, and the slope of the surface. No matter the DC of the check, while you are using acrobatics in this way, your movement speed is halved, and you’re considered flat-footed. If you take damage while balancing, you must immediately make another acrobatics check at the same DC to avoid falling or being knocked prone.
 
 **Tumble** (◆) You may attempt to move through the space of a hostile creature without impediment. Make an Acrobatics check opposed by the hostile creature’s Athletics check. This check is made when you attempt to enter the creature’s space. On a successful check, you may pass through the creature’s space as part of your movement. This movement is otherwise unimpeded by that creature for its duration.
 
@@ -85,11 +83,11 @@ Forgery requires writing materials appropriate to the document being forged. To 
 ## Diplomacy (Charisma)
 _Diplomacy is the art of tact, persuasion, and negotiation. Those skilled in diplomacy possess a silver tongue and a keen understanding of social dynamics. With their words, they can calm tensions, sway opinions, and forge alliances in even the most challenging situations._
 
-**Network** (◆◆) You leverage your social connections, charm and personal appeal to locate a useful contact, identify a person of influence, or learn who might be able to assist you. Make a Diplomacy check. The DC depends on the size of the settlement and the obscurity of the person or organization being sought.
-
 **Appeal** You can use Diplomacy to influence another creature through tact, reason, negotiation, or social grace. By successfully persuading a target, you can encourage them to adopt your point of view, provide assistance, share information, or agree to a minor request. Make a Diplomacy check opposed by the target's Insight or Diplomacy check, or against a DC determined by the GM. Success causes the target to view your argument favorably and may convince them to cooperate if the request is reasonable and aligns with their interests. During a [Negotiation](Social-Encounters) appealing follows the specific negotiation rules.
 
 *Note that this skill action does not affect player characters, as players retain full control over their characters' responses and decisions.*
+
+**Network** (◆◆) You leverage your social connections, charm and personal appeal to locate a useful contact, identify a person of influence, or learn who might be able to assist you. Make a Diplomacy check. The DC depends on the size of the settlement and the obscurity of the person or organization being sought.
 
 ## Engineering (Intelligence)
 _The Engineering_ _skill embodies the art and science of designing, constructing, and manipulating complex machinery, structures, and technological marvels._
@@ -108,7 +106,7 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 ## Insight (Wisdom)
 _The Insight skill sharpens your perception and intuition, allowing you to read people, situations, and the subtle cues that others might miss. Whether in negotiations, social interactions, or unraveling intricate plots, your keen insight serves as a guiding compass, guiding you toward understanding and making informed decisions._
 
-**Sense Motives** (◇⮌) This skill allows you to make accurate judgments about the social landscape and people's behavior. By astutely observing their actions, words, and demeanor, you can discern hidden motives, detect deception, and identify genuine trustworthiness. Whether it's unraveling the true intentions of others, recognizing impostors, or evaluating the authenticity of a situation, your perceptive nature enables you to navigate social complexities with confidence and insight.
+**Sense Motives** (◇⮌) This skill allows you to make accurate judgments about the social landscape and people's behavior. By astutely observing their actions, words, and demeanor, you can discern hidden motives, detect deception, and identify genuine trustworthiness. Your perceptive nature enables you to navigate social complexities with confidence and insight. During a [Negotiation](Social-Encounters) sensing motives follows the specific negotiation rules.
 
 **Detect Influence** (◆◆) Roll Insight against a DC based on the source of influence (e.g., enchantment, possession, coercion). On success, you suspect or identify that something is off. On a critical success, you recognize the type or source of the influence (e.g., magical charm, fear, mental domination). This does not reveal the exact spell
 
