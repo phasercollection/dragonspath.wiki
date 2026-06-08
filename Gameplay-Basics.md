@@ -59,10 +59,15 @@ Influence Saves are calculated as:
 > D20 + Charisma Modifier + Proficiency Modifier + Miscellaneous Modifiers
 
 ### Resting
+Adventurers require periods of rest to recover from injury, fatigue, and the expenditure of their abilities. There are two types of rests: Short Rests and Long Rests.
 
 #### Long Rest
+A long rest is a full night's sleep or an equivalent period of extended recovery lasting approximately 8 hours. To gain the benefits of a long rest, a character must have access to sufficient food and drink for the day, remain free from significant disturbances, and rest in a reasonably comfortable environment. Harsh conditions such as sleeping on hard ground without adequate bedding, exposure to inclement weather, extreme temperatures, constant noise, or other persistent discomforts may prevent a character from gaining the benefits of a long rest at the GM's discretion.
+
+At the end of a successful long rest, a character regains all lost Hit Points, restores all expended abilities, and recovers all expended spell slots or other spellcasting resources. In addition, the character's limit on short rests is reset, allowing them to once again benefit from up to two short rests before their next long rest. If the requirements for a long rest are not met, the character gains none of these benefits.
 
 #### Short Rest
+A short rest is a period of light activity, such as tending wounds, catching one's breath, eating, or maintaining equipment. To gain the benefits of a short rest, a character must spend at least 10 uninterrupted minutes resting. At the end of a short rest, a character regains Hit Points equal to half their maximum Hit Points (rounded up). A character cannot exceed their maximum Hit Points through this recovery. A character may benefit from no more than two Short Rests between Long Rests. Additional short rests provide no mechanical benefit.
 
 ## Exploration
 
