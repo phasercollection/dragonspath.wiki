@@ -210,7 +210,7 @@ When you gain proficiency in Profession choose one of the following profession t
 
 ##### **Trade (Charisma)** Commercial professions centered around negotiation, networking, persuasion, and public interaction such as merchants, innkeepers, brokers, or auctioneers.
 
-**Earn a Wage** You can earn half your Profession check result in gold pieces per day of dedicated work. You know how to use the tools of your trade, how to perform the profession’s daily tasks, how to supervise helpers, and how to handle common problems. You can also answer questions about your Profession.
+**Earn a Wage** (Downtime) You can earn half your Profession check result in gold pieces per day of dedicated work. You know how to use the tools of your trade, how to perform the profession’s daily tasks, how to supervise helpers, and how to handle common problems. 
 
 **Alternate Skill Checks** The profession skill may be used in place of a different skill check where appropriate. For example, a character with Profession \[Sailor] might be able to use their profession check instead of an acrobatics check to balance on the deck of a ship due to their experience at sea. The GM may allow the check if it is directly related to your profession’s lived experience, and if he does allow the check he might adjust the DCs as appropriate.
 
