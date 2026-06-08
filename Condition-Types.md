@@ -6,6 +6,8 @@
 
 **Clumsy** A creature with the clumsy status has disadvantage on reflex saving throws and dexterity skill checks.
 
+**Concealed** Creatures who are concealed are difficult to clearly observe, but their presence and general location are known. Attack rolls against a concealed creature are made with disadvantage. A creature loses the Concealed condition if it no longer benefits from cover, concealment, darkness, or another effect that obscures it from observation. The GM may also remove the condition if the creature draws sufficient attention to itself through its actions.
+
 **Controlled** A creature who is controlled cannot choose what actions they take. Their actions are determined by the creature that controls them.
 
 **Dazed** A creature who is dazed cannot take reactions.
