@@ -18,4 +18,4 @@ This project is ultimately a passion project; an evolving system shaped by years
 
 If you wish to join me on this journey then grab your dice, sharpen your blade and let’s walk the Dragon's Path together.
 
-_Dedicated to my wife, who always puts up with my obsessions._
+_Dedicated to my wife Erica, who always puts up with my obsessions._
