@@ -77,8 +77,9 @@
 
 ---
 
-## Setting
+## GM Tools
 - [[Gods]]
+- [[Beastiary]]
 
 ---
 
