@@ -216,6 +216,7 @@ When you gain proficiency in Profession choose one of the following profession t
 
 ## Religion (Wisdom)
 _In a world where the gods manifest their power and influence, the Religion skill unveils the profound understanding of divine beings, their teachings, and the intricate tapestry of faith and worship. By delving into sacred texts, studying ancient rituals, and communing with the divine, you have acquired an extensive knowledge of the gods, their domains, and the practices that shape the spiritual landscape._
+
 **Recall Faith Lore** (◈) Faith lore grants you practical knowledge and understanding of religions, deities, and spiritual practices. You can identify common symbols, rites, and doctrines of major and minor faiths, recognize religious sites and artifacts, recall key tenets or taboos associated with a belief system, and distinguish divine, profane, or magically influenced phenomena from natural occurrences.
 
 **Identify Divine Influence** (◆) You examine a creature, object, or location to determine whether divine, cursed, or sacred forces are present. Make a Religion check to interpret spiritual signatures and identify the nature of any divine influence. On a success, you determine whether divine influence is present and gain a general understanding of its nature and origin.
