@@ -94,9 +94,11 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 
 **Recall Mechanical Lore** (◈) You can recall knowledge about buildings, structures, constructs, and various mechanical items. Through your expertise, you can recall valuable information and insights related to these subjects. The difficulty of recalling specific details is determined by the Game Master, who considers the level of obscurity or rarity associated with the information you seek.
 
-**Check Structure** (◆) You can spend an action to determine the structural integrity of an object, including how hard it is to destroy and where its weak points would be. The result of the engineering check determines how much information you get. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
+**Lockpicking** (◆) 
 
-**Repair**  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
+**Disable Traps** (◆)
+
+**Repair** (Downtime)  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
 
 ## Handle Animal (Wisdom)
 **Calm Wild Animal** (◆◆) You may attempt to calm, redirect, or pacify a non-magical animal by making a Handle Animal check. This can be used to prevent an animal from attacking, fleeing, or acting unpredictably in the moment. On a successful check, the animal does not act against you or those you protect for a short duration as determined by the Game Master, provided it is not directly provoked or harmed. The animal may still act according to instinct or environmental threats.
