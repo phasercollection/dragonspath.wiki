@@ -98,7 +98,7 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 
 **Check Structure** (◆) You can spend an action to determine the structural integrity of an object, including how hard it is to destroy and where its weak points would be. The result of the engineering check determines how much information you get. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
 
-**Repair**  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to their Hit Die.
+**Repair**  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
 
 ## Handle Animal (Wisdom)
 **Calm Wild Animal** A character can use Handle Animal to improve the attitude of an animal. This skill functions just like a Diplomacy check made to improve the attitude of a person. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. 
