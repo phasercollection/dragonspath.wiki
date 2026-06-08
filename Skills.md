@@ -215,11 +215,12 @@ When you gain proficiency in Profession choose one of the following profession t
 **Alternate Skill Checks** The profession skill may be used in place of a different skill check where appropriate. For example, a character with Profession \[Sailor] might be able to use their profession check instead of an acrobatics check to balance on the deck of a ship due to their experience at sea. The GM may allow the check if it is directly related to your profession’s lived experience, and if he does allow the check he might adjust the DCs as appropriate.
 
 ## Religion (Wisdom)
+_In a world where the gods manifest their power and influence, the Religion skill unveils the profound understanding of divine beings, their teachings, and the intricate tapestry of faith and worship. By delving into sacred texts, studying ancient rituals, and communing with the divine, you have acquired an extensive knowledge of the gods, their domains, and the practices that shape the spiritual landscape._
 **Recall Faith Lore** (◈) Faith lore grants you practical knowledge and understanding of religions, deities, and spiritual practices. You can identify common symbols, rites, and doctrines of major and minor faiths, recognize religious sites and artifacts, recall key tenets or taboos associated with a belief system, and distinguish divine, profane, or magically influenced phenomena from natural occurrences.
 
 **Identify Divine Influence** (◆) You examine a creature, object, or location to determine whether divine, cursed, or sacred forces are present. Make a Religion check to interpret spiritual signatures and identify the nature of any divine influence. On a success, you determine whether divine influence is present and gain a general understanding of its nature and origin.
 
-## Sleight of Hand (Dexterity)
+**Analyze Undead and Outsiders** (◆) You can use this skill to identify undead and outsiders and their special powers or vulnerabilities. In general, the DC of such a check raises with the creature's CR. A successful check allows you to remember a bit of useful information about that creature. **Special** If you spend more than 1 action on this check, you lower the DC by 2 for every additional action to a maximum of three actions.
 
 ## Stealth (Dexterity)
 _Stealth represents a character's ability to move unseen, remain unnoticed, and conceal their presence. Whether slipping through shadows, hiding from watchful eyes, or avoiding detection altogether, Stealth allows individuals to operate without drawing attention._
@@ -231,6 +232,17 @@ _Stealth represents a character's ability to move unseen, remain unnoticed, and 
 **Sleight of Hand** (◆)
 
 ## Tactics (Intelligence)
+_The Tactics skill embodies the art of strategic maneuvering and calculated finesse in combat. Your keen eye for tactical advantage allows you to swiftly assess the strengths and weaknesses of your adversaries, exploiting their vulnerabilities to gain the upper hand._
+
+**Disarm** (◆◆) You can attempt to disarm your opponent. To disarm an opponent, make a tactics check versus their might check. If your check is successful, your target drops one item it is carrying of your choice (even if the item is wielded with two hands). If your check exceeds the check of the target by 10 or more, the target drops two items it is carrying in its hands.
+
+**Feint** (◆◆) This check is opposed by your opponent’s insight check. If successful, the next melee attack you make against the opponent target’s their flat-footed AC. This attack must be made on or before your next turn. Against a creature of animal Intelligence (1 or 2), you have disadvantage on this skill check. Against a creature lacking an Intelligence score, this check cannot be made.
+
+**Reposition** (◆◆) You can attempt to reposition a foe to a different location. You can only reposition an opponent that is no more than one size category larger than you. A reposition attempts to force a foe to move to a different position in relation to your location.  This check is opposed by your targets acrobatics or athletics check (their choice).
+
+If your check is successful, you may move your target 5 feet to a new location. For every 5 by which your check exceeds your opponent’s check, you can move the target an additional 5 feet. The target must remain within your reach at all times during this movement, except for the final 5 feet of movement, which can be to a space adjacent to your reach. You cannot use this action to move a foe into a space that is intrinsically dangerous, such as a pit or wall of fire.
+
+**Dirty Trick** (◆◆) This check covers any sort of situational attack that imposes a penalty on a foe for a short period of time. Examples include kicking sand into an opponent’s face to blind him for a round, pulling down an enemy’s pants to lower his speed, or hitting a foe in a sensitive spot to make him sickened for a round. The GM is the arbiter of what can be accomplished with this check, but it cannot be used to impose a permanent or grievous penalty.
 
 ## Urban (Intelligence)
 **Recall City Lore** (◈) City lore grants you practical knowledge and understanding of urban environments, infrastructure, and social patterns. You can identify common features of settlements such as districts, trade routes, and civic structures, anticipate typical urban hazards like crowd surges or structural hazards, recognize common city-dwelling creatures and professions, and detect signs of organized or artificial influence within an urban environment.
