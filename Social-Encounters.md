@@ -10,6 +10,9 @@ In order for a negotiation to occur, an NPC must have an interest in negotiating
 
 Heroes aren't expected to use the negotiation rules every time one character tries to convince an NPC to see things their way. For instance, if a hero wants information about a cult leader from a captured cultist, a single Deception check or Intimidation check is likely all that's needed.
 
+#### Stop Combat, Start Negotiation
+If a player wants to halt hostilities to negotiate with the other side, they can use a Diplomacy skill check (or another skill check, as the GM determines) in an attempt to stop combat and start a negotiation. The check has a chance of success only if the GM believes the other side is willing and capable of negotiating. A foe who has the upper hand, who hates the heroes beyond measure, or who lacks sapience is unlikely to negotiate. This can only be attempted once in any given combat unless the situation has a major change as determined by the GM.
+
 #### Roleplaying Negotiations
 Different groups enjoy different approaches to social encounters. Some groups prefer to target an NPC's motivations and pitfalls through natural roleplay, with the GM secretly determining whether an argument appeals to a motivation or triggers a pitfall. Other groups prefer a more transparent approach, players declare which motivations and pitfalls they are targeting when making an Appeal.
 
@@ -188,3 +191,26 @@ You present false information, conceal relevant facts, exaggerate circumstances,
 
 #### Assist
 You support another character’s argument by providing relevant information, reinforcing their point, or adding credibility to their position. Describe how you help and choose a character who is appealing this round. The Appeal that character makes before the end of the round gains a +1 bonus to its roll for each Assist applied to it. Assist does not require a roll and does not directly affect Interest or Patience.
+
+
+### Ending Negotiations
+Players can end a negotiation at any time. An NPC ends a negotiation when their Patience reaches 0 or their Interest reaches 0 or 5. When the negotiation ends, the NPC makes an offer based on their final Interest value.
+
+##### Interest 5 ("Yes, and...")
+If the NPC's interest is 5, they offer everything the players initially asked for, and then they sweeten the deal. This represents the best possible outcome for the heroes. If they offered to perform any services or make payments as part of the deal, the NPC might waive those obligations, allowing the heroes to get what they want for free. Alternatively, the NPC might hold the heroes to any offers they made and instead offer an extra service or item on top of what was asked for.
+ The NPC should let the heroes know that this is the best offer they can make.
+
+##### Interest 4 ("Yes.")
+If the NPC's interest is 4, they offer the heroes everything they asked for but won't sweeten the deal. The NPC also accepts anything the heroes have offered as part of the deal with this outcome.
+
+##### Interest 3 ("Yes, but...")
+If the NPC's interest is 3, they offer the heroes what they want in exchange for everything the heroes offered... then they ask for a little extra, such as a favor or a payment from the characters.
+
+##### Interest 2 ("No, but...")
+If the NPC's interest is 2, the NPC can't give the heroes what they want. However, they are willing to offer other less impactful goods or services in exchange for whatever the heroes have promised. 
+
+##### Interest 1 ("No.")
+If the NPC's interest is 1, they outright reject the heroes' idea without a counteroffer. If the NPC still has patience, they might press the heroes for a better deal.
+
+##### Interest 0 ("No, and...")
+If an NPC's interest is 0, they offer nothing, refuse to negotiate further, and seek to harm the heroes. The NPC might attack immediately, or they could take a different approach, perhaps spreading malicious rumors about the characters, sending assassins after them, or otherwise making their lives difficult. If the heroes don't want to be at odds with the NPC, they'll need to offer a valuable gift or undertake a quest just to make amends.
