@@ -21,8 +21,6 @@ During negotiation, the GM assigns NPCs four temporary statistics and featuresâ€
 #### Interest
 An NPC's interest represents how eager they are to make a deal with the heroes. Interest is graded on a scale of 0 (no interest) to 5 (the most possible interest). When a negotiation begins, an NPC's interest is between 1 and 4. If the NPC's interest goes to 5, they make a final offer and the negotiation ends. If the NPC's interest drops to 0, they end a negotiation without offering the heroes any deal. 
 
-When a character makes an appeal, a success increases Interest by 1 and a failure decreases Interest by 1. Pitfalls and motivations may modify this result.
-
 #### Patience
 An NPC's patience represents how much time and effort they're willing to devote to a negotiation. Patience is graded on a scale of 0 to 10, with each NPC starting a negotiation with their patience higher than 0. If an NPC's patience reaches 0, the NPC makes a final offer and negotiation ends. An NPCs starting patience typically aligns with how well the players are liked by the NPC with a neutral NPC typically starting at a 3 or 4.
 
@@ -31,14 +29,8 @@ Patience decreases once per round, regardless of the outcome of appeals. A criti
 #### Motivations
 Each NPC has at least two motivations the heroes can appeal to with their arguments. Arguments that don't appeal to a motivation have a higher DC. Each motivation can be successfully appealed to only once during a negotiation. To successfully appeal to a motivation, the heroes must use the motivation in an argument without mentioning one of the NPC's pitfalls or being caught in a lie.
 
-If an argument appeals to an unused Motivation:
-- Gain +1 additional Interest regardless of the success of the roll.
-- Mark that Motivation as used.
-
 #### Pitfalls
 Pitfalls are motivations that spark ire, discomfort, shame, fear, or some other negative response in an NPC. Using a pitfall in an argument causes an NPC's interest and patience to wane. Each NPC has at least one pitfall, and many have at least two. Pitfalls and motivations are two sides of the same concept. They're presented below as a single list, because what might be a motivation for one NPC is a pitfall for another. Whenever the players make an argument, they risk stumbling into one of an NPC's pitfalls unless they do their research beforehand or read the NPC well.
-
-If a player appeals to a pitfall, the best the character can do is remain neutral on the NPCs Interest. A failed appeal to a pitfall will decrease both Interest and Patience by an additional 1. 
 
 ### List of Motivations and Pitfalls
 An NPC can have any of the following fifteen motivations or pitfalls.
@@ -67,7 +59,7 @@ An NPC with the freedom pitfall believes that a world without authority is one i
 Arguments that appeal to a freedom motivation contend that by helping the heroes, an NPC will maintain or grant freedom to themself or other people. 
 
 #### Greed
-An NPC with the greed motivation desires wealth and resources above almost anything else. Sometimes these NPCs are misers, much like wyrms who hoard coins and gems but never spend or donate them. Others flaunt their wealth, viewing it as a sign of their station in life.
+An NPC with the greed motivation desires wealth and resources above almost anything else. Sometimes these NPCs are misers, much like dragons who hoard coins and gems but never spend or donate them. Others flaunt their wealth, viewing it as a sign of their station in life.
 
 Greed-driven NPCs might share their wealth with a select group of people they love, such as a noble lord who indulges his children's every desire. Some NPCs might be greedy for resources other than money, such as a demon who wants to collect and devour souls, or a troll lord who hungers endlessly for the flesh of others.
 
@@ -99,7 +91,7 @@ An NPC with a legacy pitfall cares nothing about leaving a personal mark on the 
 Arguments that appeal to a legacy motivation contend that striking a deal with the heroes increases the likelihood that people will talk about the NPC for centuries to come.
 
 #### Peace
-An NPC with the peace motivation wants calm in their life. Under typical circumstances, they want to be left alone to run their business, farm, kingdom, criminal empire, or whatever small slice of the timescape is theirs. Some such NPCs don't have peace and need help obtaining it, while others want their peaceful status quo to be maintained.
+An NPC with the peace motivation wants calm in their life. Under typical circumstances, they want to be left alone to run their business, farm, kingdom, criminal empire, or whatever small slice of the world is theirs. Some such NPCs don't have peace and need help obtaining it, while others want their peaceful status quo to be maintained.
 
 An NPC with the peace pitfall hates being bored. They want excitement, drama, and danger in their life. For them, there's nothing worse than the status quo.
 
@@ -161,8 +153,36 @@ Just like the heroes, NPCs in negotiations are complex individuals who can chang
 
 During a negotiation, each character may use their turn to contribute to the conversation through a single argument or other meaningful action. Most commonly, a character makes an appeal by presenting a point, or argument and then resolving it with a skill check.
 
+#### Assess Character
+You carefully observe the NPC's words, expressions, body language, and reactions, searching for insight into their values, concerns, and personality. Attempt an Insight check against the NPC's Negotiation DC. On a success the GM may may reveal a Motivation or a Pitfall directly or describe the NPC's behavior in a way that makes the trait apparent.
+
 #### Appeal
 You present an argument, or line of reasoning intended to persuade the NPC. When making an Appeal, choose a motivation or pitfall that your argument is attempting to invoke and describe how your words connect to that belief, desire, or concern. The character then attempts a Diplomacy check against the NPC's Negotiation DC.
 
-#### Assess Character
-You carefully observe the NPC's words, expressions, body language, and reactions, searching for insight into their values, concerns, and personality. Attempt an Insight check against the NPC's Negotiation DC. On a success the GM may may reveal a Motivation or a Pitfall directly or describe the NPC's behavior in a way that makes the trait apparent.
+When a character makes an appeal, a success increases Interest by 1 and a failure decreases Interest by 1. Pitfalls and motivations may modify this result.
+
+If an argument appeals to an unused Motivation:
+- Gain +1 additional Interest regardless of the success of the roll.
+- Mark that Motivation as used.
+
+If a player appeals to a pitfall, the best the character can do is remain neutral on the NPCs Interest. A failed appeal to a pitfall will decrease both Interest and Patience by an additional 1.
+
+#### Threaten
+You make an explicit or implicit threat, warning the NPC of consequences should they refuse to cooperate. A threat might involve violence, political consequences, loss of status, exposure of secrets, economic harm, or any other consequence the NPC believes you can plausibly inflict. Attempt an Intimidation check against the NPC's Negotiation DC.
+
+A Threaten action always decreases the NPC's Patience by 1, regardless of the outcome. Threaten ignores Pitfalls.
+
+On a success, if the threat targets one of the NPC's Motivations, increase Interest by 3. Otherwise, increase Interest by 1.
+
+On a failure, if the threat targets one of the NPC's Motivations, decrease Interest by 1 and immediately reduce the NPC's Patience to 0. Otherwise, decrease Interest by 1.
+
+#### Lie
+
+You present false information, conceal relevant facts, exaggerate circumstances, or fabricate evidence in order to influence the negotiation. Describe the falsehood and attempt a Deception check against the NPC's Negotiation DC. On a successful roll, the player may choose to either buy time with their lie or use it to create leverage. On a failed roll, the NPCs Interest and Patience decrease by 1.
+
+- **Buy Time** The NPC does not lose Patience at the end of the current round.
+
+- **Create Leverage** Create a piece of leverage based on the lie. The next Appeal that relies on this leverage rolls at advantage.
+
+#### Assist
+You support another characterâ€™s argument by providing relevant information, reinforcing their point, or adding credibility to their position. Describe how you help and choose a character who is appealing this round. The Appeal that character makes before the end of the round gains a +1 bonus to its roll for each Assist applied to it. Assist does not require a roll and does not directly affect Interest or Patience.
