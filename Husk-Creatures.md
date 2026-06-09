@@ -30,10 +30,16 @@
 - [[Banshee]]
 - [[Black Skeleton]]
 - [[Beholder Zombie]]
-- [[Mummy]
+- [[Mummy]]
 
 ### CR 6
 - [[Jiang-Shi]]
 
 ### CR 9 
 - [[Berserk Shadow]]
+
+### CR 12
+- [[Bone Claw]]
+
+### CR 17
+- [[Dracolich]]
