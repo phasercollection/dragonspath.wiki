@@ -1,4 +1,4 @@
 ## Index
 
-- [Husk](Husk-Undead-Creatures)
+- [Husk](Husk-Creatures)
 - [Revenant](Revenant-Creatures)
