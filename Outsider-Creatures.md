@@ -5,4 +5,6 @@
 - [Fey](Fey-Creatures)
 - [Fell](Fell-Creatures)
 - [Devil](Devil-Creatures)
-- [Demons](Demon-Creatures)
+- [Demon](Demon-Creatures)
+- [Elemental](Elemental-Creatures)
+- [Abberation](Abberation-Creatures)
