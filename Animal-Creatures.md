@@ -44,15 +44,16 @@
 - [[Moose]]
 - [[Pteradactyl]]
 - [[Snow Leopard]]
+- [[Tiger]]
 
 ### CR 4
 - [[Bear]]
 - [[Giant Vulture]]
 - [[Rhinoceros]]
-- [[Tiger]]
 
 ### CR 5
-- [[King Cobra]]
+- [[Emperor Cobra]]
+- [[Hulking Crab]]
 - [[Sabertooth Tiger]]
 
 ### CR 7
@@ -60,6 +61,7 @@
 - [[Stegosaurus]]
 
 ### CR 8
+- [[Great Ape]]
 - [[Triceratops]]
 - [[World Tortoise]]
 
