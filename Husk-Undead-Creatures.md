@@ -1,5 +1,5 @@
 ### CR 1/4
-- Crawling Claw
+- [[Crawling Claw]]
 
 ### CR 1/2
 - [[Skeleton]]
