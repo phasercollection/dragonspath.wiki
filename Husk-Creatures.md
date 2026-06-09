@@ -10,7 +10,7 @@
 ### CR 1
 - [[Hollow Helm]]
 - [[Ghoul]]
-- [[Shadow]]
+- [[Shade]]
 
 ### CR 2
 - [[Draugr]]
@@ -36,7 +36,7 @@
 - [[Jiang-Shi]]
 
 ### CR 9 
-- [[Berserk Shadow]]
+- [[Shadow]]
 
 ### CR 10
 - [[Bone Chimera]]
