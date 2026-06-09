@@ -38,6 +38,9 @@
 ### CR 9 
 - [[Berserk Shadow]]
 
+### CR 10
+- [[Bone Chimera]]
+
 ### CR 12
 - [[Bone Claw]]
 
