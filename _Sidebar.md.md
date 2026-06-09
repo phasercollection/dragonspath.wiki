@@ -1,4 +1,5 @@
 # Dragon's Path
+- [[Logo]]
 
 ## Introduction
 - [[Home]]
