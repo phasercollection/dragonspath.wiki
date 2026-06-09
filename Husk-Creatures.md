@@ -10,4 +10,4 @@
 - [[Ghoul]]
 
 ### CR 2
-- [[Will-O-Wisp]]
+- [[Will‐O‐Wisp]]
