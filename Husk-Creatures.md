@@ -13,17 +13,27 @@
 - [[Shadow]]
 
 ### CR 2
+- [[Draugr]]
 - [[Ghast]]
 - [[Will‐O‐Wisp]]
 
-
 ### CR 3
+- [[Hanged Man]]
 - [[Specter]]
 - [[Vampire Spawn]]
 
 ### CR 4
-- [[Banshee]]
+- [[Ghost]]
 - [[Zombie Lord]]
 
 ### CR 5
-- [[Mummy]]
+- [[Banshee]]
+- [[Black Skeleton]]
+- [[Beholder Zombie]]
+- [[Mummy]
+
+### CR 6
+- [[Jiang-Shi]]
+
+### CR 9 
+- [[Berserk Shadow]]
