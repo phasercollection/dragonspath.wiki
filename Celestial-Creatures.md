@@ -3,13 +3,11 @@
 - [[Petitioner]]
 - [[Sphinx of Wonder]]
 
-
 ### CR 2
 - [[Pegasus]]
 
 ### CR 4
 - [[Messenger Angel]]
-
 
 ### CR 8
 - [[Sphinx of Secrets]]
