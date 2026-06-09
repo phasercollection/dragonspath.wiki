@@ -8,3 +8,6 @@
 ### CR 1
 - [[Shadow]]
 - [[Ghoul]]
+
+### CR 2
+- [[Will-O-Wisp]]
