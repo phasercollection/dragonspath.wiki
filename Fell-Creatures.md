@@ -1,0 +1,1 @@
+_Fell creatures originate from planes associated with darkness, entropy, shadow, death, fear, or corruption. They are not necessarily evil in the same way Devils or Demons are but are often embodiments of despair, decay, loss, and cosmic ruin._
