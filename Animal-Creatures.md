@@ -75,4 +75,53 @@
 
 
 
-
+Dire Wolf
+Giant Spider
+Wolf
+Giant Eagle
+Bear
+Lion
+Tiger
+Giant Crocodile
+Giant Scorpion
+Giant Boar
+Giant Octopus
+Giant Constrictor Snake
+Giant Shark
+Mammoth
+Saber-Toothed Tiger
+Axe Beak
+Elk
+Rhinoceros
+Panther
+Warhorse
+Giant Goat
+Giant Vulture
+Giant Wasp
+Giant Crab
+Giant Bat
+Giant Owl
+Giant Elk
+Giant Toad
+Giant Weasel
+Giant Badger
+Giant Fire Beetle
+Giant Centipede
+Giant Rat
+Giant Hyena
+Velociraptor
+Deinonychus
+Triceratops
+Tyrannosaurus Rex
+Plesiosaurus
+Quetzalcoatlus
+Stegosaurus
+Ankylosaurus
+Giant Ape
+Baboon
+Hawk
+Raven
+Owl
+Boar
+Horse
+Camel
