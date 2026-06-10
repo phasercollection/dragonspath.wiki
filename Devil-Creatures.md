@@ -1,0 +1,1 @@
+_Devils originate from infernal planes defined by hierarchy, contracts, tyranny, and calculated evil. They value structure, obedience, and manipulation, seeking power through law, bargains, and corruption rather than chaos._
