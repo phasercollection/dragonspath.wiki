@@ -1,3 +1,5 @@
+_Constructs are artificial beings created through craftsmanship, magic, technology, or a combination of all three. Unlike living creatures, they are built rather than born and are typically animated by magical energy, bound spirits, or complex mechanisms. Golems, animated armor, clockwork servants, and magical guardians fall into this category. Constructs often possess a defined purpose given by their creator and may lack normal biological needs such as food, sleep, or reproduction._
+
 Iron Golem
 Stone Golem
 Flesh Golem
