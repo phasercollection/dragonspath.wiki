@@ -1,3 +1,5 @@
+_Animals are natural, non-sapient creatures that exist as part of the ordinary ecosystem. They rely on instinct rather than culture, magic, or supernatural power, and include everything from wolves and bears to giant versions of real-world animals. While some animals may be unusually large, dangerous, or prehistoric, they remain fundamentally biological creatures that live, hunt, reproduce, and behave according to natural principles rather than magical or extraplanar ones._
+
 ### CR 1/4
 - [[Armadillo]]
 - [[Cat]]
