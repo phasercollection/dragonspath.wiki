@@ -7,3 +7,19 @@
 - [[Chupacabra]]
 - [[Hippogriff]]
 
+
+
+
+
+
+
+Dragon
+Owlbear
+Griffin
+Pegasus
+Unicorn
+Displacer Beast
+Chimera
+Manticore
+Wyvern
+Hydra
