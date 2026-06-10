@@ -12,6 +12,24 @@ _Fey originate from enchanted realms of nature, dreams, stories, emotions, and m
 ### CR 2
 - [[Redcap]]
 
+### CR 4
+- [[Bogeyman]]
+- [[Hag]]
+- [[Spriggan]]
 
+### CR 7
+- [[Nymph]]
+
+### CR 15
+- [[Bandersnatch]]
+
+### CR 20
+- [[Jabberwock]]
+
+### CR 22
+- [[Oberon]]
+
+### CR 24
+- [[Titania]]
 
 
