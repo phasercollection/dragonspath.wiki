@@ -1,0 +1,1 @@
+_Aberrations originate from alien dimensions, impossible realities, cosmic voids, or realms that operate according to laws fundamentally different from those of the mortal world. Their anatomy, psychology, and abilities often defy conventional understanding._
