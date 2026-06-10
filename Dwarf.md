@@ -28,6 +28,10 @@ Beards hold strong cultural importance among many dwarven societies, particularl
 
 **Ability Score Modifiers** Dwarves are both strong and tough, but also a bit gruff. They gain +2 Strength, +2 Constitution, and –2 Charisma.
 
-**Size** Dwarves are Medium creatures and thus receive no bonuses or penalties due to their size.
+**Race Type** Dwarves are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
 **Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor.
+
+**Dwarven Toughness** Dwarves have their hit point maximum increased by 1, and it increases by an additional 1 every time they gain a level. This stacks with the Toughness feat.
+
+**Treasure Sense** Dwarves have learned to sense the presence of material wealth with dragon-like precision. They can detect precious metals (Copper, Silver, Gold) and gemstones by sense of smell, generally within 30 feet. If the scent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Dwarves with proficiency in the Nature skill can follow tracks of creatures carrying metals they have previously owned by smell, making a Nature check to find or follow a track. Water, particularly running water, ruins a trail for the dwarf. In addition, dwarves know the value of all non-magical raw metals and gemstones that they can take a round to examine.
