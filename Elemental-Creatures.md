@@ -1,0 +1,1 @@
+_Elementals originate from planes composed primarily of fundamental cosmic substances and energies. They are manifestations of fire, water, air, earth, storms, magma, ice, and similar primal forces._
