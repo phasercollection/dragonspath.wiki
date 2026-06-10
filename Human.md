@@ -24,7 +24,7 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 **Ability Score Modifiers** Human characters gain a +1 bonus to three different ability scores of their choice to represent their diverse natures.
 
-**Race Type** Humans are humanoid creatures. They are medium and thus receive no bonuses or penalties due to their size.
+**Race Type** Humans are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
 **Base Speed** Humans have a base speed of 30 feet.
 
