@@ -7,3 +7,22 @@
 
 ### CR 3
 - [[Gelatinous Cube]]
+
+
+
+
+
+
+
+
+
+Beholder
+Mind Flayer
+Mimic
+Gelatinous Cube
+Rust Monster
+Aboleth
+Roper
+Umber Hulk
+Basilisk
+Medusa
