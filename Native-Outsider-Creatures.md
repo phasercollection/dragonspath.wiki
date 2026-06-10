@@ -1,0 +1,1 @@
+_Natives are Outsiders whose ancestry traces back to another plane but who have become permanently tied to the mortal world. They may possess extraplanar traits, magical abilities, or unusual physiologies, yet they are considered part of the world's natural population rather than visitors from another realm._
