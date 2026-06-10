@@ -7,6 +7,7 @@ _Fey originate from enchanted realms of nature, dreams, stories, emotions, and m
 - [[Brownie]]
 - [[Dryad]]
 - [[Leprechaun]]
+- [[Satyr]]
 
 ### CR 2
 - [[Hag]]
