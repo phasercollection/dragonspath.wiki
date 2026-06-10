@@ -1,0 +1,10 @@
+Orc
+Goblin
+Kobold
+Hobgoblin
+Bugbear
+Gnoll
+Drow
+Duergar
+Lizardfolk
+Minotaur
