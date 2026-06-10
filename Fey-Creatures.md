@@ -24,12 +24,11 @@ _Fey originate from enchanted realms of nature, dreams, stories, emotions, and m
 - [[Bandersnatch]]
 
 ### CR 20
-- [[Jabberwock]]
+- [[The Jabberwock]]
+- [[The Lantern King]]
 
-### CR 22
+### CR 21
 - [[Oberon]]
-
-### CR 24
 - [[Titania]]
 
 
