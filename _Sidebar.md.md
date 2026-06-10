@@ -39,6 +39,7 @@
 - [[Verdalith]]
 - [[Ysoki]]
 #### Very Rare
+- [[Leshari]]
 - [[Vampyr]]
 - [[Forgeborn]]
 - [[Obitu]]
