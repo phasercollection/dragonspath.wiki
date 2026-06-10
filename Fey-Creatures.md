@@ -27,7 +27,7 @@ _Fey originate from enchanted realms of nature, dreams, stories, emotions, and m
 - [[The Jabberwock]]
 - [[The Lantern King]]
 
-### CR 21
+### CR 24
 - [[Oberon]]
 - [[Titania]]
 
