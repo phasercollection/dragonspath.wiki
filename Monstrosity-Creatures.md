@@ -24,5 +24,7 @@ Rust Monster
 Aboleth
 Roper
 Umber Hulk
-Basilisk
-Medusa
+Intellect Devourer
+Carrion Crawler
+Bulette
+Gibbering Mouther
