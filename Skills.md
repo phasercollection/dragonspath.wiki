@@ -94,9 +94,9 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 
 **Recall Mechanical Lore** (◈) You can recall knowledge about buildings, structures, constructs, and various mechanical items. Through your expertise, you can recall valuable information and insights related to these subjects. The difficulty of recalling specific details is determined by the Game Master, who considers the level of obscurity or rarity associated with the information you seek.
 
-**Lockpicking** (◆) 
+**Lockpicking** (◆) You attempt to open a lock using lockpicks or other appropriate tools. Make an Engineering check against a DC determined by the quality and complexity of the lock. On a success, you open the lock. Particularly secure locks may require specialized tools, additional time, or multiple successful checks to bypass.
 
-**Disable Traps** (◆)
+**Disable Traps** (◆) You attempt to disarm, bypass, or otherwise render a discovered trap harmless. You must first be aware of the trap's presence. Make an Engineering check against a DC determined by the trap's complexity and danger. On a success, the trap is disabled. Failure may leave the trap active, trigger it, or produce another consequence as determined by the Game Master.
 
 **Repair** (Downtime)  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
 
@@ -230,7 +230,7 @@ _Stealth represents a character's ability to move unseen, remain unnoticed, and 
 
 **Sneak** (◆) While Hidden or Concealed, you may move carefully to avoid detection by making a Stealth check. On a successful check, you move up to half your movement speed and retain any Hidden or Concealed conditions granted by Stealth. If you fail, creatures against whom you were Hidden or Concealed can clearly observe you.
 
-**Sleight of Hand** (◆)
+**Sleight of Hand** (◆) If you try to take an object, you must make a sleight of hand check opposed the perception check of anyone who can see you. Anyone who notices you attempt to steal may take an action before the theft happens and if the target of your theft notices the attempt they can try to stop you with an acrobatics or athletics (their choice) check opposed by what you rolled on your sleight of hand. You must have at least one hand free (holding nothing) to attempt this action. You must select the item to be taken before the check is made. Items that are loosely attached or unattended (such as coin purses, or the nearby) are the easiest to take. Items fastened to a foe (such as cloaks, sheathed weapons, or items in pouches and backpacks) are more difficult to take. Items that are closely worn (such as armor, backpacks, boots, clothing, or rings) cannot be taken with this action. Items held in the hands (such as wielded weapons or wands) also cannot be taken with steal; you must use a disarm check instead. The GM is the final arbiter of what items can be taken.
 
 ## Tactics (Intelligence)
 _The Tactics skill embodies the art of strategic maneuvering and calculated finesse in combat. Your keen eye for tactical advantage allows you to swiftly assess the strengths and weaknesses of your adversaries, exploiting their vulnerabilities to gain the upper hand._
