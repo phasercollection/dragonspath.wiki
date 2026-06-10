@@ -1,5 +1,5 @@
 # Dragon's Path
-- [[Logo]]
+- [[Character Sheet]]
 
 ## Introduction
 - [[Home]]
