@@ -1,3 +1,5 @@
+_Celestials originate from the Upper Planes and embody divine light, virtue, order, protection, or cosmic benevolence. They often serve gods, guard sacred realms, and act as agents of higher powers. Though usually associated with goodness, they are not necessarily gentle and may be stern, uncompromising, or terrifying in pursuit of their duties._
+
 ### CR 1
 - [[Archon Hound]]
 - [[Petitioner]]
