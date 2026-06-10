@@ -1,0 +1,1 @@
+_Azatas originate from planes of freedom, inspiration, beauty, passion, and benevolent chaos. Unlike the more regimented Celestials, Azatas value individuality, creativity, and personal choice. They often appear whimsical or unpredictable while remaining fundamentally aligned with protecting life and liberty._
