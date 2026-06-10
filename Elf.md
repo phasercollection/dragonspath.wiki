@@ -31,7 +31,7 @@ Elven eyes commonly appear in vivid or unusual colors such as emerald green, amb
 
 **Ability Score Modifiers** Elves are elegant and wise, but their form is frail. They gain +2 Dexterity, +2 Wisdom, and –2 Constitution.
 
-**Size** Elves are Medium creatures and thus receive no bonuses or penalties due to their size.
+**Race Type** Elves are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
 **Base Speed** Elves have a base speed of 30 feet.
 
