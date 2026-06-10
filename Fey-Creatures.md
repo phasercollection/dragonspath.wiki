@@ -10,7 +10,8 @@ _Fey originate from enchanted realms of nature, dreams, stories, emotions, and m
 - [[Satyr]]
 
 ### CR 2
-- [[Hag]]
 - [[Redcap]]
+
+
 
 
