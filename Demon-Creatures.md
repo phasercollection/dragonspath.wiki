@@ -1,0 +1,1 @@
+_Demons originate from planes of chaos, destruction, violence, and primal evil. They embody ruin and unchecked impulse, often acting according to instinct, hatred, or madness rather than long-term schemes._
