@@ -1,3 +1,6 @@
+_Magical Beasts are creatures whose origins or abilities are inherently magical, yet whose forms and behaviors resemble those of animals. They occupy the space between natural wildlife and supernatural monsters, often exhibiting extraordinary traits such as flight, elemental powers, magical senses, or impossible anatomy. Creatures like griffons, owlbears, hydras, and dragons are examples of Magical Beasts because they function much like animals within their environments despite possessing powers or characteristics beyond nature._
+
+
 ### CR 1
 - [[Pipe Fox]]
 
