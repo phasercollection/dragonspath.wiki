@@ -1,4 +1,4 @@
-
+_Plants are animate or semi-animate lifeforms derived from vegetation, fungi, or other botanical sources. Unlike ordinary flora, they possess mobility, awareness, predatory behavior, or supernatural abilities. Treants, shambling mounds, assassin vines, and myconids are examples of plant creatures. While they may think and communicate to varying degrees, their physiology and life cycles remain fundamentally rooted in botanical rather than animal biology._
 
 
 
