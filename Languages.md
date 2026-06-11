@@ -37,6 +37,12 @@ Vash is spoken by animalistic peoples of the land; ground-dwelling cultures shap
 #### Marith
 Marith is spoken by animalistic peoples of the sea; coastal, reef-dwelling, and deep-water cultures whose lives are shaped by tides, currents, storms, and the shifting pressure of the ocean’s depths. Marith is fluid, resonant, and wave-like in cadence. Speech rises and falls in natural cycles, with words stretching or compressing depending on emphasis and circumstance. Even when spoken above water, it carries a drifting, submerged quality, as though every sentence is being pulled along by an unseen current. To outsiders, Marith can sound hypnotic or disorienting, as though speech is part of a moving tide rather than a fixed voice.
 
+#### Sethish
+Sethish is spoken by reptilian peoples of the world; serpentfolk, lizardfolk, and other scaled humanoid cultures shaped by heat. It is a language born of sun-baked stone, dense jungles, and still-warm ruins where survival depends on control, silence, and precision. Sethish is smooth and deliberate, with extended sibilants and long, flowing “sh” sounds that stretch through phrases like a slow exhale. Speech tends to coil in cadence rather than rise, giving conversation a restrained, deliberate rhythm. Words are carefully spaced and rarely rushed, as excess sound is considered wasteful and dangerous. Meaning is carried through timing, pressure, and subtle shifts in emphasis rather than volume or repetition.
+
+#### Chittertongue
+Chittertongue is spoken by insectoid peoples of the world; cultures shaped by colony logic, layered tunnels, and relentless collective coordination. It is a language built from rapid articulation, segmented rhythm, and distinct clicking consonants that form its structural backbone. These clicks act as precise markers of meaning, allowing dense information to be transmitted quickly across short bursts of speech. Chittertongue often sounds fragmented or multi-layered to outsiders, but within its structure, clicks, taps, and clipped sounds interlock into a highly efficient communicative system.
+
 #### Gnoll
 Gnoll is spoken among gnoll packs. The language is harsh, repetitive, and predatory, relying heavily on growls, snarls, clipped phrases, and sudden bursts of vocal intensity. Emotional states are openly audible in Gnoll speech. Aggression, fear, excitement, dominance, and hunger are rarely concealed, giving conversations an intensity that many outsiders find deeply unsettling. Gnoll communication places heavy emphasis on hierarchy and group dynamics. Pack bonds, challenges, and social standing are reinforced constantly through vocal tone and repetition. To gnolls, emotional concealment often appears dishonest or cowardly.
 
@@ -53,7 +59,7 @@ Abyssal is spoken by demons and cults bound to chaotic, destructive forces. The 
 #### Aquan
 Aquan is spoken by water elementals, marids, and aquatic peoples touched by elemental currents. The language is smooth and continuous in sound, but it is not shaped by strict rhythmic precision. Speech in Aquan often moves in long, winding phrases that bend and curl like currents rather than structured waves. Words may overlap in meaning, or shift subtly depending on tone and context. Aquan speakers frequently use repetition not for reinforcement, but for refinement. They are restating ideas with slight emotional or tonal variation until the intended feeling is fully expressed.
 
-### Auran
+#### Auran
 Auran is spoken by air elementals, sylphs, skybound beings, and civilizations that dwell in high altitudes or drifting aerial realms. The language is light, fluid, and ever-shifting in cadence, as though it refuses to settle into any fixed form. Speech in Auran often rises and falls unpredictably, carried more by breath and intention than by strict phonetic structure. Words can feel unfinished or open-ended, yet still fully understood by native speakers who interpret meaning through movement, rhythm, and the spaces between sounds. Within its own logic, it is a language of motion and perception, where truth is not held still but experienced as a passing current through shared atmosphere.
 
 #### Celestial
