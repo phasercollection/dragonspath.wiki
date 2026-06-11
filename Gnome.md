@@ -8,6 +8,9 @@ For gnomes, stories are the bridge between these two worlds. Those who leave oft
 
 Though generally peaceful and community-focused, gnomes are not fragile in spirit. When their homes, freedoms, or loved ones are threatened, they respond with coordinated ingenuity and quiet determination. They rarely seek conflict directly, but they are remarkably resourceful when forced to protect what matters to them. At their core, gnomes believe life is meant to be shared, remembered, and passed on. They go out into the world to gather stories, and they tell stories so others will feel inspired to live life to the fullest.
 
+### Relations
+Gnomes are naturally open, curious, and socially engaged, often forming connections quickly through conversation, shared meals, and storytelling. They tend to approach others with genuine interest, valuing lived experience and personality over status or reputation. This makes them highly adaptable in diverse societies, where they often serve as storytellers, artisans, messengers, or community connectors.
+
 ### Physical Description
 Gnomes are small humanoids with compact, agile builds and expressive features. Most stand between three and four feet tall, with light frames designed for quick movement, dexterity, and endurance over brute strength. Their posture and motion often reflect their personality—lively, attentive, and constantly engaged with their surroundings.
 
@@ -15,5 +18,4 @@ Their faces are typically rounded and highly expressive, with bright, alert eyes
 
 Hair among gnomes varies widely in both color and style. Natural shades such as brown, black, blonde, and red are common, but many also exhibit uncommon tones such as silver, white, copper, or even unnatural-looking tints depending on lineage. Hairstyles are often personal and expressive, ranging from simple and practical to elaborate and whimsical. Facial hair is common among adults and is frequently styled with individuality and care.
 
-### Relations
-Gnomes are naturally open, curious, and socially engaged, often forming connections quickly through conversation, shared meals, and storytelling. They tend to approach others with genuine interest, valuing lived experience and personality over status or reputation. This makes them highly adaptable in diverse societies, where they often serve as storytellers, artisans, messengers, or community connectors.
+
