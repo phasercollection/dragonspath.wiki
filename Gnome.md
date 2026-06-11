@@ -25,8 +25,8 @@ Hair among gnomes varies widely in both color and style. Natural shades such as 
 
 # Racial Traits
 
-**Ability Score Modifiers** Dwarves are both strong and tough, but also a bit gruff. They gain +2 Strength, +2 Constitution, and –2 Charisma.
+**Ability Score Modifiers** Gnomes are clever and personable, but lack physical power. They gain +2 Intelligence, +2 Charisma, and –2 Strength.
 
-**Race Type** Dwarves are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
+**Race Type** Gnomes are humanoid creatures. They are small size and thus gain a +1 [size](Bonus-Types) bonus to their AC, but a -1 to all weapon damage rolls due to their size.
 
-**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor. In addition, they ignore the first 5 feet of difficult terrain they cross in a round.
+**Base Speed** Gnomes have a base speed of 20 feet.
