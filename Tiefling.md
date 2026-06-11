@@ -1,3 +1,9 @@
+<img
+  src="https://github.com/user-attachments/assets/3d8b8dec-b8d2-4d4d-b665-bbacff71be1e"
+  alt="Tiefling"
+  width="300"
+  align="right"
+/>
 Tieflings are a diverse and often misunderstood people, defined not by a shared culture or unified history, but by the lingering expression of rare and recessive bloodlines. Their traits emerge unpredictably across generations, sometimes skipping several entirely before appearing again without warning or pattern. Because of this, tieflings are not born into distinct tiefling communities, nor do they typically form societies of their own kind.
 
 Instead, tieflings are found scattered across all peoples and regions, raised within the cultures they are born into rather than any shared heritage of their own. A tiefling child may appear in any family line where distant ancestry or latent influence surfaces, often with no prior indication that such traits would manifest. As a result, tieflings tend to grow up identifying primarily with the culture that surrounds them, rather than with other tieflings.
