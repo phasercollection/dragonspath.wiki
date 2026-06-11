@@ -1,5 +1,5 @@
 <img
-  src="https://github.com/user-attachments/assets/6bb0393a-2c1f-45c7-9c8a-deda58ed7830"
+  src="https://github.com/user-attachments/assets/2d0cc93a-3f59-4101-a754-e565f624b8b5"
   alt="Elf"
   width="300"
   align="right"
