@@ -30,7 +30,7 @@ Beards hold strong cultural importance among many dwarven societies, particularl
 
 **Race Type** Dwarves are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
-**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor. In addition, they ignore the first 10 feet of difficult terrain.
+**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor. In addition, they ignore the first 5 feet of difficult terrain they cross in a round.
 
 **Dwarven Toughness** Dwarves have their hit point maximum increased by 2, and it increases by an additional 2 every time they gain a level. This stacks with the Toughness feat.
 
