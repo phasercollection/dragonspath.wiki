@@ -12,6 +12,9 @@ Even within the communities they are born into, tieflings are frequently treated
 
 Because there is no collective tiefling social structure to define relationships between tieflings as a group, interactions between them are typically incidental rather than culturally structured. When tieflings do encounter one another, the connection is often based on shared experience of prejudice rather than shared tradition.
 
+### Relations
+Tieflings are often perceived through the lens of their visible traits rather than their personal identity, since their distinguishing features tend to set them apart from their surrounding communities. This can lead to a wide spectrum of social responses, ranging from acceptance to suspicion, depending on regional familiarity with tiefling ancestry and local cultural beliefs.
+
 ### Physical Description
 Tieflings do not share a single uniform appearance. Instead, their physical traits vary depending on their specific bloodline or source of infernal influence. 
 
@@ -34,6 +37,3 @@ Some Ashyn tieflings also exhibit a metallic sheen to their skin, most often sub
 Levinite tieflings have yellowed skin tones that range from bright, saturated yellows to softer, muted shades that can appear close to natural humanoid skin. Their horns are typically reduced in scale compared to other tiefling lineages, ranging from small horn nubs to modest, medium-length growths. Even when more developed, Levinite horns tend to remain relatively understated in profile and do not dominate the silhouette of the head. Their shape varies, but they are most often smooth and simple in form rather than heavily ornate or exaggerated. Levinite tieflings also have short tails, both in length and visual prominence. The tail is generally less pronounced than in other lineages. Because of the subtle nature of their horns and the potential for muted skin tones, some Levinite tieflings may appear broadly human at first glance. This is especially true when horns are minimal in size and the tail is concealed, allowing them to blend visually into human populations under casual observation.
 
 A defining trait shared by all Levinite tieflings is that their eyes catch and reflect ambient light more strongly than those of typical humanoids, causing them to stand out clearly in darkness. This effect is subtle in daylight but becomes immediately noticeable at night or in dim environments, making it a reliable indicator of their lineage.
-
-### Relations
-Tieflings are often perceived through the lens of their visible traits rather than their personal identity, since their distinguishing features tend to set them apart from their surrounding communities. This can lead to a wide spectrum of social responses, ranging from acceptance to suspicion, depending on regional familiarity with tiefling ancestry and local cultural beliefs.
