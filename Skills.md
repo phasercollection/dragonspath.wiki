@@ -204,7 +204,7 @@ When you gain proficiency in Profession choose one of the following profession t
 
 ##### **Labor (Strength)** Physical trades relying on endurance, force, and manual labor such as miners, smiths, lumberjacks, farmhands, or sailors.
 
-##### **Education (Intelligence)** Educated professions requiring technical expertise, analysis, or administration such as scribes, engineers, administrators, cartographers, architects, or bureaucrats.
+##### **Educated (Intelligence)** Educated professions requiring technical expertise, analysis, or administration such as scribes, engineers, administrators, cartographers, architects, or bureaucrats.
 
 ##### **Service (Wisdom)** Practical professions centered around care, reliability, discipline, and situational judgment such as bartenders, couriers, midwives, caretakers, or courtesans.
 
