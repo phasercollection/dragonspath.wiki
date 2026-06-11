@@ -34,4 +34,7 @@ Beards hold strong cultural importance among many dwarven societies, particularl
 
 **Dwarven Toughness** Dwarves have their hit point maximum increased by 2, and it increases by an additional 2 every time they gain a level. This stacks with the Toughness feat.
 
-**Treasure Sense** Dwarves have learned to sense the presence of material wealth with dragon-like precision. They can detect precious metals (Silver, Gold, Platinum) and gemstones by sense of smell, generally within 30 feet. If the scent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Dwarves with proficiency in the Nature skill can follow tracks of creatures carrying metals they have previously owned by smell, making a Nature check to find or follow a track. Water, particularly running water, ruins a trail for the dwarf. 
+**Treasure Sense** Dwarves have learned to sense the presence of material wealth with dragon-like precision. They can detect precious metals (Silver, Gold, Platinum) and gemstones by sense of smell, generally within 30 feet. If the scent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. Dwarves with proficiency in the Nature skill can follow tracks of creatures carrying metals they have previously owned by smell, making a Nature check to find or follow a track. Water, particularly running water, ruins a trail for the dwarf.
+
+
+**Languages** Dwarves begin play speaking Common and Dwarven. Dwarves with high Intelligence scores can choose bonus [languages](Languages) from Giant, Gnome, Goblin, Orc, Terran and Undercommon 
