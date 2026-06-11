@@ -1,3 +1,10 @@
+<img
+  src="https://github.com/user-attachments/assets/6554ecc7-310c-40d0-b3ae-23f8ecca23c1"
+  alt="Human"
+  width="300"
+  align="right"
+/>
+
 Humans are the great accelerators of the world. Where other peoples build slowly across centuries, humans surge forward in decades, reshaping kingdoms, faiths, trade routes, and wars with relentless momentum. To many of the elder races, humanity appears chaotic and impatient, forever striving toward something just beyond the horizon. Yet that same restlessness has made humans one of the most influential peoples in the world. Human cities rise in impossible places, human merchants cross dangerous seas for profit and discovery, and human rulers constantly test the boundaries of power, law, and ambition. They are builders of empires, founders of revolutions, and dreamers who rarely accept the world as it is.
 
 At the heart of human culture lies a deep awareness of mortality. Humans live brief lives compared to many of the elder peoples of the world, and this knowledge shapes nearly every aspect of their civilization. They pursue achievement with urgency, often valuing ambition and accomplishment above stability or patience. Even ordinary humans frequently dream of rising beyond the circumstances of their birth. Farmers seek land and legacy for their children, merchants strive to build trade empires, soldiers chase honor on the battlefield, and rulers carve monuments into the landscape to ensure they are remembered long after death. Humanity’s greatest triumphs and greatest catastrophes alike are born from this relentless desire to matter.
