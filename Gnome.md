@@ -18,4 +18,15 @@ Their faces are typically rounded and highly expressive, with bright, alert eyes
 
 Hair among gnomes varies widely in both color and style. Natural shades such as brown, black, blonde, and red are common, but many also exhibit uncommon tones such as silver, white, copper, or even unnatural-looking tints depending on lineage. Hairstyles are often personal and expressive, ranging from simple and practical to elaborate and whimsical. Facial hair is common among adults and is frequently styled with individuality and care.
 
+|        | Height           | Weight            | Lifespan       |
+| ------ | ---------------- | ----------------- | -------------- |
+| Male   | 3 ft - 3 ft 8 in | 26 lbs - 48 lbs | 360 - 575 years |
+| Female | 2 ft 10 in - 3 ft 5 in  | 22 lbs - 44 lbs  | 360 - 575 years |
 
+# Racial Traits
+
+**Ability Score Modifiers** Dwarves are both strong and tough, but also a bit gruff. They gain +2 Strength, +2 Constitution, and –2 Charisma.
+
+**Race Type** Dwarves are humanoid creatures. They are medium size and thus receive no bonuses or penalties due to their size.
+
+**Base Speed** Dwarves have a base speed of 25 feet, but their speed is never modified by armor. In addition, they ignore the first 5 feet of difficult terrain they cross in a round.
