@@ -1,3 +1,9 @@
+<img
+  src="https://github.com/user-attachments/assets/27c1b84f-43b9-4955-bd34-bbe6e207b509"
+  alt="Dwarf"
+  width="300"
+  align="right"
+/>
 Dwarves are a resilient and industrious people known for their enduring communities, unshakable traditions, and mastery of stone, metal, and engineering. While many races build for generations, dwarves build with the expectation that their works will outlive empires. Their settlements are designed not merely to survive the passage of time, but to become part of the world itself.
 
 Most dwarven societies are centered around tightly connected clans and large communal settlements carved into mountains, cliffsides, canyons, or deep subterranean chambers. Dwarves believe the land is something to be understood, shaped, and perfected through labor and craftsmanship. They view mining, smithing, and construction not as acts of destruction, but as acts of collaboration with the bones of the world itself.
