@@ -4,7 +4,6 @@
   width="300"
   align="right"
 />
-
 Elves are among the eldest mortal peoples of the world, carrying traditions and memories that stretch back through countless generations. Deeply connected to the natural world, elves believe that civilization should exist alongside the land rather than dominate it. Unlike many races that reshape forests into cities or mountains into fortresses, elves adapt themselves to their environment, building homes and communities that preserve the natural character of the terrain around them.
 
 Traditional elven societies are often surprisingly small, commonly forming close-knit groups of eight to ten individuals or families. These communities are highly cooperative and deeply personal, with every member expected to contribute to the group’s survival, culture, and knowledge. Elven settlements are rarely sprawling cities hidden deep within untouched wilderness. Instead, they may consist of scattered homes woven into massive trees, stone dwellings built into natural cliffsides, or camps that move with the seasons and surrounding wildlife. Even permanent elven settlements are designed to leave little lasting scar upon the land.
