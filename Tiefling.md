@@ -1,5 +1,5 @@
 <img
-  src="https://github.com/user-attachments/assets/1249d4d1-27f4-4209-80de-494bef55d34f
+  src="https://github.com/user-attachments/assets/5d621edf-273c-4448-a6bc-ec23331dffa2
   alt="Tiefling"
   width="300"
   align="right"
