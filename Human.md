@@ -28,7 +28,7 @@ Humans are medium-sized humanoids that lack natural armor, scales, fur, or other
 
 **Base Speed** Humans have a base speed of 30 feet.
 
-**Skilled** Humans are proficient in two additional skills of their choice.
+**Skilled** Humans are proficient in one additional skill of their choice.
 
 **Determination** Once per long rest, you may reroll any attack roll or saving throw you make. You can use determination after the roll is made, but before the outcome is determined.
 
