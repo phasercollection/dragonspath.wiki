@@ -27,6 +27,6 @@ Hair among gnomes varies widely in both color and style. Natural shades such as 
 
 **Ability Score Modifiers** Gnomes are clever and personable, but lack physical power. They gain +2 Intelligence, +2 Charisma, and –2 Strength.
 
-**Race Type** Gnomes are humanoid creatures. They are small size and thus gain a +1 [size](Bonus-Types) bonus to their AC, but a -1 to all weapon damage rolls due to their size.
+**Race Type** Gnomes are humanoid creatures. They are small size and thus gain a +1 [size](Bonus-Types) bonus to their AC, but a -1 to all damage rolls due to their size.
 
 **Base Speed** Gnomes have a base speed of 20 feet.
