@@ -1,7 +1,7 @@
 <img
   src="https://github.com/user-attachments/assets/20abe20d-9f41-4d48-b3a0-5239892cc5c9"
   alt="Leshari"
-  width="180"
+  width="300"
   align="right"
 />
 Leshari are a fey race of humanoid plant hybrids known for their boundless curiosity, deep connection to the natural world, and childlike fascination with nearly everything they encounter. Unlike many mortal races, Leshari view the world as an endless garden of experiences to explore rather than a place divided by borders, possessions, or social expectations. Their communities thrive in ancient forests, overgrown ruins, vibrant glades, and hidden fey groves where nature and civilization exist in harmonious balance.
