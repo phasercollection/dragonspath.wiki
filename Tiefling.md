@@ -52,4 +52,4 @@ A defining trait shared by all Levinite tieflings is that their eyes catch and r
 
 **Prehensile Tails** Tieflings have long, flexible tails that can be used to carry items. While they cannot wield weapons with their tails, they can use them to retrieve small slot items from their storage as a quick action or to hold them.
 
-**Languages** Tieflins begin play speaking Common and either Abyssal or Infernal. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
+**Languages** Tieflins begin play speaking Common and either Abyssal or Infernal. Humans with high Intelligence scores can choose bonus [languages](Languages) from Abyssal, Chittertongue, Elven, Gnome, Ignan, Infernal, and Undercommon.
