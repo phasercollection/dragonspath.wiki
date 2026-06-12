@@ -28,3 +28,32 @@ CR | Defense Adjustment
 </html>
 
 
+<html><body>
+<!--StartFragment--><html><head></head><body>
+PF1e AC | Your Defense
+-- | --
+10–14 | Same
+15–19 | −1
+20–24 | −3
+25–29 | −5
+30–34 | −7
+35–39 | −9
+40–44 | −11
+
+</body></html><!--EndFragment-->
+</body>
+</html><html><body>
+<!--StartFragment--><html><head></head><body>
+PF1e AC | Your Defense
+-- | --
+10–14 | Same
+15–19 | −1
+20–24 | −3
+25–29 | −5
+30–34 | −7
+35–39 | −9
+40–44 | −11
+
+</body></html><!--EndFragment-->
+</body>
+</html>
