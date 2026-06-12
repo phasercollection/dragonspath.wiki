@@ -28,9 +28,6 @@ Humans often enjoy the company of Kitsune so long as their tricks remain harmles
   align="left"
 />
 
-<img width="1023" height="1537" alt="Kitsune Human" src="" />
-
-
 In their natural form, Kitsune appear as humanoids with distinctly fox-like features including pointed ears atop the head, sharp eyes with slit or almond-shaped pupils, soft fur along portions of the body, and a large fox tail extending from the lower back. Their facial structure retains a subtle vulpine appearance with narrower features, slightly pronounced canine teeth, and expressive ears that often reveal emotion unconsciously. Fur color varies widely and commonly influences the appearance of their shapeshifted forms as well. 
 
 Kitsune possess the ability to physically shapeshift into fully human forms rather than merely creating illusions. These forms closely resemble what the Kitsune would look like as a human while still subtly reflecting traits of their natural appearance through facial structure, eye shape, hair color, or small behavioral quirks. Because the transformation is entirely physical, even close inspection may fail to reveal a Kitsune’s true nature unless they choose to expose it.
