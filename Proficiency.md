@@ -29,4 +29,5 @@ For example, the warrior class has:
 | 17th      | +9       | +6           | +4      |
 | 18th      | +9       | +6           | +5      |
 | 19th      | +10      | +7           | +5      |
-| 20th      | +10      | +7           | +5      |
+| 20th      | +10      | +7           | +5      
+
