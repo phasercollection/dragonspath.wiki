@@ -44,7 +44,7 @@ A defining trait shared by all Levinite tieflings is that their eyes catch and r
 
 **Ability Score Modifiers** Tieflings are quick in body and mind, but are inherently strange and unnerving. They gain +2 Dexterity, +2 Intelligence, and –2 Charisma.
 
-**Race Type** Tieflings are Outsiders(Native) creatures. They are medium size and thus receive no bonuses or penalties due to their size.
+**Race Type** Tieflings are Outsider(Native) creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
 **Base Speed** Humans have a base speed of 30 feet.
 
