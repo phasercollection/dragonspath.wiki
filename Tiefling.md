@@ -39,3 +39,17 @@ Some Ashyn tieflings also exhibit a metallic sheen to their skin, most often sub
 Levinite tieflings have yellowed skin tones that range from bright, saturated yellows to softer, muted shades that can appear close to natural humanoid skin. Their horns are typically reduced in scale compared to other tiefling lineages, ranging from small horn nubs to modest, medium-length growths. Even when more developed, Levinite horns tend to remain relatively understated in profile and do not dominate the silhouette of the head. Their shape varies, but they are most often smooth and simple in form rather than heavily ornate or exaggerated. Levinite tieflings also have short tails, both in length and visual prominence. The tail is generally less pronounced than in other lineages. Because of the subtle nature of their horns and the potential for muted skin tones, some Levinite tieflings may appear broadly human at first glance. This is especially true when horns are minimal in size and the tail is concealed, allowing them to blend visually into human populations under casual observation.
 
 A defining trait shared by all Levinite tieflings is that their eyes catch and reflect ambient light more strongly than those of typical humanoids, causing them to stand out clearly in darkness. This effect is subtle in daylight but becomes immediately noticeable at night or in dim environments, making it a reliable indicator of their lineage.
+
+# Racial Traits
+
+**Ability Score Modifiers** Tieflings are quick in body and mind, but are inherently strange and unnerving. They gain +2 Dexterity, +2 Intelligence, and –2 Charisma.
+
+**Race Type** Tieflings are Outsiders(Native) creatures. They are medium size and thus receive no bonuses or penalties due to their size.
+
+**Base Speed** Humans have a base speed of 30 feet.
+
+**Skilled** Humans are proficient in one additional skill of their choice.
+
+**Determination** Once per long rest, you may reroll any attack roll or saving throw you make. You can use determination after the roll is made, but before the outcome is determined.
+
+**Languages** Humans begin play speaking Common. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
