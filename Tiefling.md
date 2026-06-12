@@ -46,10 +46,10 @@ A defining trait shared by all Levinite tieflings is that their eyes catch and r
 
 **Race Type** Tieflings are Outsider(Native) creatures. They are medium size and thus receive no bonuses or penalties due to their size.
 
-**Base Speed** Humans have a base speed of 30 feet.
+**Base Speed** Tieflings have a base speed of 30 feet.
 
-**Skilled** Humans are proficient in one additional skill of their choice.
+**Devil Sight** Tieflings do not have disadvantage on perception checks in low light. Creatures within 30 ft do not gain the concealed condition against tieflings in darkness.
 
-**Determination** Once per long rest, you may reroll any attack roll or saving throw you make. You can use determination after the roll is made, but before the outcome is determined.
+**Prehensile Tails** Tieflings have long, flexible tails that can be used to carry items. While they cannot wield weapons with their tails, they can use them to retrieve small slot items from their storage as a quick action or to hold them.
 
-**Languages** Humans begin play speaking Common. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
+**Languages** Tieflins begin play speaking Common and either Abyssal or Infernal. Humans with high Intelligence scores can choose bonus [languages](Languages) from any civilized language
