@@ -8,10 +8,12 @@ Dragon's Path offers a multitude of options for character creation, allowing you
 
 **Pick Skills:** Determine the number of proficient skills possessed by your character, based on his class and Intelligence modifier (and any other bonuses). If the chosen skill is a class skill for your class, you may add the average proficiency modifier to that skill in addition to your ability score and miscellaneous bonuses. If that skill is not a class skill, then you instead add the low proficiency modifier.
 
-**Select Spells:** If you are playing a class that has spellcasting, then your class will have a table showing how many spells your character knows at level 1. Choose your cantrips and leveled spells from your classes spell list.
+**Select Spells:** If your class grants spellcasting abilities, determine how many spells and cantrips your character knows or can prepare at 1st level according to your class features. Choose your spells from your class's spell list, keeping in mind how they complement your preferred style of play.
 
 **Select Feats:** Pick one feat for your character to have at level 1, plus any additional feats they may get from their Race or Class. You must make sure that your character meets the prerequisites listed on the feat before choosing.
 
 **Buy Equipment:** Each new character begins the game with an amount of gold, based on his class, that can be spent on a wide range of equipment and gear. This gear, including a character’s weapon and armor, helps your character survive while adventuring.
 
-**Finishing Details:** 
+**Finishing Details:** With the major decisions made, the final step is to calculate the remaining statistics and secondary traits that are derived from your character's abilities, race, class, and equipment. These finishing touches complete your character sheet, ensuring all values are recorded and your character is ready to begin their journey.
+
+##### Hit points
