@@ -2,7 +2,7 @@ _They are the guardians of the frontlines, defending their comrades with unwaver
 
 _But it is not brute strength alone that defines a warrior. They possess an acute understanding of battlefield strategy, anticipating their opponents' moves and seizing opportunities with lightning-fast reflexes. They excel in a variety of combat styles, from elegant swordplay to brutal axe swings, adapting their tactics to exploit weaknesses and maximize their effectiveness._
 
-**Hit Dice** 1d10
+**Hit Dice** 2d10
 
 **Proficient Skills** 3 + Intelligence Modifier
 
