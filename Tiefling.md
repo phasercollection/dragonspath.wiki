@@ -48,6 +48,8 @@ A defining trait shared by all Levinite tieflings is that their eyes catch and r
 
 **Devil Sight** Tieflings do not have disadvantage on perception checks in low light. Creatures within 30 ft do not gain the concealed condition against tieflings in darkness.
 
+**Elven Magic** Elves can cast [[Dissonant Whispers]] once per day as a spell-like ability. In addition, they can cast [[Idyllic Sleep]] and [[Know Direction]] as spell like abilities at will. Wisdom is their spellcasting modifier for these spell-like abilities.
+
 **Prehensile Tails** Tieflings have long, flexible tails that can be used to carry items. While they cannot wield weapons with their tails, they can use them to retrieve small slot items from their storage as a quick action or to hold them.
 
 **Languages** Tieflins begin play speaking Common and either Abyssal or Infernal. Humans with high Intelligence scores can choose bonus [languages](Languages) from Abyssal, Chittertongue, Elven, Gnome, Ignan, Infernal, and Undercommon.
