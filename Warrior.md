@@ -8,7 +8,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 
 **High Proficiencies** Fortitude Saves, Brace Saves, Martial Attack Bonus
 
-**Standard Proficiencies** Reflex Saves, Influence Saves, Class Skills
+**Standard Proficiencies** Reflex Saves, Influence Saves, Armor, Class Skills
 
 **Low Proficiencies** Will Saves, Spellcasting Attack Bonus, Non-Class Skills
 
