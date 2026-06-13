@@ -56,7 +56,7 @@
 - [[Monk]]
 - [[Vigilante]]
 - [[Magus]]
-- [[Alchemist]]
+- [[Templar]]
 - [[Muse]]
 - [[Sage]]
 - [[Oracle]]
@@ -68,7 +68,7 @@
 - Dragoon
 - Gambler
 - Warden
-- Templar
+- Alchemist
 - Ranger
 - Necromancer
 - Warlock
