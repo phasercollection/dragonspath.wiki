@@ -4,7 +4,7 @@ Dragon's Path offers a multitude of options for character creation, allowing you
 
 **Pick Your Race:** Next, pick your character's race, noting any modifiers to your ability scores and any other traits. Each race lists the languages your character automatically knows, as well as a number of bonus languages that you can learn if you have high intelligence. A character knows a number of additional bonus languages equal to his or her Intelligence modifier.
 
-**Pick Your Class:** A character's class represents their adventuring specialty and grants him new powers and abilities as he levels. Class broadly describes a character’s vocation, what special talents he or she possesses, and the tactics he or she is most likely to employ when exploring a dungeon, fighting monsters, or engaging in a tense negotiation.
+**Pick Your Class:** A character's class represents their adventuring specialty and grants him new powers and abilities as he levels. Class broadly describes a character’s vocation, what special talents he or she possesses, and the tactics he or she is most likely to employ when exploring a dungeon, fighting monsters, or engaging in a tense negotiation. Your class determines your level 1 abilities as well as your Martial Attack Bonus, Spell Attack Bonus, Saving Throws, Proficiencies and more. 
 
 **Pick Skills:** Determine the number of proficient skills possessed by your character, based on his class and Intelligence modifier (and any other bonuses). If the chosen skill is a class skill for your class, you may add the average proficiency modifier to that skill in addition to your ability score and miscellaneous bonuses. If that skill is not a class skill, then you instead add the low proficiency modifier.
 
@@ -16,4 +16,8 @@ Dragon's Path offers a multitude of options for character creation, allowing you
 
 **Finishing Details:** With the major decisions made, the final step is to calculate the remaining statistics and secondary traits that are derived from your character's abilities, race, class, and equipment. These finishing touches complete your character sheet, ensuring all values are recorded and your character is ready to begin their journey.
 
-##### Hit points
+_Hit Points:_ Unlike later levels, at first level you do not roll for your hit points, instead taking the maximum possible roll on your classes hit dice and adding your constitution modifier.
+
+_Initiative:_ Generally your initiative is equal to your dexterity modifier, though some feats are abilities can add bonuses to it.
+
+_Armor Class:_ 
