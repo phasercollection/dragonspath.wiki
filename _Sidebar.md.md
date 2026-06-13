@@ -65,6 +65,7 @@
 ### Future Classes
 - Knight
 - Barbarian
+- Dragoon
 - Gambler
 - Warden
 - Templar
