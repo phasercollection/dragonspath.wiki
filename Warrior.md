@@ -12,7 +12,7 @@ _But it is not brute strength alone that defines a warrior. They possess an acut
 
 **Low Proficiencies** Will Saves, Spellcasting Attack Bonus, Non-Class Skills
 
-**Class Skills** The Warrior's class skills are Athletics (Str), Crafting (Int), Diplomacy (Cha), Engineering (Int), Insight (Wis), Intimidation (Cha), Might (Str), Profession (Int), Ride (Dex), Tactics (Int) and Urban (Int).
+**Class Skills** The Warrior's class skills are Athletics (Str), Crafting (Int), Diplomacy (Cha), Engineering (Int), Insight (Wis), Intimidation (Cha), Might (Str), Profession (___), Tactics (Int) and Urban (Int).
   
 #### Class Table: Warrior
 
