@@ -10,7 +10,7 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 **Low Proficiencies** Influence Saves, Spellcasting Attack Bonus, Non-Class Skills
 
-**Class Skills** The Monk class skills are Acrobatics (Dex), Athletics (Str), Crafting (Int), Diplomacy (Cha), Insight (Wis), Knowledge (Int), Linguistics (Int), Medicine (Wis), Nature (Wis), Performance \[Visual] (Dex), Religion (Wis), Stealth (Dex), Tactics (Int), and Use Magic Device (Cha)
+**Class Skills** The Monk class skills are Acrobatics (Dex), Athletics (Str), Diplomacy (Cha), Insight (Wis), Knowledge (Int), Linguistics (Int), Medicine (Wis), Nature (Wis), Stealth (Dex), and Tactics (Int)
 
 #### Class Table: Monk
 
