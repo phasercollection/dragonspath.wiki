@@ -16,21 +16,21 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 
 | **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Movement Speed | **Class Features**                     |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
-| 1st       | +2      | +0      |       0       |        0         |       -        | Unarmored Defense, Ki Pool             |
-| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     | Focused Movement                       |
-| 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Subclass Choice                        |
-| 4th       | +3      | +1      |       1       |        2         |     +10 ft     | Parry Blows                            |
-| 5th       | +3      | +1      |       2       |        2         |     +20 ft     | Multiattack                            |
-| 6th       | +3      | +2      |       2       |        2         |     +20 ft     | Subclass Feature                       |
-| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Perfect Health, Additional Ki Power    |
-| 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Evasion                                |
-| 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Subclass Feature                       |
-| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd), Improved Flow                      |
-| 11th      | +6      | +3      |       5       |        3         |     +40 ft     | Ki Strike                  |
-| 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature                       |
-| 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power                    |
+| 1st       | +2      | +0      |       0       |        0         |       -        | Unarmored Defense, Ki Pool     |
+| 2nd       | +2      | +1      |       1       |        1         |     +10 ft     | Focused Movement       |
+| 3rd       | +2      | +1      |       1       |        1         |     +10 ft     | Subclass Choice        |
+| 4th       | +3      | +1      |       1       |        2         |     +10 ft     | Flurry of Blows  |
+| 5th       | +3      | +1      |       2       |        2         |     +20 ft     | Multiattack      |
+| 6th       | +3      | +2      |       2       |        2         |     +20 ft     | Subclass Feature     |
+| 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Additional Ki Power  |
+| 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Evasion         |
+| 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Subclass Feature      |
+| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd), Improved Flow  |
+| 11th      | +6      | +3      |       5       |        3         |     +40 ft     | Ki Strike    |
+| 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature    |
+| 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power   |
 | 14th      | +7      | +4      |       6       |        4         |     +40 ft     |                          |
-| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd)                      |
+| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd)     |
 | 16th      | +8      | +4      |       7       |        5         |     +50 ft     |                    |
 | 17th      | +9      | +4      |       8       |        5         |     +50 ft     |               |
 | 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature                       |
@@ -51,6 +51,7 @@ At 1st level, a monk gains a pool of ki points, supernatural energy he can use t
 - **Iron Fist** A monk with this ki power has their unarmed attacks deal 1d6 damage and the monk can choose to make them lethal. At level 8, this damage scales to 1d8 and their unarmed strikes are considered magical weapons. At level 12, this damage scales to 1d10 and the monk's unarmed strikes are considered cold iron and silver for the purposes of vulnerabilities. At level 16, the damage scales to 1d12 and the monk's unarmed strikes are considered adamantium for the purposes of damage vulnerabilities.
 - **Flow Awareness** A monk with this ki power has a +2 insight bonus to their initiative.  
 - **Step of the Wind** (◆) By spending a ki point the monk can disappear in a gust of wind, teleporting up to 30 feet to an unoccupied space that they can see. 
+- **Parry Blows** (◈⮌) A monk with this ki power can deflect incoming attacks. He must have at least one free hand to use this ability. Once per round when he would normally be hit with a weapon attack, he can spend a ki point to reduce the damage he takes from the attack by 1d10 + his Wisdom modifier + his monk level. If the damage from the attack is reduced to 0 it is treated as a miss and no additional effects that would occur as a result of a hit will trigger.
 - **Ki Metabolism** A monk with this ability uses his ki to control his metabolism. As long as he has at least 1 point remaining in his ki pool, the monk needs to eat and drink only 1/4 as often as normal, needs only 2 hours of sleep each night, and can hold his breath for up to 1 hour per point of Constitution Modifier. As a swift action, he can spend 1 ki point to enter a state of suspended animation, falling unconscious and appearing dead to all senses. At the time he enters this state, he indicates a preset period of time or a triggering condition, after which he awakens. The time spent in this state cannot exceed the amount of time he can hold his breath.
 - **Empty Body** (◈) A monk with this ki power gains the ability to assume an ethereal state for 1 minute by spending 4 ki points. An ethereal creature is invisible, insubstantial, and capable of moving through solid objects including creatures. Force effects and abjurations affect an ethereal creature normally. Treat other ethereal creatures and ethereal objects as if they were material. This ability affects only the monk and cannot be used to make other creatures ethereal. If the monk is in a solid object when the ability ends, he is shunted off to the nearest open space and takes 1d6 points of damage per 5 feet that he travels.
 - **Wholeness of Spirit** (◆) By spending 2 ki points, the monk immediately ends one of the following conditions affecting himself: frightened, shaken, slowed, or stunned.
@@ -76,11 +77,8 @@ Available subclasses include:
 
 [Flowing Soul](Flowing-Soul-Subclass) Channels astral projections of their spirit to fight alongside them, creating a fluid, multi-position presence on the battlefield.
 
-### **Parry Blows** (◈⮌) 
-At 4th level, a monk can deflect incoming attacks. He must have at least one free hand to use this ability. Once per round when he would normally be hit with a weapon attack, he can spend a ki point to reduce the damage he takes from the attack by 1d10 + his Wisdom modifier + his monk level. If the damage from the attack is reduced to 0 it is treated as a miss and no additional effects that would occur as a result of a hit will trigger.
-
-### **Perfect Health** 
-By 7th level, the monk's mastery of their body grants them immunity to disease. 
+### **Flurry of Blows** (◇) 
+At 4th level, by spending 1 point from his _ki_ pool, the monk can attack an additional time during an attack action. This stacks with the attack from the attack action. This ability can only be used once per turn.
 
 ### **Evasion** 
 A monk can react quickly and dodge many harmful effects. At 8th level, if a monk makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is unarmored and not carrying a medium or heavy load. 
