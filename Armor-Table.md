@@ -13,14 +13,14 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | Armor               | Cost  | AC Bonus | Max Dex | Speed | ACP | Spell Failure | Tags |
 | ------------------- | ----- | :------: | :-----: | :---: | :-: | :-----------: | -------- |
 | Leather         | 5 gp  |    +1    |    7    |   -   |  -  |      5%       | Animal   |
-| Leaf Tunic      | 40 gp |    +2    |    5    |   -   |  -  |      5%       | Natural  |
+| Leaf Tunic      | 40 gp |    +2    |    5    |   -   |  -  |      5%       | Plant  |
 | Studded Leather | 10 gp |    +2    |    6    |   -   |  -  |      10%      | Metal    |
 | Hide            | 20 gp |    +3    |    5    |   -   | -1  |      15%      | Animal   |
 ### Medium Armor 
 
 | Armor     | Cost  | AC Bonus | Max Dex | Speed | ACP | Spell Failure | Property |
 | --------- | ----- | :------: | :-----: | :---: | :-: | :-----------: | -------- |
-| Wooden    | 40 gp |    +4    |    3    |   -   | -2  |      20%      | Natural  |
+| Wooden    | 40 gp |    +4    |    3    |   -   | -2  |      20%      | Plant  |
 | Chainmail | 50 gp |    +4    |    4    |   -   | -2  |      20%      | Metal    |
 | Scalemail | 70 gp |    +5    |    3    |   -   | -3  |      25%      | Animal   |
 ### Heavy Armor
@@ -28,8 +28,8 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | Armor          | Cost   | AC Bonus | Max Dex | Speed | ACP | Spell Failure | Tags                                |
 | -------------- | ------ | :------: | :-----: | :---: | :-: | :-----------: | --------------------------------------- |
 | Half Plate     | 200 gp |    +5    |    3    |   -   | -3  |      35%      | Metal, Slashing Resistance              |
-| Full Plate     | 250 gp |    +6    |    2    |   -   | -3  |      35%      | Metal, Slashing Resistance              |
-| Bone Plate     | 400 gp |    +6    |    2    |   -   | -3  |      40%      | Animal, Slashing Resistance             |
+| Bone Plate     | 200 gp |    +6    |    2    |   -   | -3  |      35%      | Animal, Slashing Resistance             |
+| Full Plate     | 250 gp |    +7    |    1    |   -   | -3  |      35%      | Metal, Slashing Resistance              |
 | Fortress Armor | 450 gp |    +8    |    0    | -5 ft | -4  |      40%      | Metal, Slashing Resistance, Piercing Resistance |
 ### Shields
 
