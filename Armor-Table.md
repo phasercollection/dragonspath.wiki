@@ -13,7 +13,7 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | Armor               | Cost  | AC Bonus | Max Dex | Speed | ACP | Spell Failure | Tags |
 | ------------------- | ----- | :------: | :-----: | :---: | :-: | :-----------: | -------- |
 | Leather         | 5 gp  |    +1    |    7    |   -   |  -  |      5%       | Animal   |
-| Leaf Tunic      | 40 gp |    +1    |    7    |   -   |  -  |      5%       | Natural  |
+| Leaf Tunic      | 40 gp |    +2    |    5    |   -   |  -  |      5%       | Natural  |
 | Studded Leather | 10 gp |    +2    |    6    |   -   |  -  |      10%      | Metal    |
 | Hide            | 20 gp |    +3    |    5    |   -   | -1  |      15%      | Animal   |
 ### Medium Armor 
@@ -30,7 +30,7 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | Half Plate     | 200 gp |    +5    |    3    |   -   | -3  |      35%      | Metal, Slashing Resistance              |
 | Full Plate     | 250 gp |    +6    |    2    |   -   | -3  |      35%      | Metal, Slashing Resistance              |
 | Bone Plate     | 400 gp |    +6    |    2    |   -   | -3  |      40%      | Animal, Slashing Resistance             |
-| Fortress Armor | 450 gp |    +8    |    0    | -5 ft | -4  |      40%      | Metal, Slashing and Piercing Resistance |
+| Fortress Armor | 450 gp |    +8    |    0    | -5 ft | -4  |      40%      | Metal, Slashing Resistance, Piercing Resistance |
 ### Shields
 
 | Shield       | Cost  | AC Bonus |  Max Dex   | Speed  | Spell Failure | Tags |
