@@ -29,12 +29,12 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 11th      | +6      | +3      |       5       |        3         |     +40 ft     | Ki Strike    |
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature    |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power   |
-| 14th      | +7      | +4      |       6       |        4         |     +40 ft     |                          |
-| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd)     |
-| 16th      | +8      | +4      |       7       |        5         |     +50 ft     |                    |
+| 14th      | +7      | +4      |       6       |        4         |     +40 ft     |  Perfect Health     |
+| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Timeless Body  |
+| 16th      | +8      | +4      |       7       |        5         |     +50 ft     |      |
 | 17th      | +9      | +4      |       8       |        5         |     +50 ft     |               |
-| 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature                       |
-| 19th      | +10     | +5      |       9       |        5         |     +60 ft     | Additional Ki Power                    |
+| 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature           |
+| 19th      | +10     | +5      |       9       |        5         |     +60 ft     | Additional Ki Power       |
 | 20th      | +10     | +5      |      10       |        6         |     +60 ft     |                              |
  
 ## Class Features
@@ -84,8 +84,20 @@ At 4th level, by spending 1 point from his _ki_ pool, the monk can attack an add
 A monk can react quickly and dodge many harmful effects. At 8th level, if a monk makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is unarmored and not carrying a medium or heavy load. 
 
 ### **Improved Flow**
-At 10th level, the monk's movements become effortless and precise. Whenever the monk rolls initiative and has no ki points remaining, he regains 1 ki point.
+At 10th level, whenever the monk rolls initiative and has no ki points remaining, he regains 1 ki point.
 
 ### **Ki Strike** 
 At 11th level, the monk's attacks can carry bursts of internal energy. Once per turn when the monk hits with an unarmed strike or monastic weapon, he may spend 1 ki point to deal additional force damage equal to his Wisdom modifier + half his monk level.
 
+### **Perfect Health**
+At 14th level, the monk gains high proficiency in fortitude saves and brace saves and standard proficiency in influence saves. Additionally, the monk becomes immune to all magical and nonmagical diseases.
+
+### **Timeless Body**
+At 15th level, the monk's mastery of ki slows the passage of time upon his body. The monk no longer suffers penalties from aging and cannot be magically aged against his will.
+
+### **Disrupting Palm**
+At 16th level, the monk learns to disturb the life force of others.
+
+When using this action the monk may spend 3 ki points to mark that creature for 1 minute. As a quick action while the mark persists, he may force the creature to make a Fortitude save. 
+
+On a failure, the creature takes 10d10 force damage and is stunned until the end of its next turn. On a success, it takes half damage and is not stunned. A creature may only be affected by one mark at a time.
