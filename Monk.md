@@ -25,17 +25,17 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Additional Ki Power  |
 | 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Evasion         |
 | 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Subclass Feature      |
-| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd), Improved Flow  |
+| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd), Tongue of the Sun and Moon  |
 | 11th      | +6      | +3      |       5       |        3         |     +40 ft     | Ki Strike    |
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature    |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power   |
 | 14th      | +7      | +4      |       6       |        4         |     +40 ft     |  Perfect Health     |
-| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Tongue of the Sun and Moon  |
+| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Improved Flow  |
 | 16th      | +8      | +4      |       7       |        5         |     +50 ft     | Improved Evasion |
 | 17th      | +9      | +4      |       8       |        5         |     +50 ft     | Quivering Palm |
 | 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature           |
 | 19th      | +10     | +5      |       9       |        5         |     +60 ft     | Additional Ki Power       |
-| 20th      | +10     | +5      |      10       |        6         |     +60 ft     |     |
+| 20th      | +10     | +5      |      10       |        6         |     +60 ft     | Timeless Perfection    |
  
 ## Class Features
 
@@ -83,8 +83,8 @@ At 4th level, by spending 1 point from his _ki_ pool, the monk can attack an add
 ### **Evasion** 
 A monk can react quickly and dodge many harmful effects. At 8th level, if a monk makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is unarmored and not carrying a medium or heavy load. 
 
-### **Improved Flow**
-At 10th level, whenever the monk rolls initiative and has no ki points remaining, he regains 1 ki point.
+### **Tongue of the Sun and Moon**
+At 10th level, a monk can understand and speak with any creature that has a language, as if they shared a language.
 
 ### **Ki Strike** 
 At 11th level, the monk's attacks can carry bursts of internal energy. Once per turn when the monk hits with an unarmed strike or monastic weapon, he may spend 1 ki point to deal additional force damage equal to his Wisdom modifier + half his monk level.
@@ -92,15 +92,11 @@ At 11th level, the monk's attacks can carry bursts of internal energy. Once per 
 ### **Perfect Health**
 At 14th level, the monk gains high proficiency in fortitude saves and brace saves and standard proficiency in influence saves. Additionally, the monk becomes immune to all magical and nonmagical diseases.
 
-### **Tongue of the Sun and Moon**
-At 15th level, a monk can understand and speak with any creature that has a language, as if they shared a language.
+### **Improved Flow**
+At 15th level, whenever the monk rolls initiative and has no ki points remaining, he regains 1 ki point.
 
 ### **Improved Evasion**
 At 18th level, a monk’s evasion ability improves. He still takes no damage on successful Reflex saving throws against attacks, but henceforth he takes only half damage on failed saves. A helpless monk does not gain the benefit of improved evasion.
 
-### **Quivering Palm**
-At 17th level, the monk learns to disturb the life force of others.
-
-When using this action the monk may spend 3 ki points to mark that creature for 1 minute. As a quick action while the mark persists, he may force the creature to make a Fortitude save. 
-
-On a failure, the creature takes 10d10 sonic damage and is stunned until the end of its next turn. On a success, it takes half damage and is not stunned. A creature may only be affected by one mark at a time.
+### **Quivering Palm** (◆)
+At 17th level, the monk learns to disturb the life force of others. When using this action the monk may spend 3 ki points to mark a creature within 5 feet for 1 minute. As a quick action while the mark persists, he may force the creature to make a Fortitude save. On a failure, the creature takes 10d10 sonic damage and is stunned until the end of its next turn. On a success, it takes half damage and is not stunned. A creature may only be affected by one mark at a time.
