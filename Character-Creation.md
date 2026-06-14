@@ -16,8 +16,9 @@ Dragon's Path offers a multitude of options for character creation, allowing you
 
 **Finishing Details:** With the major decisions made, the final step is to calculate the remaining statistics and secondary traits that are derived from your character's abilities, race, class, and equipment. These finishing touches complete your character sheet, ensuring all values are recorded and your character is ready to begin their journey.
 
-_Hit Points:_ Unlike later levels, at first level you do not roll for your hit points, instead taking the maximum possible roll on your classes hit dice and adding your constitution modifier.
+_Hit Points:_ Unlike later levels, at first level you do not roll for your hit points, instead taking the maximum possible roll on your class's hit dice and adding your constitution modifier.
 
 _Initiative:_ Generally your initiative is equal to your dexterity modifier, though some feats are abilities can add bonuses to it.
 
-_Armor Class:_ 
+_Armor Class:_ A character's armor class total follows the following formula.
+> 10 + Proficiency Bonus + Armor Bonus + Ability Modifier (Capped by Armor) + Natural Armor Bonus + Miscellaneous Modifiers
