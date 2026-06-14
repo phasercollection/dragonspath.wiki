@@ -1,6 +1,6 @@
 _Through their rigorous training and unwavering dedication, monks unlock the extraordinary potential that lies within every individual. They are masters of martial arts, seamlessly blending graceful movements with deadly strikes. Their bodies are honed to perfection, their minds attuned to the harmony of the universe._
 
-**Hit Dice** 1d8
+**Hit Dice** 2d10
 
 **Proficient Skills** 3 + Intelligence Modifier
 
