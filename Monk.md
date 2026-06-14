@@ -42,9 +42,9 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 **Equipment Proficiencies** The monk is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
 
 ### **Unarmored Defense** 
-A monk that is wearing no armor may add his Wisdom modifier, instead of his Dexterity modifier, to his Armor Class. Any condition that would cause him to lose his Dexterity modifier to his Armor Class instead causes him to lose his Wisdom modifier to his Armor Class. Armor check penalties apply to skills as normal when using this ability.
+A monk who is wearing no armor adds his Wisdom modifier to his Armor Class in addition to his Dexterity modifier. Any condition that would cause him to lose his Dexterity modifier to his Armor Class causes him to lose both his Dexterity and Wisdom modifiers to his Armor Class.
 
-In addition, a monk gains a +1 armor bonus to AC 1st level. This bonus increases by 1 at 5th level and every five levels thereafter, up to a maximum of +5 at 20th level. These bonuses to AC apply even against touch attacks or when the monk is flat-footed.
+In addition, a monk gains a +1 armor bonus to AC at 1st level. This bonus increases by 1 at 4th level and every three levels thereafter (7th, 10th, 13th, 16th, and 19th level), to a maximum of +7 at 19th level and higher.
 
 ### **Ki Pool** 
 At 1st level, a monk gains a pool of ki points, supernatural energy he can use to accomplish amazing feats. The number of points in a monk’s ki pool is equal to 1/2 his monk level + his Wisdom modifier. Additionally the monk gains two Ki Powers chosen from the following list. Unless otherwise noted, a monk cannot select an individual power more than once. 
