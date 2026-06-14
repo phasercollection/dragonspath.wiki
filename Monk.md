@@ -30,8 +30,8 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature    |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power   |
 | 14th      | +7      | +4      |       6       |        4         |     +40 ft     |  Perfect Health     |
-| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Timeless Body  |
-| 16th      | +8      | +4      |       7       |        5         |     +50 ft     |      |
+| 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Tongue of the Sun and Moon  |
+| 16th      | +8      | +4      |       7       |        5         |     +50 ft     | Quivering Palm   |
 | 17th      | +9      | +4      |       8       |        5         |     +50 ft     |               |
 | 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature           |
 | 19th      | +10     | +5      |       9       |        5         |     +60 ft     | Additional Ki Power       |
@@ -92,12 +92,12 @@ At 11th level, the monk's attacks can carry bursts of internal energy. Once per 
 ### **Perfect Health**
 At 14th level, the monk gains high proficiency in fortitude saves and brace saves and standard proficiency in influence saves. Additionally, the monk becomes immune to all magical and nonmagical diseases.
 
-### **Timeless Body**
-At 15th level, the monk's mastery of ki slows the passage of time upon his body. The monk no longer suffers penalties from aging and cannot be magically aged against his will.
+### **Tongue of the Sun and Moon**
+At 15th level, a monk can understand and speak with any creature that has a language, as if they shared a language.
 
-### **Disrupting Palm**
+### **Quivering Palm**
 At 16th level, the monk learns to disturb the life force of others.
 
 When using this action the monk may spend 3 ki points to mark that creature for 1 minute. As a quick action while the mark persists, he may force the creature to make a Fortitude save. 
 
-On a failure, the creature takes 10d10 force damage and is stunned until the end of its next turn. On a success, it takes half damage and is not stunned. A creature may only be affected by one mark at a time.
+On a failure, the creature takes 10d10 sonic damage and is stunned until the end of its next turn. On a success, it takes half damage and is not stunned. A creature may only be affected by one mark at a time.
