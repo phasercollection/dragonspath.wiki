@@ -31,11 +31,11 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power   |
 | 14th      | +7      | +4      |       6       |        4         |     +40 ft     |  Perfect Health     |
 | 15th      | +8      | +4      |       7       |        4         |     +50 ft     | Multiattack (3rd), Tongue of the Sun and Moon  |
-| 16th      | +8      | +4      |       7       |        5         |     +50 ft     | Quivering Palm   |
-| 17th      | +9      | +4      |       8       |        5         |     +50 ft     |               |
+| 16th      | +8      | +4      |       7       |        5         |     +50 ft     | Improved Evasion |
+| 17th      | +9      | +4      |       8       |        5         |     +50 ft     | Quivering Palm |
 | 18th      | +9      | +5      |       8       |        5         |     +50 ft     | Subclass Feature           |
 | 19th      | +10     | +5      |       9       |        5         |     +60 ft     | Additional Ki Power       |
-| 20th      | +10     | +5      |      10       |        6         |     +60 ft     |                              |
+| 20th      | +10     | +5      |      10       |        6         |     +60 ft     |     |
  
 ## Class Features
 
@@ -95,8 +95,11 @@ At 14th level, the monk gains high proficiency in fortitude saves and brace save
 ### **Tongue of the Sun and Moon**
 At 15th level, a monk can understand and speak with any creature that has a language, as if they shared a language.
 
+### **Improved Evasion**
+At 18th level, a monk’s evasion ability improves. He still takes no damage on successful Reflex saving throws against attacks, but henceforth he takes only half damage on failed saves. A helpless monk does not gain the benefit of improved evasion.
+
 ### **Quivering Palm**
-At 16th level, the monk learns to disturb the life force of others.
+At 17th level, the monk learns to disturb the life force of others.
 
 When using this action the monk may spend 3 ki points to mark that creature for 1 minute. As a quick action while the mark persists, he may force the creature to make a Fortitude save. 
 
