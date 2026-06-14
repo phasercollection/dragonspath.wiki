@@ -14,7 +14,7 @@ For most, armor is the simplest way to protect oneself in a world of rampant thr
 | ------------------- | ----- | :------: | :-----: | :---: | :-: | :-----------: | -------- |
 | Leather         | 5 gp  |    +1    |    7    |   -   |  -  |      5%       | Animal   |
 | Leaf Tunic      | 40 gp |    +2    |    5    |   -   |  -  |      5%       | Plant  |
-| Studded Leather | 10 gp |    +2    |    6    |   -   |  -  |      10%      | Metal    |
+| Ringmail | 10 gp |    +2    |    6    |   -   |  -  |      10%      | Metal    |
 | Hide            | 20 gp |    +3    |    5    |   -   | -1  |      15%      | Animal   |
 ### Medium Armor 
 
