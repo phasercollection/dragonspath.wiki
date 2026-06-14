@@ -25,8 +25,8 @@ _Through their rigorous training and unwavering dedication, monks unlock the ext
 | 7th       | +4      | +2      |       3       |        2         |     +20 ft     | Perfect Health, Additional Ki Power    |
 | 8th       | +4      | +2      |       3       |        3         |     +30 ft     | Evasion                                |
 | 9th       | +5      | +2      |       4       |        3         |     +30 ft     | Subclass Feature                       |
-| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd)                      |
-| 11th      | +6      | +3      |       5       |        3         |     +40 ft     |                     |
+| 10th      | +5      | +3      |       4       |        3         |     +30 ft     | Multiattack (2nd), Improved Flow                      |
+| 11th      | +6      | +3      |       5       |        3         |     +40 ft     | Ki Strike                  |
 | 12th      | +6      | +3      |       5       |        4         |     +40 ft     | Subclass Feature                       |
 | 13th      | +7      | +3      |       6       |        4         |     +40 ft     | Additional Ki Power                    |
 | 14th      | +7      | +4      |       6       |        4         |     +40 ft     |                          |
@@ -85,3 +85,10 @@ By 7th level, the monk's mastery of their body grants them immunity to disease.
 
 ### **Evasion** 
 A monk can react quickly and dodge many harmful effects. At 8th level, if a monk makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, he instead takes no damage. Evasion can be used only if a monk is unarmored and not carrying a medium or heavy load. 
+
+### **Improved Flow**
+At 10th level, the monk's movements become effortless and precise. Whenever the monk rolls initiative and has no ki points remaining, he regains 1 ki point.
+
+### **Ki Strike** 
+At 11th level, the monk's attacks can carry bursts of internal energy. Once per turn when the monk hits with an unarmed strike or monastic weapon, he may spend 1 ki point to deal additional force damage equal to his Wisdom modifier + half his monk level.
+
