@@ -101,6 +101,8 @@ _The Engineering_ _skill embodies the art and science of designing, constructing
 **Repair** (Downtime)  You spend time attempting to fix a damaged object or construct and attempt to restore it to a functional state. The time it takes to complete a repair and the DC needed varies based on the severity of the damage, the complexity of the item and the availability of necessary materials. You cannot repair an item that has been completely destroyed. A construct that is being repaired takes 30 minutes of work and regains a number of hit points equal to the Repair check.
 
 ## Handle Animal (Wisdom)
+_The Handle Animal skill reflects your ability to understand, calm, train, and direct the behavior of animals. Whether soothing a frightened canine, commanding a loyal steed, or avoiding the aggression of a wild beast, your experience with animal behavior allows you to influence creatures that act on instinct rather than reason._
+
 **Calm Wild Animal** (◆◆) You may attempt to calm, redirect, or pacify a non-magical animal by making a Handle Animal check. This can be used to prevent an animal from attacking, fleeing, or acting unpredictably in the moment. On a successful check, the animal does not act against you or those you protect for a short duration as determined by the Game Master, provided it is not directly provoked or harmed. The animal may still act according to instinct or environmental threats.
 
 **Ride** (◆) You control your mount’s movement for 1 round. Difficult maneuvers (tight turns, jumping obstacles, charging through danger) require a Handle Animal check (DC set by terrain and action). Failure may cause the mount to slow, veer, or hesitate.
@@ -174,6 +176,8 @@ _Whether it's identifying plants and animals, surviving in the wilderness, or un
 **Survival** You can keep yourself and others safe and fed in the wild. The DC for this check is based on how harsh the environment is and how available resources are. You can provide food and water for more people the more your check result exceeds the DC. Making this check can take between 10 minutes and an hour.
 
 ## Perception (Wisdom)
+_The Perception skill represents your awareness of the world around you. Through keen senses, alert observation, and attention to detail, you notice hidden dangers, subtle clues, distant sounds, and unusual activity that others might overlook. Perception is often the first line of defense against ambushes, deception, and unseen threats._
+
 **Spot** (◆) You can make a Perception check to visually notice hidden details, concealed creatures, suspicious activity, or subtle changes in your surroundings. With this skill, you can scan an area for movement, detect disguises, or pick out important visual clues that others might overlook.
 
 **Listen** (◆) You can make a Perception check to detect and interpret sounds within your environment. With this skill, you can overhear conversations, identify approaching creatures, pinpoint hidden movement, or notice unusual noises that may signal danger or opportunity.
