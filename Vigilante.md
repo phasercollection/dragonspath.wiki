@@ -50,7 +50,7 @@ If a vigilante can catch an opponent when he is unable to defend himself effecti
 With a finesse weapon, a vigilante can use her dexterity modifier in place of her strength modifier on weapon attacks and damage rolls. This ability counts as weapon finesse for  the purposes of feat prerequisites. In addition, she may use her Charisma score in place of Intelligence score when meeting feat prerequisites.
 
 ### **Cunning Action** 
-Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities.
+Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities. The vigilante can only take one cunning action per turn.
 
 - **Cunning Action - Dash** The first time a vigilante takes the move action on their turn it is a quick action instead of one action.
 - **Cunning Action - Disengage** The first time a vigilante takes the disengage action on their turn it is a quick action instead of one action.
