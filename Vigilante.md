@@ -21,7 +21,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 | 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike, Elegant Flourish          |
 | 2nd       | +1      | +1      |       1       |        1         |      +1d6      | Cunning Action  |
 | 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice    |
-| 4th       | +2      | +2      |       1       |        2         |      +2d6    |                             |
+| 4th       | +2      | +2      |       1       |        2         |      +2d6    | Evasion |
 | 5th       | +2      | +2      |       2       |        2         |      +3d6    |                            |
 | 6th       | +2      | +2      |       2       |        2         |      +3d6     | Subclass Feature                       |
 | 7th       | +3      | +3      |       3       |        2         |      +4d6     | Multiattack    |
@@ -64,3 +64,6 @@ Available subclasses include:
 [Rogue](Rogue-Subclass) 
 
 [Swashbuckler](Swashbuckler-Subclass) 
+
+### **Evasion**
+A vigilante can react quickly and dodge many harmful effects. At 4th level, if a vigilante makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if a vigilante is wearing light or no armor.
