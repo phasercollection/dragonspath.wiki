@@ -34,7 +34,7 @@
 
 **Faltering** A creature that is faltering has disadvantage on all saving throws.
 
-**Fatigued** Creatures who are fatigued have stacking penalties. See Fatigues for table.
+**Fatigued** Some environmental hazards and conditions, such as starvation, lack of sleep and the long-­term effects of freezing or scorching temperatures, can lead to a special condition called fatigue. Optionally, fatigue can also be caused by a character falling to zero hit points multiple times in the same combat. Fatigue is measured in eleven levels. For each level of fatigue a character has they get a -1 penalty to all of their d20 rolls. If a character ever reaches 11 fatigue, they die from exhaustion. Finishing a long rest in a safe and comfortable location halves a creature’s fatigue level (rounded up), while finishing a long rest while traveling reduces fatigue level by 1, provided that the creature has also ingested some food and drink.
 
 **Frightened** A creature who is frightened is also Shaken and cannot willingly move closer to the source of their frightened condition.
 
