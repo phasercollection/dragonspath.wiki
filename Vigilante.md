@@ -43,9 +43,11 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 **Equipment Proficiencies** The monk is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
 
-**Weak Point Strike** If a vigilante can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. The vigilante’s attack deals extra damage anytime her target is within 30 feet of her and is either flanked by her and at least one ally, she has a clear high ground advantage over the target, or the target is blinded, grappled, or paralyzed. This extra damage is 1d6 at 1st level, and increases by 1d6 every two vigilante levels thereafter. Should the vigilante score a critical hit with a weak point strike, this extra damage is not multiplied.
+### **Weak Point Strike** 
+If a vigilante can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. The vigilante’s attack deals extra damage anytime her target is within 30 feet of her and is either flanked by her and at least one ally, she has a clear high ground advantage over the target, or the target is blinded, grappled, or paralyzed. This extra damage is 1d6 at 1st level, and increases by 1d6 every two vigilante levels thereafter. Should the vigilante score a critical hit with a weak point strike, this extra damage is not multiplied.
 
-**Cunning Action** Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities.
+### **Cunning Action** 
+Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities.
 
 - **Cunning Action - Dash** The first time a vigilante makes a move action on their turn it is a quick action instead of one action.
 - **Cunning Action - Disengage** The first time a vigilante takes the disengage action on their turn it is a quick action instead of one action.
