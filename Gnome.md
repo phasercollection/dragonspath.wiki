@@ -31,7 +31,7 @@ Hair among gnomes varies widely in both color and style. Natural shades such as 
 
 **Base Speed** Gnomes have a base speed of 20 feet.
 
-**Powerful Spirit** Gnomes can cast the [[Figment]] cantrip at will as a spell-like ability. Charisma is their spellcasting modifier for this spell-like ability.
+**Magic Trick** Gnomes can cast the [[Figment]] cantrip at will as a spell-like ability. Charisma is their spellcasting modifier for this spell-like ability.
 
 **Fortunate** A gnome may reroll a natural one on any d20 roll that they have made, before the results are declared. This ability can be used twice per day
 
