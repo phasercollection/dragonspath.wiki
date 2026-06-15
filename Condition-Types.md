@@ -16,11 +16,23 @@
 
 **Disoriented** A creature that is disoriented has disadvantage on will saves and wisdom skill checks.
 
+**Drunk** All levels of drunkenness stack with each other. A character with the Inebriated level still has the effects of Tipsy and Buzzed levels. A character sobers up at a rate of 1 level/hour. Finishing a long rest removes all levels of drunkenness. A character who gains unconscious from the blackout level has the sickened and shaken conditions for the first 1d4 hours after they finish a long rest.
+
+| Drunkenness Level | Effect  |
+| ----------------- | ---------------------------------------- |
+| Tipsy | Gain 1d4 temporary HP. Advantage on saving throws against being Shaken, Frightened or Panicked. |
+| Buzzed | Disadvantage on Perception and Insight checks. Advantage on Deception checks. |
+| Inebriated | You gain the Faltering condition |
+| Unsteady | Your speed is reduced by 10 feet. You cannot take reactions. |
+| Blackout | You are Unconscious and cannot recall events since reaching the buzzed level of drunkenness. This condition doesn't end until you finish a long rest. |
+
 **Dying** A creature who is dying is also Incapacitated. A creature who is dying is at 0 HP and is making death saving throws.
 
 **Entangled** A creature who is entangled has their speed set to 0. They cannot cast spells with somatic components.
 
 **Enfeebled** A creature who is enfeebled has disadvantage on brace saving throws and strength skill checks.
+
+**Faltering** A creature that is faltering has disadvantage on all saving throws.
 
 **Fatigued** Creatures who are fatigued have stacking penalties. See Fatigues for table.
 
@@ -36,7 +48,7 @@
 
 **Invisible** When a creature is invisible they have advantage on stealth checks and they target flatfooted AC with their attacks. Creatures that rely on sight cannot directly target the invisible creature with attacks unless they guess its location or are within melee range. Invisible creatures do not trigger attacks of opportunity.
 
-**Nauseated** A nauseated creature has disadvantage on all skill checks.
+**Muddled** A muddled creature has disadvantage on all skill checks.
 
 **Panicked** A creature that is panicked is also Frightened. They must spend all of their actions fleeing from the source of their fear as long as it remains within line of sight.
 
@@ -48,7 +60,7 @@
 
 **Shaken** A creature who is shaken has a -1 on all D20 rolls.
 
-**New Condition** A creature that is shaken has disadvantage on all saving throws.
+**Sickened** A creature who has the sickened condition cannot gain the effects of potions.
 
 **Slowed** A creature who is slowed can take one less action per turn. Additionally, their movement speed is halved.
 
