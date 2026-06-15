@@ -18,9 +18,9 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 | **Level** | **MaB** | **SaB** | **Max Runes** | Attunement Slots | Weak Point Damage | **Class Features**                  |
 | --------- | ------- | ------- | :-----------: | :--------------: | :------------: | -------------------------------------- |
-| 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike,              |
-| 2nd       | +1      | +1      |       1       |        1         |      +1d6      | Cunning Action                       |
-| 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice                        |
+| 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike, Elegant Flourish          |
+| 2nd       | +1      | +1      |       1       |        1         |      +1d6      | Cunning Action  |
+| 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice    |
 | 4th       | +2      | +2      |       1       |        2         |      +2d6    |                             |
 | 5th       | +2      | +2      |       2       |        2         |      +3d6    |                            |
 | 6th       | +2      | +2      |       2       |        2         |      +3d6     | Subclass Feature                       |
@@ -41,7 +41,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
   
 ## Class Features
 
-**Equipment Proficiencies** The monk is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
+**Equipment Proficiencies** The vigilante is proficient in simple weapons and monk weapons. The monk is not proficient in any armor.
 
 ### **Weak Point Strike** 
 If a vigilante can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. The vigilante’s attack deals extra damage anytime her target is within 30 feet of her and is either flanked by her and at least one ally, she has a clear high ground advantage over the target, or the target is blinded, grappled, or paralyzed. This extra damage is 1d6 at 1st level, and increases by 1d6 every two vigilante levels thereafter. Should the vigilante score a critical hit with a weak point strike, this extra damage is not multiplied.
