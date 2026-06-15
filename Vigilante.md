@@ -12,7 +12,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 
 **Low Proficiencies** Will Saves, Brace Saves, Non-Class Skills
 
-**Class Skills** The Vigilante class skills are Acrobatics (Dex), Crafting (Int), Deception (Cha), Diplomacy (Cha), Engineering (Int), Investigation (Int), Linguistics (Int), Perception (Wis), Performance (___), Profession (___), Stealth (Dex), Tactics (Int), Urban (Int)
+**Class Skills** The Vigilante class skills are Acrobatics (Dex), Crafting (Int), Deception (Cha), Diplomacy (Cha), Engineering (Int), Investigation (Int), Linguistics (Int), Perception (Wis), Performance (\___), Profession (\___), Stealth (Dex), Tactics (Int), Urban (Int)
 
 #### Class Table: Vigilante
 
