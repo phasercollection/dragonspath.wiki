@@ -41,7 +41,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
   
 ## Class Features
 
-**Equipment Proficiencies** The vigilante is proficient in simple weapons plus the cutlass, longsword, rapier, scimitar, whip and shortbow. The vigilante is proficient in light armor, but not with shields.
+**Equipment Proficiencies** The vigilante is proficient in simple weapons plus the cutlass, rapier, scimitar, whip and shortbow. The vigilante is proficient in light armor, but not with shields.
 
 ### **Weak Point Strike** 
 If a vigilante can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. The vigilante’s attack deals extra damage anytime her target is within 30 feet of her and is either flanked by her and at least one ally, she has a clear high ground advantage over the target, or the target is blinded, grappled, or paralyzed. This extra damage is the same damage type as their weapon and is 1d6 at 1st level, and increases by 1d6 every two vigilante levels thereafter. Should the vigilante score a critical hit with a weak point strike, this extra damage is not multiplied.
