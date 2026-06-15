@@ -52,7 +52,7 @@ With a finesse weapon, a vigilante can use her dexterity modifier in place of he
 ### **Cunning Action** 
 Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You gain the following abilities.
 
-- **Cunning Action - Dash** The first time a vigilante makes a move action on their turn it is a quick action instead of one action.
+- **Cunning Action - Dash** The first time a vigilante takes the move action on their turn it is a quick action instead of one action.
 - **Cunning Action - Disengage** The first time a vigilante takes the disengage action on their turn it is a quick action instead of one action.
 - **Cunning Action - Imbibe** The first time a vigilante drinks a potion on their turn it is a quick action instead of one action.
 
