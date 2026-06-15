@@ -1,3 +1,10 @@
+<img
+  src="https://github.com/user-attachments/assets/0f27bbcf-9d06-4f30-92be-e17b77f06109"
+  alt="Gnome"
+  width="300"
+  align="right"
+/>
+
 Gnomes are a small, adaptable people defined by curiosity, comfort, and a deep appreciation for life in all its forms. They are as much a culture of storytellers and wanderers as they are inventors and caretakers, blending a love of discovery with a strong desire for home, community, and simple joys. They are born into warmth, community, and shared life, but carry an equally strong pull toward curiosity, movement, and discovery.
 
 Gnomish communities are typically close-knit and highly social, often organized around extended families, shared homes, and communal spaces where food, stories, and company are freely exchanged. Even in larger settlements, they tend to form tight local circles that function like small villages within a greater whole. Hospitality is a cornerstone of their culture. No visitor is expected to remain a stranger for long, and no table is truly meant for only one.
