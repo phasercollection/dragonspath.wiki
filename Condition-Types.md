@@ -23,7 +23,7 @@
 | Tipsy | Gain 1d4 temporary HP. Advantage on saving throws against being Shaken, Frightened or Panicked. |
 | Buzzed | Disadvantage on Perception and Insight checks. Advantage on Deception checks. |
 | Inebriated | You gain the Faltering condition |
-| Unsteady | Your speed is reduced by 10 feet. You cannot take reactions. |
+| Unsteady | Your speed is halved. You cannot take reactions. |
 | Blackout | You are Unconscious and cannot recall events since reaching the buzzed level of drunkenness. This condition doesn't end until you finish a long rest. |
 
 **Dying** A creature who is dying is also Incapacitated. A creature who is dying is at 0 HP and is making death saving throws.
