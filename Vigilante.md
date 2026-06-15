@@ -2,17 +2,17 @@ _They are the heroes of a hundred impossible stories, their names carried on whi
 
 _They possess an instinctive understanding of timing, opportunity, and showmanship, always seeming to be exactly where they are needed most. Whether swinging from chandeliers, racing across rooftops, or crossing blades with a foe thought unbeatable, they thrive where others would falter. Their exploits become stories, their stories become legends, and their legends grant them a presence larger than life._
 
-**Hit Dice** 1d8
+**Hit Dice** 2d8
 
 **Proficient Skills** 6 + Intelligence Modifier
 
 **High Proficiencies** Reflex Saves, Fortitude Saves
 
-**Standard Proficiencies** Influence Saves, Martial Attack Bonus, Spellcasting Attack Bonus, Class Skills
+**Standard Proficiencies** Influence Saves, Martial Attack Bonus, Spellcasting Attack Bonus, Armor Bonus, Class Skills
 
 **Low Proficiencies** Will Saves, Brace Saves, Non-Class Skills
 
-**Class Skills** The Monk class skills are Acrobatics (Dex), Athletics (Str), Crafting (Int), Diplomacy (Cha), Insight (Wis), Knowledge (Int), Linguistics (Int), Medicine (Wis), Nature (Wis), Performance \[Visual] (Dex), Religion (Wis), Stealth (Dex), Tactics (Int), and Use Magic Device (Cha)
+**Class Skills** The Vigilante class skills are Acrobatics (Dex),
 
 #### Class Table: Vigilante
 
