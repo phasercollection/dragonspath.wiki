@@ -65,5 +65,7 @@ Available subclasses include:
 
 [Swashbuckler](Swashbuckler-Subclass) 
 
+### **Skill Master**
+
 ### **Evasion**
-A vigilante can react quickly and dodge many harmful effects. At 4th level, if a vigilante makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if a vigilante is wearing light or no armor.
+A vigilante can react quickly and dodge many harmful effects. At 5th level, if a vigilante makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if a vigilante is wearing light or no armor.
