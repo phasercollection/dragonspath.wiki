@@ -156,7 +156,7 @@ _The Medicine skill encompasses your knowledge and expertise in the field of hea
 **Emergency First Aid** (◆◆) You usually use first aid to save a dying character. If a character is making death saving throws, you can make him stable with a medicine check (DC 8 + their character level). On a successful check you replace the Dying [condition](Condition-Types) with the Stable condition. You must touch a character to apply emergency first aid.
 
 ## Might (Strength)
-_Unleash your raw physical power with the might skill. Whether it's throwing heavy objects, shoving foes with a single push, or barreling your way through a locked door, your might knows no bounds._
+_Might is the embodiment of brute strength and physical dominance. It governs feats of force where victory comes not from precision or agility, but from overpowering resistance through sheer muscle and determination. Whether forcing open a barricaded door, driving an enemy backward, knocking them from their feet, or pinning them in place, Might allows you to physically control both your environment and your opponents._
 
 **Force**  (◆) You can exert physical force to either open a locked door or one that is being firmly held shut, or to keep a door securely closed. Make a might check vs the DC of the lock or a contested might check vs the person on the other side of the door.
 
