@@ -1,5 +1,5 @@
 <img
-  src="https://github.com/user-attachments/assets/27c1b84f-43b9-4955-bd34-bbe6e207b509"
+  src="https://github.com/user-attachments/assets/1d1453e0-9766-476e-8f9c-70589dd6b60e"
   alt="Dwarf"
   width="300"
   align="right"
