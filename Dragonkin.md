@@ -1,3 +1,9 @@
+<img
+  src="https://github.com/user-attachments/assets/eb4c7345-d994-4aef-9a44-654c7b363855"
+  alt="Dragonkin"
+  width="300"
+  align="right"
+/>
 Dragonkin are a proud and formidable people defined by presence, discipline, and an enduring pursuit of personal excellence. Dragonkin society is built around the idea that life should be lived with intention and refinement. Individuals are expected to pursue mastery in their chosen path, whether that path lies in leadership, warfare, craft, scholarship, or arcane study. A dragonkin without purpose is considered incomplete in the most fundamental sense, as though their potential has gone unused.
 
 Honor, reputation, and personal legacy are deeply significant. Words carry weight, and commitments are expected to be kept with unwavering seriousness. A broken oath is not easily forgotten, and trust, once damaged, is difficult to restore. Conversely, those who demonstrate reliability and strength of character are granted lasting respect.
