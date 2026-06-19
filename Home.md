@@ -8,7 +8,7 @@ Eventually, I had to face the truth: what we were playing wasn’t _Pathfinder_ 
 
 That hybrid is _Dragon's Path_.
 
-Dragon's Path is not meant to be the “perfect” RPG or a replacement for every system out there. It’s a game built primarily for me and my players—for the kind of adventures we enjoy, the pacing we prefer, and the stories we want to tell together. It reflects my personal tastes as a GM: meaningful character customization without overwhelming complexity, tactical depth without excessive bookkeeping, and a balance between structure and creative freedom.
+Dragon's Path is not meant to be the “perfect” RPG or a replacement for every system out there. It’s a game built primarily for me and my players. For the kind of adventures we enjoy, the pacing we prefer, and the stories we want to tell together. It reflects my personal tastes as a GM: meaningful character customization without overwhelming complexity, tactical depth without excessive bookkeeping, and a balance between structure and creative freedom.
 
 It is meant to resolve:
 - The **number bloat** and overwhelming floating modifiers of _Pathfinder_.
