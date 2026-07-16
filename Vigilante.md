@@ -24,7 +24,7 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 | 4th       | +2      | +2      |       1       |        2         |      +2d6    |  Skill Master          |
 | 5th       | +2      | +2      |       2       |        2         |      +3d6    |   Evasion                         |
 | 6th       | +2      | +2      |       2       |        2         |      +3d6     | Subclass Feature                       |
-| 7th       | +3      | +3      |       3       |        2         |      +4d6     | Multiattack    |
+| 7th       | +3      | +3      |       3       |        2         |      +4d6     | Multiattack, Skirmisher    |
 | 8th       | +3      | +3      |       3       |        3         |      +4d6     |                               |
 | 9th       | +3      | +3      |       4       |        3         |      +5d6     | Subclass Feature                       |
 | 10th      | +4      | +4      |       4       |        3         |      +5d6     |                       |
