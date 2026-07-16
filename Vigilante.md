@@ -21,8 +21,8 @@ _They possess an instinctive understanding of timing, opportunity, and showmansh
 | 1st       | +1      | +1      |       0       |        0         |      +1d6      | Weak Point Strike, Elegant Flourish          |
 | 2nd       | +1      | +1      |       1       |        1         |      +1d6      | Cunning Action  |
 | 3rd       | +1      | +1      |       1       |        1         |      +2d6     | Subclass Choice    |
-| 4th       | +2      | +2      |       1       |        2         |      +2d6    | Evasion |
-| 5th       | +2      | +2      |       2       |        2         |      +3d6    |                            |
+| 4th       | +2      | +2      |       1       |        2         |      +2d6    |  Skill Master          |
+| 5th       | +2      | +2      |       2       |        2         |      +3d6    |   Evasion                         |
 | 6th       | +2      | +2      |       2       |        2         |      +3d6     | Subclass Feature                       |
 | 7th       | +3      | +3      |       3       |        2         |      +4d6     | Multiattack    |
 | 8th       | +3      | +3      |       3       |        3         |      +4d6     |                               |
