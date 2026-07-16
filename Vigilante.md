@@ -70,3 +70,6 @@ You gain Expertise in two proficient skills of your choice. Skills that you have
 
 ### **Evasion**
 A vigilante can react quickly and dodge many harmful effects. At 5th level, if a vigilante makes a successful Reflex saving throw against an effect that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if a vigilante is wearing light or no armor.
+
+### **Skirmisher**
+Starting at 7th level, you are difficult to pin down during a fight. You can move up to half your speed as a reaction when an enemy ends its turn within 5 feet of you. This movement doesn't provoke opportunity attacks.
