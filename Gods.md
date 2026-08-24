@@ -1,0 +1,8 @@
+- [Nex](God-of-Magic)
+- [Nethara](God-of-Death)
+- [Dexus Nar](God-of-Undeath-Evil)
+- [Nara Dess](God-of-Undeath-Good)
+- [Luxaria](God-of-Light)
+- [Feldalius](God-of-Darkness)
+- [Imanity](God-of-Fate)
+- [Jhordai](God-of-Creation)
